@@ -1,6 +1,6 @@
 # Arial Dealers. Project 1: Super Street Fighter 2
 
-![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/logo/superstreetfighter2logo.jpg)
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Logo/superstreetfighter2logo.jpg)
 
 ## Game Description
 LALALALALALALALALAAL

@@ -5,6 +5,8 @@
 ## Game Description
 **Street Fighter II: The World Warrior** is an arcade fighting game produced by Capcom originally released in 1991. This sequel of Street Fighter offers a selection of multiple playabale characters, each with their own unique fighting style and special moves.
 
+The success of Street Fighter II is credited with popularizing the fighting game genre as well as the arcade game industry. It appears on several lists of the greatest video games of all time.
+
 ## Members
 Martí Torres
 

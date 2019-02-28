@@ -13,18 +13,18 @@ Martí Torres
 
 Adrià Ávila
 
-*code
-*[Avilgor](https://github.com/Avilgor)
+* code
+* [Avilgor](https://github.com/Avilgor)
 
 Xavier Trillo
 
-*Art/design
-*[xatrilu](https://github.com/xatrilu)
+* Art/design
+* [xatrilu](https://github.com/xatrilu)
 
 Juan Hernández 
 
 * Q&A
-*[juanha2](https://github.com/juanha2)
+* [juanha2](https://github.com/juanha2)
 
 ## Team photo
 

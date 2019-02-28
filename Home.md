@@ -12,4 +12,4 @@ LALALALALALALALALAAL
 ## Team photo
 
 ## Index
--kakakaka
+1. [General Analysis](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis)

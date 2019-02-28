@@ -1,5 +1,5 @@
 # Arial Dealers 
-# Project 1: **Super Street Fighter 2: The new Challengers**
+Project 1: **Super Street Fighter 2: The new Challengers**
 
 
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/superstreetfighter2logo.jpg)

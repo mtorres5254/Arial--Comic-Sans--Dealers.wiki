@@ -11,6 +11,21 @@ Martí Torres
 * Management
 * [mtorres5254](https://github.com/mtorres5254)
 
+Adrià Ávila
+
+*code
+*[Avilgor](https://github.com/Avilgor)
+
+Xavier Trillo
+
+*Art/design
+*[xatrilu](https://github.com/xatrilu)
+
+Juan Hernández 
+
+* Q&A
+*[juanha2](https://github.com/juanha2)
+
 ## Team photo
 
 ## Index

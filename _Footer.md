@@ -1,0 +1,1 @@
+We don't own any of the information or images of this wiki. Super Street Fighter 2 and all of the content used for the wiki is property of Capcom. All the content is used and can be used by anyone for non-commercial projects.

@@ -10,4 +10,4 @@
 
 6. [Art](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Art)
 
-7. [External Links]()
+7. [External Links](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/External-Links)

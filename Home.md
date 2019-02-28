@@ -1,9 +1,9 @@
-# Arial Dealers. Project 1: Super Street Fighter 2
+# Arial Dealers. Project 1: Street Fighter 2
 
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Logo/superstreetfighter2logo.jpg)
 
 ## Game Description
-**Super Street Fighter II: The New Challengers** is an arcade fighting game produced by Capcom originally released in 1993. It is the fourth version of Street Fighter II produced after the original Street Fighter II, Street Fighter II: Champion Edition, and Street Fighter II: Hyper Fighting.
+**Street Fighter II: The World Warrior** is an arcade fighting game produced by Capcom originally released in 1991. This sequel of Street Fighter offers a selection of multiple playabale characters, each with their own unique fighting style and special moves.
 
 ## Members
 Martí Torres

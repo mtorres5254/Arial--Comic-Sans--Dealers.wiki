@@ -17,3 +17,4 @@ LALALALALALALALALAAL
 3. [UI](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI)
 4. [Audio](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio)
 5. [Art](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Art)
+6. [External links](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/External-Links)

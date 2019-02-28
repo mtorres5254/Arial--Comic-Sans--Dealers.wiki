@@ -3,7 +3,7 @@
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Logo/superstreetfighter2logo.jpg)
 
 ## Game Description
-LALALALALALALALALAAL
+**Super Street Fighter II: The New Challengers** is an arcade fighting game produced by Capcom originally released in 1993. It is the fourth version of Street Fighter II produced after the original Street Fighter II, Street Fighter II: Champion Edition, and Street Fighter II: Hyper Fighting.
 
 ## Members
 Martí Torres

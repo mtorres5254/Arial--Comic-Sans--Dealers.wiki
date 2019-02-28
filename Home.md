@@ -1,4 +1,4 @@
-# Arial Dealers 
+# Arial Dealers. 
 Project 1: **Super Street Fighter 2: The new Challengers**
 
 

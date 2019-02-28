@@ -13,3 +13,4 @@ LALALALALALALALALAAL
 
 ## Index
 1. [General Analysis](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis)
+2. [Design](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design)

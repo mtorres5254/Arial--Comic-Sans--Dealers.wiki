@@ -8,3 +8,5 @@
   objects etc.
 - Controls: Describe the user controls and how these relate to user actions
  (keyboard/mouse/gamepad)
+
+[Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page

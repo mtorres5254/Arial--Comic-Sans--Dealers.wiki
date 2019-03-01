@@ -2,3 +2,5 @@
 - Sprites: All spritesheets as png with transparency: characters, items explosions, etc. This
   should include all animations and be ordered correctly (no memory dumps).
 - Level art: Analysis of each level art and it’s tileset ready to be used as a png.
+
+[Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/External-links) page

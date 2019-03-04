@@ -1,6 +1,6 @@
 # Arial(Comic Sans) Dealers. Project 1: Street Fighter 2
 
-![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Logo/Street_Fighter_II_The_World_Warrior_Logo.png)
+![Logo](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Logo/Street_Fighter_II_The_World_Warrior_Logo.png)
 
 ## Game Description
 **Street Fighter II: The World Warrior** is an arcade fighting game produced by Capcom originally released in 1991. This sequel of Street Fighter offers a selection of multiple playabale characters, each with their own unique fighting style and special moves.

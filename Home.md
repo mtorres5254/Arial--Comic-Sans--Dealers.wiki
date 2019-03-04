@@ -30,7 +30,7 @@ Juan Hernández
 
 ## Team photo
 
-![]()
+![Foto equip](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Logo/Foto%20equip.jpg)
 
 ## Index
 1. [General Analysis](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis)

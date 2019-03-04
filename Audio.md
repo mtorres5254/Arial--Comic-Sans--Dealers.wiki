@@ -3,44 +3,48 @@
 - Individual links to all the files in wav and ogg format
 # Game Music
 
+Click [here](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/tree/master/Wiki/Aduio/Musica) to check the entire music folder.
+
 |  Music |  Image of when it starts |
 |---|---|
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
-|  []() | ![]()  |
+|  [Capcom sound](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-01.%20Capcom%20Sound.ogg) | ![]()  |
+|  [The World Warrior](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-02.%20The%20World%20Warrior.ogg) | ![]()  |
+|  [Player Select](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-03.%20Player%20Select.ogg) | ![]()  |
+|  [Start Battle](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-04.%20Start%20Battle.ogg) | ![]()  |
+|  [Ryu](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-05.%20Ryu.ogg) | ![]()  |
+|  [E. Honda](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-06.%20E.Honda.ogg) | ![]()  |
+|  [Blanka](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-07.%20Blanka.ogg) | ![]()  |
+|  [Guile](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-08.%20Guile.ogg) | ![]()  |
+|  [Ken](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-09.%20Ken.ogg) | ![]()  |
+|  [Chun Li](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-10.%20Chun%20Li.ogg) | ![]()  |
+|  [Zangief](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-11.%20Zangief.ogg) | ![]()  |
+|  [Dhalsim](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-12.%20Dhalsim.ogg) | ![]()  |
+|  [End Battle](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-13.%20End%20Battle.ogg) | ![]()  |
+|  [Continue...?](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-14.%20Continue....ogg) | ![]()  |
+|  [Game Over](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-15.%20Game%20Over!.ogg) | ![]()  |
+|  [Ranking](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-16.%20Ranking.ogg) | ![]()  |
+|  [Here Comes A New Challenger!](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-17.%20Here%20Comes%20A%20New%20Challenger!.ogg) | ![]()  |
+|  [Bonus Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-18.%20Bonus%20Stage.ogg) | ![]()  |
+|  [M. Bison (jap) / Balrog (US, eur)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-19.%20M.%20Bison%20(jap)%2C%20Balrog%20(US%2C%20eur).ogg) | ![]()  |
+|  [Balrog (jap) / Vega (US, eur)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-20.%20Balrog%20(jap)%2C%20Vega%20(US%2C%20eur).ogg) | ![]()  |
+|  [Sagat](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-21.%20Sagat.ogg) | ![]()  |
+|  [Vega (jap) / M-Bison (US,eur)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-22.%20Vega%20(jap)%2C%20M-Bison%20(US%2Ceur).ogg) | ![]()  |
+|  [Ryu's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-23.%20Ryu's%20Ending.ogg) | ![]()  |
+|  [E. Honda's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-24.%20E.Honda's%20Ending.ogg) | ![]()  |
+|  [Blanka's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-25.%20Blanka's%20Ending.ogg) | ![]()  |
+|  [Guile's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-26.%20Guile's%20Ending.ogg) | ![]()  |
+|  [Ken's Ending (I)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-27.%20Ken's%20Ending%20(1).ogg) | ![]()  |
+|  [Ken's Ending (II)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-28.%20Ken's%20Ending%20(2).ogg) | ![]()  |
+|  [Chun Li's Ending (I)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-29.%20Chun%20Li's%20Ending%20(1).ogg) | ![]()  |
+|  [Chun Li's Ending (II)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-29.%20Chun%20Li's%20Ending%20(2).ogg) | ![]()  |
+|  [Zangief's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-31.%20Zangief's%20Ending.ogg) | ![]()  |
+|  [Dhalsim's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-32.%20Dhalsim's%20Ending.ogg) | ![]()  |
+|  [Credits](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-33.%20Credits.ogg) | ![]()  |
+|  [Pause](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-v-01.%20Pause.ogg) | ![]()  |
+|  [Fight!](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-v-02.%20Fight!.ogg) | ![]()  |
 
 
 ***
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Art) page
 
-``

@@ -82,5 +82,9 @@ After the huge success of this game, Street Fighter II was followed by a series 
 * Super Street Fighter II Turbo HD Remix - (2008)
 * Ultra Street Fighter II: The Final Challengers - (2017)
 
+### Ports
+
+* **SNES**: The first home version produced by Capcom was the SNES version of Street Fighter II: The World Warrior, released on June 10, 1992 in Japan and in July in North America. This version introduced the 2-Player Versus Mode that allowed players to adjust their handicap and features a cheat code that allows two players to select the same character like in Champion Edition.
+
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

@@ -9,7 +9,9 @@ The first game to feature fist fighting was Heavyweight Champ in 1976. Although 
 
 Before we jump into Street Fighter's similar games, we have to mention that due to the huge impact and success the game created, so many fighthing games were inspired by it, which were initially often labeled as "clones". 
 
-* **Mortal Kombat** is an arcade fighting game developed and published by Midway in 1992 as the first title in the Mortal Kombat series. The game focuses on the journey of the Shaolin monk Liu Kang to save Earthrealm from the evil sorcerer Shang Tsung, ending with their confrontation in the tournament known as Mortal Kombat. Although there are so many similarities between Mortal Kombat and Street Fighter, Mortal Kombat stands out for being much more brutal than Street Fighter.
+* **Mortal Kombat** is an arcade fighting game developed and published by Midway in 1992 as the first title in the Mortal Kombat series. It introduced the finishing moves also known as Fatalities. The game focuses on the journey of the Shaolin monk Liu Kang to save Earthrealm from the evil sorcerer Shang Tsung, ending with their confrontation in the tournament known as Mortal Kombat. Although there are so many similarities between Mortal Kombat and Street Fighter, Mortal Kombat stands out for being much more brutal than Street Fighter.
+
+* **Killer Instinct** is a fighting video game developed by Rare and published by Midway and Nintendo in 1994. Killer Instinct features some new gameplay elements such as matches without rounds but with an extra life to the character. This game borrows the attack set from Street Fighter and is also inspired by the finishing moves from Mortal Kombat mentioned before. It also introduced "como breakers",  special defensive moves that can interrupt combos.
 
 ![Mortal Kombat](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/1149523-mameuifx32_2009_09_27_13_38_45_43.jpg)
 

@@ -68,9 +68,19 @@ The ABS plastic used in the case has made the gray color of the case turn yellow
 
 ![Capcom logo](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Capcom_logo.png)
 
-**Street Fighter II: The World Warrior** was developed and published by Capcom in 1991. Although the first Street Fighter didnt become too popular, Capcom decided to continue the series after the **Final Fight** success in the USA. About 35-40 people worked on Street Fighter II, with Noritaka Funamizu as the producer, and Akira Nishitani and Akira Yasuda in charge of the game and character design. The game's development took two years.
+**Street Fighter II: The World Warrior** was developed and published by Capcom in 1991. Although the first Street Fighter didnt become too popular, Capcom decided to continue the series after the **Final Fight** success in the USA. About 35-40 people worked on Street Fighter II, with Noritaka Funamizu as the producer, and Akira Nishitani and Akira Yasuda in charge of the game and character design. The vast majority of the in-game music was composed by Yoko Shimomura. The game's development took two years. 
 
 Throughout the development, Noritaka Funamizu found a bug that, accidentally, helped the team to introduce a new feature known as the combos. 
+
+After the huge success of this game, Street Fighter II was followed by a series of updated versions, each refining the gameplay mechanics, graphics, character roster, and other aspects of the game. These are all of Street Fighter II's versions:
+* Street Fighter II: The World Warrior - (1991)
+* Street Fighter II': Champion Edition - (1992)
+* Street Fighter II' Turbo: Hyper Fighting - (1992) 
+* Super Street Fighter II - The New Challengers - (1993)
+* Super Street Fighter II Turbo - (1994)
+* Hyper Street Fighter II - The Anniversary Edition - (2003)
+* Super Street Fighter II Turbo HD Remix - (2008)
+* Ultra Street Fighter II: The Final Challengers - (2017)
 
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

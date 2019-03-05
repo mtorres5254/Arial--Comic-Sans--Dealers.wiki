@@ -10,7 +10,7 @@
 The first game to feature fist fighting was Heavyweight Champ in 1976. Although Street Fighter II was not the first fighting game, it popularized and established the gameplay conventions of this genre. 
 
 ![Street Fighter II popularized the fighting game genre](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/sfIIken-1.jpg)
-`_Street Fighter II popularized the fighting game genre_`
+_Street Fighter II popularized the fighting game genre_
 
 # Similar Games
 

@@ -19,5 +19,6 @@ Before we jump into Street Fighter's similar games, we have to mention that due 
 
 *  **Tekken** was developed and published by Namco. It was released in arcades in December 1994 and on the PlayStation in 1995. We mention this game because unlike most fighting games of the time, Tekken allows the player to control each of the fighter's four limbs independently. For instance, if the character kicks high with his leftleg, the move is likely to be executed by pressing up and left kick, or a similar variation.
 
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/com.gameshow.Tekken10.jpg)
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

@@ -5,4 +5,10 @@ The first game to feature fist fighting was Heavyweight Champ in 1976. Although 
 
 ![Street Fighter II popularized the fighting game genre](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/sfIIken-1.jpg)
 
+# Similar Games
+
+Before we jump into Street Fighter's similar games, we have to mention that due to the huge impact and success the game created, so many fighthing games were inspired by it, which were initially often labeled as "clones". 
+
+* **Mortal Kombat** is a video game franchise originally developed by Midway Games' Chicago studio in 1992. 
+
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

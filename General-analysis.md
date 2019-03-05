@@ -86,6 +86,7 @@ The ABS plastic used in the case has made the gray color of the case turn yellow
 
 ![Capcom logo](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Capcom_logo.png)
 > _Capcom logo_
+
 **Street Fighter II: The World Warrior** was developed and published by Capcom in 1991. Although the first Street Fighter didnt become too popular, Capcom decided to continue the series after the **Final Fight** success in the USA. About 35-40 people worked on Street Fighter II, with Noritaka Funamizu as the producer, and Akira Nishitani and Akira Yasuda in charge of the game and character design. The vast majority of the in-game music was composed by Yoko Shimomura. The game's development took two years. 
 
 Throughout the development, Noritaka Funamizu found a bug that, accidentally, helped the team to introduce a new feature known as the combos. 

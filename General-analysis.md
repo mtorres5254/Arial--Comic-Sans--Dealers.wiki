@@ -64,4 +64,8 @@ The ABS plastic used in the case has made the gray color of the case turn yellow
 
    ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/nintendo-super-snes-cart-gametrog.png)
 
+# History of the game
+
+![Capcom logo](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Capcom_logo.png)
+
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

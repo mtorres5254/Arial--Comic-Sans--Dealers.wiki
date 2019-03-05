@@ -1,6 +1,9 @@
-- Music: List of each music track with a screenshot of the area where it plays (use ogg format).
-- FX: List of effects that the game use and the events that fire them (use wav format).
-- Individual links to all the files in wav and ogg format
+## Page Content
+1. [Game Music](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio/_edit#game-music)
+2. [SFX](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio/_edit#sfx)
+
+
+***
 # Game Music
 
 Click [here](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/tree/master/Wiki/Aduio/Musica) to check the entire music folder.
@@ -42,6 +45,8 @@ Click [here](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/tree/mast
 |  [Credits](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-33.%20Credits.ogg) | ![]()  |
 |  [Pause](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-v-01.%20Pause.ogg) | ![]()  |
 |  [Fight!](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-v-02.%20Fight!.ogg) | ![]()  |
+
+# SFX
 
 
 ***

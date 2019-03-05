@@ -25,23 +25,27 @@ Before we jump into Street Fighter's similar games, we have to mention that due 
 
 We are going to use the technical profile for the **Super NES(SNES)** system because it was the first console conversion of Capcom's arcade classic Street Fighter II
 
-### **CPU** 
+### **CPU and Memory** 
 * 6-bit Custom WDC 65C816 core running at 3.58 MHz, 2.68 MHz, or 1.79 MHz.
-###  **Memory**
 * The console contains 128 KB of general-purpose RAM, which is separate from the RAM dedicated to the video and audio subsystems.
+
 ### **Video**
 * S-PPU1 y S-PPU2 circuits. 
-* Resolutions: 
-  - Progressive: 256×224, 512×224, 256×239, 512×239
-  - Interlaced: 512×448, 512×478
+* Resolutions: 256x224 (512x448)  
 * Total colors: 32768 (15-bit).
 * Sprites: 128, 32 max per line; up to 64 × 64 pixels.
 * Backgrounds: Up to 4 planes; each up to 1024 × 1024 pixels.
+* Video Ram: 64 Kb.
 * Effects: 
   - Pixelization (mosaic) per background.
   - Color addition and subtraction.
   - Clipping windows (per background, affecting color, math, or both).
   - Scrolling per 8 × 8 tile.
   - Mode 7 matrix operations.
+
+### **Audio**
+* Processors: Nintendo S-SMP.
+* clocked at a nominal 24.576 MHz.
+* Output: 8 channels, stereo.
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

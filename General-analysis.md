@@ -11,8 +11,10 @@ Before we jump into Street Fighter's similar games, we have to mention that due 
 
 * **Mortal Kombat** is an arcade fighting game developed and published by Midway in 1992 as the first title in the Mortal Kombat series. It introduced the finishing moves also known as Fatalities. The game focuses on the journey of the Shaolin monk Liu Kang to save Earthrealm from the evil sorcerer Shang Tsung, ending with their confrontation in the tournament known as Mortal Kombat. Although there are so many similarities between Mortal Kombat and Street Fighter, Mortal Kombat stands out for being much more brutal than Street Fighter.
 
+![Mortal Kombat](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/1149523-mameuifx32_2009_09_27_13_38_45_43.jpg)
+
 * **Killer Instinct** is a fighting video game developed by Rare and published by Midway and Nintendo in 1994. Killer Instinct features some new gameplay elements such as matches without rounds but with an extra life to the character. This game borrows the attack set from Street Fighter and is also inspired by the finishing moves from Mortal Kombat mentioned before. It also introduced "como breakers",  special defensive moves that can interrupt combos.
 
-![Mortal Kombat](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/1149523-mameuifx32_2009_09_27_13_38_45_43.jpg)
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/maxresdefault.jpg)
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

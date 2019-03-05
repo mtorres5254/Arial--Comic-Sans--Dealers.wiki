@@ -19,15 +19,16 @@ Before we jump into Street Fighter's similar games, we have to mention that due 
 * **Mortal Kombat** is an arcade fighting game developed and published by Midway in 1992 as the first title in the Mortal Kombat series. It introduced the finishing moves also known as Fatalities. The game focuses on the journey of the Shaolin monk Liu Kang to save Earthrealm from the evil sorcerer Shang Tsung, ending with their confrontation in the tournament known as Mortal Kombat. Although there are so many similarities between Mortal Kombat and Street Fighter, Mortal Kombat stands out for being much more brutal than Street Fighter.
 
 ![Mortal Kombat](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/1149523-mameuifx32_2009_09_27_13_38_45_43.jpg)
+> _Mortal Kombat_
 
 * **Killer Instinct** is a fighting video game developed by Rare and published by Midway and Nintendo in 1994. Killer Instinct features some new gameplay elements such as matches without rounds but with an extra life to the character. This game borrows the attack set from Street Fighter and is also inspired by the finishing moves from Mortal Kombat mentioned before. It also introduced "como breakers",  special defensive moves that can interrupt combos.
 
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/maxresdefault.jpg)
-
+> _Killer Instinct_
 *  **Tekken** was developed and published by Namco. It was released in arcades in December 1994 and on the PlayStation in 1995. We highlight this game because unlike most fighting games of the time, Tekken allows the player to control each of the fighter's four limbs independently. For instance, if the character kicks high with his leftleg, the move is likely to be executed by pressing up and left kick, or a similar variation.
 
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/maxresdefault%20(1).jpg)
-
+> _Tekken_
 # Technical Profile
 
 We are going to use the technical profile for the **Super NES(SNES)** system because it was the first console conversion of Capcom's arcade classic Street Fighter II. We're taking the American SNS-001 model to analyze in detail the hardware and General section. 
@@ -79,10 +80,12 @@ The ABS plastic used in the case has made the gray color of the case turn yellow
 
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/nintendo-super-snes-cart-gametrog.png)
 
+> _American SNS-001 model of SNES_
+
 # History of the game
 
 ![Capcom logo](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Capcom_logo.png)
-
+> _Capcom logo_
 **Street Fighter II: The World Warrior** was developed and published by Capcom in 1991. Although the first Street Fighter didnt become too popular, Capcom decided to continue the series after the **Final Fight** success in the USA. About 35-40 people worked on Street Fighter II, with Noritaka Funamizu as the producer, and Akira Nishitani and Akira Yasuda in charge of the game and character design. The vast majority of the in-game music was composed by Yoko Shimomura. The game's development took two years. 
 
 Throughout the development, Noritaka Funamizu found a bug that, accidentally, helped the team to introduce a new feature known as the combos. 
@@ -106,6 +109,7 @@ Street Fighter II was first released for the Super Nintendo Entertainment System
 Later on, many other platforms would release their own versions for their consoles. Game Boy, PlayStation, Xbox and even Nintendo Switch are examples of platforms that have released a version of Street Fighter II.
 
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ps1_street_fighter_collection_2_p_woub7r.jpg)
+> _Street Fighter II for PS1_
 
 
-[Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page
+[Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page> 

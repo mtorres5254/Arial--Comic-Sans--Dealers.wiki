@@ -34,5 +34,14 @@ We are going to use the technical profile for the **Super NES(SNES)** system bec
 * Resolutions: 
   - Progressive: 256×224, 512×224, 256×239, 512×239
   - Interlaced: 512×448, 512×478
+* Total colors: 32768 (15-bit).
+* Sprites: 128, 32 max per line; up to 64 × 64 pixels.
+* Backgrounds: Up to 4 planes; each up to 1024 × 1024 pixels.
+* Effects: 
+  - Pixelization (mosaic) per background.
+  - Color addition and subtraction.
+  - Clipping windows (per background, affecting color, math, or both).
+  - Scrolling per 8 × 8 tile.
+  - Mode 7 matrix operations.
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

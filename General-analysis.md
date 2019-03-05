@@ -23,7 +23,7 @@ Before we jump into Street Fighter's similar games, we have to mention that due 
 
 # Technical Profile
 
-We are going to use the technical profile for the **Super NES(SNES)** system because it was the first console conversion of Capcom's arcade classic Street Fighter II
+We are going to use the technical profile for the **Super NES(SNES)** system because it was the first console conversion of Capcom's arcade classic Street Fighter II. We're taking the American SNS-001 model to analyze in detail the hardware and General section. 
 
 ### **CPU and Memory** 
 * 6-bit Custom WDC 65C816 core running at 3.58 MHz, 2.68 MHz, or 1.79 MHz.
@@ -33,6 +33,7 @@ We are going to use the technical profile for the **Super NES(SNES)** system bec
 * S-PPU1 y S-PPU2 circuits. 
 * Resolutions: 256x224 (512x448)  
 * Total colors: 32768 (15-bit).
+* Colors on screen: 256.
 * Sprites: 128, 32 max per line; up to 64 × 64 pixels.
 * Backgrounds: Up to 4 planes; each up to 1024 × 1024 pixels.
 * Video Ram: 64 Kb.
@@ -47,5 +48,17 @@ We are going to use the technical profile for the **Super NES(SNES)** system bec
 * Processors: Nintendo S-SMP.
 * clocked at a nominal 24.576 MHz.
 * Output: 8 channels, stereo.
+
+### **Hardware and General**
+* Power Requirements: 10V 850amps.
+* Color of the case: Gray
+* Two controllers ports on the front of the machine.
+* Power and reset buttons on the top of the console (purple).
+* Dark gray eject lever on the center top.
+* Top-loading slot for game cartridges
+* Left and right sides are free of any ports.
+
+The loading bay surface is curved, both to invite interaction and to prevent food or drinks from being placed on the console and spilling as had happened with the flat surfaced NES.
+The ABS plastic used in the case has made the gray color of the case turn yellow within the years.
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

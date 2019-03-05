@@ -11,7 +11,6 @@ The first game to feature fist fighting was Heavyweight Champ in 1976. Although 
 
 ![Street Fighter II popularized the fighting game genre](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/sfIIken-1.jpg)
 > Street Fighter II popularized the fighting game genre
-***
 
 # Similar Games
 
@@ -33,9 +32,13 @@ Before we jump into Street Fighter's similar games, we have to mention that due 
 
 We are going to use the technical profile for the **Super NES(SNES)** system because it was the first console conversion of Capcom's arcade classic Street Fighter II. We're taking the American SNS-001 model to analyze in detail the hardware and General section. 
 
+***
+
 ### **CPU and Memory** 
 * 6-bit Custom WDC 65C816 core running at 3.58 MHz, 2.68 MHz, or 1.79 MHz.
 * The console contains 128 KB of general-purpose RAM, which is separate from the RAM dedicated to the video and audio subsystems.
+
+***
 
 ### **Video**
 * S-PPU1 y S-PPU2 circuits. 
@@ -52,10 +55,14 @@ We are going to use the technical profile for the **Super NES(SNES)** system bec
   - Scrolling per 8 × 8 tile.
   - Mode 7 matrix operations.
 
+***
+
 ### **Audio**
 * Processors: Nintendo S-SMP.
 * clocked at a nominal 24.576 MHz.
 * Output: 8 channels, stereo.
+
+***
 
 ### **Hardware and General**
 * Power Requirements: 10V 850amps.

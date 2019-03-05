@@ -9,6 +9,6 @@ The first game to feature fist fighting was Heavyweight Champ in 1976. Although 
 
 Before we jump into Street Fighter's similar games, we have to mention that due to the huge impact and success the game created, so many fighthing games were inspired by it, which were initially often labeled as "clones". 
 
-* **Mortal Kombat** is a video game franchise originally developed by Midway Games' Chicago studio in 1992. 
+* **Mortal Kombat** is an arcade fighting game developed and published by Midway in 1992 as the first title in the Mortal Kombat series. The game focuses on the journey of the Shaolin monk Liu Kang to save Earthrealm from the evil sorcerer Shang Tsung, ending with their confrontation in the tournament known as Mortal Kombat. Although there are so many similarities between Mortal Kombat and Street Fighter, Mortal Kombat stands out for being much more brutal than Street Fighter.
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

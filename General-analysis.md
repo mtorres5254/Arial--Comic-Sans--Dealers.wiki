@@ -1,6 +1,8 @@
 # Page Content
 1. [Genre](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#genre)
-1. 
+2. [Similar games](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#similar-games)
+3. [Technical profile](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#technical-profile)
+4. [History of the game](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#history-of-the-game)
 
 # Genre
 **Street Fighter 2: The World Warrior** is a competetive fighting game where the player controls a character and engages in close combat with an opponent (which can be either an AI or controlled by another player) in a series of best-two-out-of-three matches. The objective of each round is to defeat the enemy before the timer runs out. Players have to master techniques such as blocking, counter-attacking, and chaining attacks together into "combos". 

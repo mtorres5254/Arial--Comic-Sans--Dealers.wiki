@@ -59,6 +59,9 @@ We are going to use the technical profile for the **Super NES(SNES)** system bec
 * Left and right sides are free of any ports.
 
 The loading bay surface is curved, both to invite interaction and to prevent food or drinks from being placed on the console and spilling as had happened with the flat surfaced NES.
+
 The ABS plastic used in the case has made the gray color of the case turn yellow within the years.
+
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/nintendo-super-snes-cart-gametrog.png)
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

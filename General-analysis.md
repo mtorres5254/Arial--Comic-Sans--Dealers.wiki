@@ -32,7 +32,7 @@ We are going to use the technical profile for the **Super NES(SNES)** system bec
 ### **Video**
 * S-PPU1 y S-PPU2 circuits. 
 * Resolutions: 
-1. Progressive: 256×224, 512×224, 256×239, 512×239
-2. Interlaced: 512×448, 512×478
+  - Progressive: 256×224, 512×224, 256×239, 512×239
+  - Interlaced: 512×448, 512×478
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

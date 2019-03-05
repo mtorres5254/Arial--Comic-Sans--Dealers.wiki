@@ -84,7 +84,9 @@ After the huge success of this game, Street Fighter II was followed by a series 
 
 ### Ports
 
-* **SNES**: The first home version produced by Capcom was the SNES version of Street Fighter II: The World Warrior, released on June 10, 1992 in Japan and in July in North America. This version introduced the 2-Player Versus Mode that allowed players to adjust their handicap and features a cheat code that allows two players to select the same character like in Champion Edition.
+Street Fighter II was first released for the Super Nintendo Entertainment System (SNES). It was the first game released on a 16-Megabit cartridge for this console. They had to modify many things from the arcade versions in order to simplify and fit in a smaller memory capacity. 
+
+Later on, many other platforms would release their own versions for their consoles. Game Boy, PlayStation, Xbox and even Nintendo Switch are examples of platforms that have released a version of Street Fighter II.
 
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

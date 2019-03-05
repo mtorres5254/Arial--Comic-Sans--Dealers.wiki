@@ -88,5 +88,7 @@ Street Fighter II was first released for the Super Nintendo Entertainment System
 
 Later on, many other platforms would release their own versions for their consoles. Game Boy, PlayStation, Xbox and even Nintendo Switch are examples of platforms that have released a version of Street Fighter II.
 
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ps1_street_fighter_collection_2_p_woub7r.jpg)
+
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

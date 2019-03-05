@@ -21,4 +21,8 @@ Before we jump into Street Fighter's similar games, we have to mention that due 
 
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/maxresdefault%20(1).jpg)
 
+# Technical Profile
+
+We are going to use the technical profile for the **Super NES(SNES)** system because it was the first console conversion of Capcom's arcade classic Street Fighter II
+
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page

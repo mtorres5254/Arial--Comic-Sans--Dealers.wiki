@@ -10,7 +10,7 @@
 The first game to feature fist fighting was Heavyweight Champ in 1976. Although Street Fighter II was not the first fighting game, it popularized and established the gameplay conventions of this genre. 
 
 ![Street Fighter II popularized the fighting game genre](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/sfIIken-1.jpg)
-> Street Fighter II popularized the fighting game genre
+`_Street Fighter II popularized the fighting game genre_`
 
 # Similar Games
 
@@ -86,6 +86,8 @@ The ABS plastic used in the case has made the gray color of the case turn yellow
 **Street Fighter II: The World Warrior** was developed and published by Capcom in 1991. Although the first Street Fighter didnt become too popular, Capcom decided to continue the series after the **Final Fight** success in the USA. About 35-40 people worked on Street Fighter II, with Noritaka Funamizu as the producer, and Akira Nishitani and Akira Yasuda in charge of the game and character design. The vast majority of the in-game music was composed by Yoko Shimomura. The game's development took two years. 
 
 Throughout the development, Noritaka Funamizu found a bug that, accidentally, helped the team to introduce a new feature known as the combos. 
+
+***
 
 After the huge success of this game, Street Fighter II was followed by a series of updated versions, each refining the gameplay mechanics, graphics, character roster, and other aspects of the game. These are all of Street Fighter II's versions:
 * Street Fighter II: The World Warrior - (1991)

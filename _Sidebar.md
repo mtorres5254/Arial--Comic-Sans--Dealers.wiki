@@ -9,9 +9,13 @@
 
 
 2. [General analysis](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis)
+
       -[Genre](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#genre)
+
       -[Similar Games](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#similar-games)
+
       -[Technical profile](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#technical-profile)
+
       -[History of the game](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#history-of-the-game)
 
 3. [Design](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design)

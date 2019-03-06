@@ -1,53 +1,53 @@
 - [Home](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Home)
 
  
-      -[Game Description](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki#game-description)
+     * [Game Description](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki#game-description)
 
-      -[Members](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki#members)
+     * [Members](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki#members)
 
-      -[Team Photo](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki#team-photo)
+     * [Team Photo](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki#team-photo)
 
 
 - [General analysis](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis)
 
-      -[Genre](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#genre)
+     * [Genre](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#genre)
 
-      -[Similar Games](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#similar-games)
+     * [Similar Games](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#similar-games)
 
-      -[Technical profile](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#technical-profile)
+     * [Technical profile](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#technical-profile)
 
-      -[History of the game](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#history-of-the-game)
+     * [History of the game](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis#history-of-the-game)
 
 - [Design](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design)
 
-      -[]()
+     * [hola]()
 
-      -[]()
+     * [hola]()
 
-      -[]()
+     * [hola]()
 
-      -[]()
+     * [hola]()
 
 - [UI](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI)
 
-      -[]()
+     * [hola]()
 
-      -[]()
+     * [hola]()
 
-      -[]()
+     * [hola]()
 
 - [Audio](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio)
 
-      -[Game Music](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio#game-music)
+     * [Game Music](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio#game-music)
 
-      -[SFX](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio#sfx)
+     * [SFX](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio#sfx)
 
 - [Art](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Art)
 
-      -[]()
+     * [hola]()
 
-      -[]()
+     * [hola]()
 
-      -[]()
+     * [hola]()
 
 - [External Links](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/External-Links)

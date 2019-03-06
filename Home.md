@@ -10,17 +10,17 @@ The success of Street Fighter II is credited with popularizing the fighting game
 ## Members
 Martí Torres
 
-* Management
+* CEO / Management
 * [mtorres5254](https://github.com/mtorres5254)
 
 Adrià Ávila
 
-* code
+* Code Master
 * [Avilgor](https://github.com/Avilgor)
 
 Xavier Trillo
 
-* Art/design
+* Art / design
 * [xatrilu](https://github.com/xatrilu)
 
 Juan Hernández 

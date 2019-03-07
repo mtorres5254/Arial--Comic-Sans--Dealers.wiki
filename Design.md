@@ -4,7 +4,7 @@ The story of Street Fighter II: The World Warrior, is quite simple. Since Street
 
 Each character has his own backstory and reasons to be in this tournament, we will explain and get in detail with all of the characters later on.
 
-![M.bison "Grandmasters"](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Grandmasters.jpg)
+![M.bison "Grandmasters"](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Grandmasters.jpg)
 
 > _Ryu vs one of the Grandmasters: M. Bison_
 

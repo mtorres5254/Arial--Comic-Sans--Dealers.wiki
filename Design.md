@@ -23,6 +23,16 @@ Each character has his own backstory and reasons to be in this tournament, we wi
 | ![Zangief](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Zangief-sf2-s1.gif)  |  Zangief | USSR  |   | 
 |  ![Dhalsim](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Classic-dhalsim.gif) |  Dhalsim | India  |   | 
  
+## Non-playable characters (Grandmasters)
+
+| Sprite  |  Name |Country   | Summary  |   
+|---|---|---|---|
+|  ![Balrog](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Sf2_balrog_anim.gif) | Balrog  | USA  |   |   
+| ![Vega](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Vega-oldstance.gif)  |  Vega | Spain  |   |   
+|  ![Sagat](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Sagat-sf2-stance1.gif) | Sagat  | Thailand  |   |   
+| ![M. Binson](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Bison-sf2-s1.gif)  | M. Binson  |  Unknown |   | 
+
+
 - Analysis of each level: difficulty, items / powerups, enemies / bosses. Collision layout.
 - Gameplay: Describe the mechanics of how the player actually plays the game. What rules
   does the game implement? What objects need to be defined, what events need to be raised,

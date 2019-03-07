@@ -4,6 +4,7 @@
   written using the main in-game font, followed by a short video in which the Capcom logo appears and disappears using a 
   transition effect.
 
+![Licensed By Nintendo](https://raw.githubusercontent.com/xatrilu/Imagenes-UI-Street-Fighter/master/Licensed%20By%20Nintendo.jpg)
 
   After this transition, the game title shows up, it gets closer, the company name and release date appear in screen, and 
   the subtitle “The World Warrior” comes together using a transition, giving visibility to the title screen.

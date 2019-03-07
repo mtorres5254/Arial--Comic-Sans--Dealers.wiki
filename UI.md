@@ -1,4 +1,4 @@
-- Workflow of menus: attract player, high scores, end game, etc.
+# Workflow of menus: attract player, high scores, end game, etc.
 
   As soon as the game starts, the first screen that the player is able to see is the message of “LICENSED BY NINTENDO”, 
   written using the main in-game font, followed by a short video in which the Capcom logo appears and disappears using a 

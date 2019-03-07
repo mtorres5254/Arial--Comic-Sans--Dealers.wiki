@@ -4,6 +4,7 @@
   written using the main in-game font, followed by a short video in which the Capcom logo appears and disappears using a 
   transition effect.
 
+
   After this transition, the game title shows up, it gets closer, the company name and release date appear in screen, and 
   the subtitle “The World Warrior” comes together using a transition, giving visibility to the title screen.
 

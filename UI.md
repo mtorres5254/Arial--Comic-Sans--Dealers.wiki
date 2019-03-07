@@ -16,5 +16,8 @@
   It is then when, in order to play de game, the player has to press the button “Start”. However if he or she waits long 
   enough, a new screen will appear showing the following attributes of one of the playable characters: 
 
+
+![Fight Demo](https://raw.githubusercontent.com/xatrilu/Imagenes-UI-Street-Fighter/master/Fight%20Demo.jpg)
+
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio) page
 

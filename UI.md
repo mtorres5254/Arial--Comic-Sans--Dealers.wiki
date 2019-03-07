@@ -11,6 +11,8 @@
   After this transition, the game title shows up, it gets closer, the company name and release date appear in screen, and 
   the subtitle “The World Warrior” comes together using a transition, giving visibility to the title screen.
 
+![Title Screen](https://raw.githubusercontent.com/xatrilu/Imagenes-UI-Street-Fighter/master/Title%20Screen.jpg)
+
   It is then when, in order to play de game, the player has to press the button “Start”. However if he or she waits long 
   enough, a new screen will appear showing the following attributes of one of the playable characters: 
 

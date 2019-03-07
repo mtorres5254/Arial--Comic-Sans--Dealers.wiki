@@ -14,14 +14,14 @@ Each character has his own backstory and reasons to be in this tournament, we wi
 
 | Sprite  | Name  |  Country | Summary  |  
 |---|---|---|---|
-|   |  Ryu |  Japan |   |   
-|   | Ken  |  USA |   |  
-|   | Edmond Honda  | Japan  |   |
-|   |  Guile | Usa  |   | 
-|   | Chun-Li  |  China |   | 
-|   |  Blanka | Brazil  |   | 
-|   |  Zangief | USSR  |   | 
-|   |  Dhalsim | India  |   | 
+| ![Ryu](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Sf-ryuold.gif)  |  Ryu |  Japan |   |   
+| ![Ken](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Ken_breathe.gif)  | Ken  |  USA |   |  
+|  ![E. Honda](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/EHonda_breathe.gif) | Edmond Honda  | Japan  |   |
+|  ![Guile](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Guile-oldstance.gif) |  Guile | Usa  |   | 
+|![Chun-Li](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/ChunLi_breathe.gif)   | Chun-Li  |  China |   | 
+|  ![Blanka](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Sf-blankaold.gif) |  Blanka | Brazil  |   | 
+| ![Zangief](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Zangief-sf2-s1.gif)  |  Zangief | USSR  |   | 
+|  ![Dhalsim](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Classic-dhalsim.gif) |  Dhalsim | India  |   | 
  
 - Analysis of each level: difficulty, items / powerups, enemies / bosses. Collision layout.
 - Gameplay: Describe the mechanics of how the player actually plays the game. What rules

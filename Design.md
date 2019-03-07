@@ -1,3 +1,10 @@
+# Narrative Structure
+
+The story of Street Fighter II: The World Warrior, is quite simple. Since Street Fighter is an arcade fighting game, all we know about the general background story is that a grand-tournament is being held and eight participants will compete to win and achieve their goals. In this single-player tournament, the player has to face off againt the other seven fighters and then beat four non-selectable-characters bosses known as "The Grandmasters". 
+
+Each character has his own backstory and reasons to be in this tournament, we will explain and get in detail with all of the characters later on.
+
+
 - Narrative structure: Description of the background storyline for the game
 - Analysis of each level: difficulty, items / powerups, enemies / bosses. Collision layout.
 - Gameplay: Describe the mechanics of how the player actually plays the game. What rules

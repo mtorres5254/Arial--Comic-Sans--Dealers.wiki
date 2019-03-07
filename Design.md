@@ -10,6 +10,19 @@ Each character has his own backstory and reasons to be in this tournament, we wi
 
 # Characters
 
+## Playable characters
+
+| Sprite  | Name  |  Country | Summary  |  
+|---|---|---|---|
+|   |  Ryu |  Japan |   |   
+|   | Ken  |  USA |   |  
+|   | Edmond Honda  | Japan  |   |
+|   |  Guile | Usa  |   | 
+|   | Chun-Li  |  China |   | 
+|   |  Blanka | Brazil  |   | 
+|   |  Zangief | USSR  |   | 
+|   |  Dhalsim | India  |   | 
+ 
 - Analysis of each level: difficulty, items / powerups, enemies / bosses. Collision layout.
 - Gameplay: Describe the mechanics of how the player actually plays the game. What rules
   does the game implement? What objects need to be defined, what events need to be raised,

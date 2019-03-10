@@ -1,6 +1,6 @@
-## Workflow of menus:
+# Workflow of menus:
 
-# Start and Title Screen:
+## Start and Title Screen:
 
 As soon as the game starts, the first screen that the player is able to see is the message of “Licensed by Nintendo”, written using the main in-game font, followed by a short video in which the Capcom logo appears and disappears using a transition effect. 
 
@@ -26,7 +26,7 @@ Once the “Start” button is pressed, the player accesses a new screen, where 
 
 ![Title Screen Selection](https://github.com/xatrilu/Imagenes-UI-Street-Fighter/blob/master/Title%20Screen%20Selection.jpg?raw=true)
 
-# Arcade Mode:
+## Arcade Mode:
 
 If the user chooses the option “Game Start”, he or she will be redirected to the character selection for the arcade mode. This screen consists of a world map containing all the characters home stages, the renders of all playable characters and a bigger render of the character selected in the right. Once a character is chosen by the player, a little animation will occur, where an airplane moves across the map and goes to one of the locations previously mentioned in order to start the fight.
 
@@ -66,7 +66,7 @@ If the player, however completes the game on the highest difficulty levels and w
     
 Finally, before sending the player to the title screen, the game will show the ranking with updated records. 
 
-# Vs Mode Option Menu
+## Vs Mode Option Menu
 
 If the option “Vs Battle” is chosen in the title screen, a character selection screen will appear, slightly different than the one in the arcade mode, where instead of the world map there are the Vs records, which track various statistics of the Vs mode for both in-game characters and for both players.
 
@@ -84,7 +84,7 @@ If, in this screen, either player presses the “Start” button, both of them w
 
 ![Vs Mode Options](https://github.com/xatrilu/Imagenes-UI-Street-Fighter/blob/master/Vs%20Options.jpg?raw=true)
 
-# Option Menu 
+## Option Menu 
 
 If the “Option Mode” is chosen in the title screen, a new screen will emerge which lets the players do the following actions:
 
@@ -97,9 +97,9 @@ If the “Option Mode” is chosen in the title screen, a new screen will emerge
 
 ![Option Menu](https://github.com/xatrilu/Imagenes-UI-Street-Fighter/blob/master/Option%20Mode.jpg?raw=true)
 
-## Heads Up Display (HUD) Analysis: 
+# Heads Up Display (HUD) Analysis: 
 
-# Battle UI 
+## Battle UI 
 
 ![Battle Screen UI](https://github.com/xatrilu/Imagenes-UI-Street-Fighter/blob/master/Battle%20Scene%20UI%20(Arcade%20Mode).jpg?raw=true)
 
@@ -110,7 +110,7 @@ If the “Option Mode” is chosen in the title screen, a new screen will emerge
 -Pink Color: Time left before the end of the round. 
 
 
-# Points UI
+## Points UI
 
 ![Winninh Bonus Points UI](https://github.com/xatrilu/Imagenes-UI-Street-Fighter/blob/master/Winning%20Round%20Bonus%20UI%20(Arcade%20Mode).jpg?raw=true)
 
@@ -124,7 +124,7 @@ If the “Option Mode” is chosen in the title screen, a new screen will emerge
 
 -Cyan Color: Total points. This amount of points is the result of the combination between the time point and the health points.
 
-# HUD in the VS Mode
+## HUD in the VS Mode
 
 ![Character Select UI](https://github.com/xatrilu/Imagenes-UI-Street-Fighter/blob/master/Character%20Select%20Screen%20UI%20(Vs%20Mode).jpg?raw=true)
 

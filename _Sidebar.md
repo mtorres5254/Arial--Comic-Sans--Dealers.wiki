@@ -20,11 +20,11 @@
 
 - [Design](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design)
 
-     * [hola]()
+     * [Narrative Structure](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#narrative-structure)
 
-     * [hola]()
+     * [Characters](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#characters)
 
-     * [hola]()
+     * [Non-playable Characters](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#non-playable-characters-grandmasters)
 
      * [hola]()
 

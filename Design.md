@@ -58,11 +58,11 @@ A student of Master Shen Long, Ryu has developed into a pure warrior. He has dev
 **Close attacks**: Shoulder throw, Back roll
 
 **Special moves**:
-* Fireball: By summoning all of his will, and channeling it through his hands, Ryu can create an energy wave or “HADOKEN”. This move drains most of Ryu’s energy and it takes him a few seconds to recover from it.
+* [Fireball](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#fireball): By summoning all of his will, and channeling it through his hands, Ryu can create an energy wave or “HADOKEN”. This move drains most of Ryu’s energy and it takes him a few seconds to recover from it.
 
-* Dragon Punch: Using the ancient word, “SHORYUKEN”, Ryu can call forth the power of Dragon and channel it through his punch. As he leaps into the air, Ryu and the power of the Dragon Punch are unstoppable. 
+* [Dragon Punch](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#dragon-punch): Using the ancient word, “SHORYUKEN”, Ryu can call forth the power of Dragon and channel it through his punch. As he leaps into the air, Ryu and the power of the Dragon Punch are unstoppable. 
 
-* Hurricane Kick: As he spins into the air, Ryu can create a small hurricane by saying “TATSU-MAKI-SEN-PU-KYAKU”. It knocks his opponent down with three quick kicks.
+* [Hurricane Kick](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#hurricane-kick): As he spins into the air, Ryu can create a small hurricane by saying “TATSU-MAKI-SEN-PU-KYAKU”. It knocks his opponent down with three quick kicks.
 
 ### KEN
 
@@ -82,11 +82,11 @@ A disciple of the Shotokan school of karate, Ken Masters is a natural athlete. U
 **Close attacks**: Shoulder throw, Back roll
 
 **Special moves**:
-* Fireball: By summoning all of his will, and channeling it through his hands, Ryu can create an energy wave or “HADOKEN”. This move drains most of Ryu’s energy and it takes him a few seconds to recover from it.
+* [Fireball](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#fireball): By summoning all of his will, and channeling it through his hands, Ryu can create an energy wave or “HADOKEN”. This move drains most of Ryu’s energy and it takes him a few seconds to recover from it.
 
-* Dragon Punch: Using the ancient word, “SHORYUKEN”, Ryu can call forth the power of Dragon and channel it through his punch. As he leaps into the air, Ryu and the power of the Dragon Punch are unstoppable. 
+* [Dragon Punch](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#dragon-punch): Using the ancient word, “SHORYUKEN”, Ryu can call forth the power of Dragon and channel it through his punch. As he leaps into the air, Ryu and the power of the Dragon Punch are unstoppable. 
 
-* Hurricane Kick: As he spins into the air, Ryu can create a small hurricane by saying “TATSU-MAKI-SEN-PU-KYAKU”. It knocks his opponent down with three quick kicks.
+* [Hurricane Kick](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#hurricane-kick): As he spins into the air, Ryu can create a small hurricane by saying “TATSU-MAKI-SEN-PU-KYAKU”. It knocks his opponent down with three quick kicks.
 
 ### CHUN-LI
 
@@ -107,9 +107,9 @@ Unlike many of the other contestants, Chun Li has not entered the tournament for
 
 **Special moves:**
 
-* Lighting Kick: Years of training has allowed to Chun Loi to develop a series of powerful kicks which strike like lightning.
+* [Lightning Kick](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#lightning-kick): Years of training has allowed to Chun Loi to develop a series of powerful kicks which strike like lightning.
 
-* Whirlwind Kick: Not to be outdone by Ken and Ryu’s Hurricane Kick, Chun Li uses this move to confuse her opponents.
+* [Whirlwind Kick](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#whirlwind-kick): Not to be outdone by Ken and Ryu’s Hurricane Kick, Chun Li uses this move to confuse her opponents.
 
 ### ZANGIEF
 
@@ -129,9 +129,9 @@ Many believe that Zangief entered the tournament out of his fierce respect for h
 **Close attacks**: Power Slam, Pile Driver, Back Slam, Back Breaker, Alley Oop, Head Bite, Stomach Pump.
 
 **Special moves**:
-* Spinning Clothesline: Copied from the famous professional wrestler Mike Haggar, Zangief uses his Spinning Clothesline to clobber opponents and to avoid fireballs.
+* [Spinning Clothesline](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#spinning-clothesline): Copied from the famous professional wrestler Mike Haggar, Zangief uses his Spinning Clothesline to clobber opponents and to avoid fireballs.
 
-* Spinning Pile Driver: After seeing the boring pile driver used by professional wrestlers, Zangief decided to add his own twist and grind his opponents into the ground.
+* [Spinning Pile Driver](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#spinning-pile-driver): After seeing the boring pile driver used by professional wrestlers, Zangief decided to add his own twist and grind his opponents into the ground.
 
 ### DHALSIM
 
@@ -152,9 +152,9 @@ Over the course of his life, Dhalsim has sought to unify his mind, body and soul
 
 **Special Moves:**
 
-* Yoga fire: By tapping mystical energies from deep within himself, Dhalsim can hurl a ball of flame that incinerate anything it touches.
+* [Yoga Fire](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#yoga-fire): By tapping mystical energies from deep within himself, Dhalsim can hurl a ball of flame that incinerate anything it touches.
 
-* Yoga Flame: Used for close attacks, Dhalsim can tap mystical energies to spew forth a cloud flame.
+* [Yoga flame](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#yoga-flame): Used for close attacks, Dhalsim can tap mystical energies to spew forth a cloud flame.
 
 ### GUILE
 
@@ -175,9 +175,9 @@ An ex-member of the elite Special Forces team, Guile and his co-pilot Charlie we
 **Close attacks**:  Shoulder Throw, Back breaker, Knee drop, Suplex.
 
 **Special attacks:**
-* Sonic Boom: By whipping his hands and arms through the air, Guile is able to create a burst of energy called the Sonic Boom. This energy burst speeds towards an opponents and momentarily stun anyone it hits.
+* [Sonic Boom](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#sonic-boom): By whipping his hands and arms through the air, Guile is able to create a burst of energy called the Sonic Boom. This energy burst speeds towards an opponents and momentarily stun anyone it hits.
 
-* Flash Kick: Similar to the Sonic Boom, Guile is also able to cause a momentary wall of energy by whipping his feet into the air as he does a backflip. 
+* [Flash Kick](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#flash-kick): Similar to the Sonic Boom, Guile is also able to cause a momentary wall of energy by whipping his feet into the air as he does a backflip. 
 
 ### BLANKA
 
@@ -197,9 +197,9 @@ Very little is known about this bizarre fighter from the jungles of Brazil. For 
 **Close attacks**: Head Bite, Double Knee, Head Butt.
 
 **Special moves:**
-* Electricity: Using a technique he learned from electric eels, Blanka can channel up to 1,000 volts through his skin. Anyone who tries to grab him during this time is in for a shocking discovery. 
+* [Electricity](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#electricity): Using a technique he learned from electric eels, Blanka can channel up to 1,000 volts through his skin. Anyone who tries to grab him during this time is in for a shocking discovery. 
 
-* Rolling attack: Rolling himself into a ball, Blanka can launch himself like a human projectile. Blanka’s rolling attack can inflict a huge amount of damage on an opponent, but if Blanka is hit during the attack, he will lose great deal of strength.
+* [Rolling Attack](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#rolling-attack): Rolling himself into a ball, Blanka can launch himself like a human projectile. Blanka’s rolling attack can inflict a huge amount of damage on an opponent, but if Blanka is hit during the attack, he will lose great deal of strength.
 
 ### EDMOND HONDA
 
@@ -219,9 +219,9 @@ Edmond Honda has been trained since birth to take his place as the greatest sumo
 **Close Attacks**: Shoulder Throw, Bear Hug, Knee Bash.
 
 **Special Moves:**
-* Hundred hand slap: Trough years of training, honda has been able to build up the speed of his punches. His hands now move so quickly they are merely a blur.
+* [Hundred Hand Slap](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#hundred-hand-slap): Trough years of training, honda has been able to build up the speed of his punches. His hands now move so quickly they are merely a blur.
 
-* Sumo Head Butt: Using his great leg strenght and the traditional sumo grunt, Honda can propel himself head first into his opponent. Best at short range, Honda’s Sumo Head Butt only inflicts a fair amount of damage.
+* [Sumo Head Butt](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#sumo-head-butt): Using his great leg strenght and the traditional sumo grunt, Honda can propel himself head first into his opponent. Best at short range, Honda’s Sumo Head Butt only inflicts a fair amount of damage.
  
 
 # Stages

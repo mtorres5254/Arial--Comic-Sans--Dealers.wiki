@@ -7,39 +7,51 @@
 # Game Stages
 
 **Balrog** 
-![Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/Balrog-SF2-Stage.png)
+
+![Balrog Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/Balrog-SF2-Stage.png)
 
 **Blanka** 
+
 ![Blanka stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Blanka-SF2-Stage.png)
 
 **Chun-Li** 
+
 ![Chun-Li stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Chun-Li-SF2-Stage.png)
 
 **Dhalsim** 
+
 ![Dhalsim stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Dhalsim-SF2-Stage.png)
 
 **E.Honda** 
+
 ![E.Honda Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/E.Honda-SF2-Stage.png)
 
 **Guile** 
+
 ![Guile stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Guile-SF2-Stage.png)
 
 **Ken** 
+
 ![Ken Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Ken-SF2-Stage.png)
 
 **M.Bison** 
+
 ![M. Binson stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/M.Bison-SF2-Stage.png)
 
 **Ryu** 
-![Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/Ryu-SF2-Stage.png)
+
+![Ryu Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Ryu-SF2-Stage.png)
 
 **Sagat** 
+
 ![Sagat Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Sagat-SF2-Stage.png)
 
 **Vega** 
+
 ![Vega stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Vega-SF2-Stage.png)
 
 **Zangief** 
+
 ![Zangief stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Zangief-SF2-Stage.png)
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/External-links) page

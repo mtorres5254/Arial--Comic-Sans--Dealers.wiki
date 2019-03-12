@@ -148,6 +148,7 @@ Many believe that Zangief entered the tournament out of his fierce respect for h
 Over the course of his life, Dhalsim has sought to unify his mind, body and soul through the discipline of Yoga. Now, as he nears his goal, Dhalsim must test himself and his skills before he can rise to a higher state of consciousness. By controlling his mind and body, Dhalsim is able to extend his arms and legs great distances. Hower, Dhalsim's greatest skill is his patience. He knows that he does not stand a chance in a slugging match. Instead, he concentrates on using his unique abilities to keep his enemies at a distance and to slowly wear them down. While Dhalsim will do everything he can to win, he will never hurt his opponent more than necessary.
 
 **Close attacks:**  Yoga Nugie, Arm throw, Head Butt, Spinning Attack.
+
 **Special Moves:**
 
 * Yoga fire: By tapping mystical energies from deep within himself, Dhalsim can hurl a ball of flame that incinerate anything it touches.
@@ -171,6 +172,7 @@ Over the course of his life, Dhalsim has sought to unify his mind, body and soul
 An ex-member of the elite Special Forces team, Guile and his co-pilot Charlie were captured during a mission in Thailand six years ago. After many months of imprisonment, he and Charlie managed to escape from their jungle prison. During the perilous trek to civilisation, Charlie was recaptured and Guile has been consumed by vengeance ever since. Guile's calm and emotionless exterior hides rage inside. Driven by his need for revenge, he will let nothing stand in his way. Using a unique blend of Special Forces training and street fighting skills, Guile is a force to be reckoned with.
 
 **Close attacks**:  Shoulder Throw, Back breaker, Knee drop, Suplex.
+
 **Special attacks:**
 * Sonic Boom: By whipping his hands and arms through the air, Guile is able to create a burst of energy called the Sonic Boom. This energy burst speeds towards an opponents and momentarily stun anyone it hits.
 
@@ -189,6 +191,7 @@ An ex-member of the elite Special Forces team, Guile and his co-pilot Charlie we
 Very little is known about this bizarre fighter from the jungles of Brazil. For years, the natives have reported seeing a half-man, half-beast roaming the rain forests. But, it was only within the last year, that the beast named Blanka appeared in the cities of Brazil and challenged any fighter who would dare oppose him. Normally passive and docile, when enraged Blanka attacks like an uncaged animal. Blanka uses his speed and agility to inflict maximum damage on his opponents. He often uses his claws and razor sharp teeth to shred his opponents into small pieces.
 
 **Close attacks**: Head Bite, Double Knee, Head Butt.
+
 **Special moves:**
 * Electricity: Using a technique he learned from electric eels, Blanka can channel up to 1,000 volts through his skin. Anyone who tries to grab him during this time is in for a shocking discovery. 
 
@@ -207,6 +210,7 @@ Very little is known about this bizarre fighter from the jungles of Brazil. For 
 Edmond Honda has been trained since birth to take his place as the greatest sumo wrestler to ever step into the ring. Upon receiving the title of “Yokozuna” or grand champion, Honda was shocked to learn that the rest of the world did not consider Sumo wrestling a true sport. Outraged, he has vowed to prove that Sumo wrestlers are the greatest fighters in the world
 
 **Close Attacks**: Shoulder Throw, Bear Hug, Knee Bash.
+
 **Special Moves:**
 * Hundrer hand slap: Trough years of training, honda has been able to build up the speed of his punches. His hands now move so quickly they are merely a blur.
 

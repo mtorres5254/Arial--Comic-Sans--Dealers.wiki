@@ -89,34 +89,56 @@ The fight takes place inside the large factory. The center of the arena contains
 
 ![Zangief stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Zangief-SF2-Stage.png)
 
-## Maharaja's Palace
+## Maharaja's Palace (INDIA)
+
+ Maharaja's Palace is Dhalsim's home stage in Street Fighter II, set in the palace of a Maharaja from India. The room Dhalsim faces his opponent has several elephants and a picture of the Hindu deity Ganesha.
 
 ![Dhalsim stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Dhalsim-SF2-Stage.png)
 
-### Las Vegas
+### Las Vegas (USA)
+
+Las Vegas is Balrog's home stage. It is a city in Nevada, USA. The fight takes place in front of a casino with a neon sign that says "Golden Nugget: Nin-Nin Ball". Other neon signs can be seen nearby, such as "Wedding Chapel" and "Golden Goose". Many people are watching the fight in front of the building, and two women constantly walk back and forth. The floor of the arena contains the text "Las Vegas!".
 
 ![Balrog stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Balrog-SF2-Stage.png)
 
-### Flamenco Tabern
+### Flamenco Tabern (Spain)
+
+Flamenco Taber is Vega's home stage. It is located in "El Mesón de las Flores", somewhere in Spain. There's a wall that separates the fight, under it, there are some musicians playing and dancers. There are also a lot of people spectating the fight.
 
 ![Vega stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Vega-SF2-Stage.png)
 
-### Ayutthaya Ruins
+### Ayutthaya Ruins (Thailand)
+
+Ayutthaya Ruins is Sagat's home stage. Sagat used these ruins to practice spiritual training in order to defeat his major rival: Ryu. The stage consists of a huge white statue and some palms. 
 
 ![Sagat Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Sagat-SF2-Stage.png)
 
-### Temple Hideout
+### Temple Hideout (Thailand)
+
+Temple Hideout is M. Binson's home stage. The stage is set in Shadaloo's secret base in Thailand, in a temple with a bell and two breakable statues.  When the fight begins, the bells ring.
 
 ![M. Binson stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/M.Bison-SF2-Stage.png)
 
 
 ## Bonus Stages 
 
+In the Street Fighter II series, bonus stages consisted of beating up various inanimate objects. Though they are not optional, these stages are only purposed for gaining additional points to achieve a high score. There are three different stages:
+
 ### Car Stage
+
+In the car stage, the player has to destroy the car in under 40 seconds. Each hit to the car awards 100 points, and if all hits are landed successfully a maximum of 24400 points will be awarded along with 100 points per second left on the clock and a bonus 30,000 points for achieving a "perfect" round.  Players must destroy the left side of the car, then the right side, and then the body of the car from either side. The bonus stage takes place in a port town in the United States, and the stage is similar to Ken's stage, Battle Harbor.
+ 
 ![Car stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/SF2-Bonus-Stage-Car.png)
+
 ### Barrels Stage
+
+In the barrel stage, the player has to wait below for barrels to drop down from above and then smash them using any attack. At first glance there appears to be a 20-second timer, though it is actually a count for how many barrels are left.  Players must smash the barrels as they land to gain 1000 points each, which adds up to 20,000 points if all are broken. This combined with the 30,000 point "perfect" bonus will award the maximum score of 50,000. There is no time-limit.
+
 ![Barrels stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/SF2-Bonus-Stage-Barrels.png)
+
 ### Drums Stage
+
+In the drums stage, the player has to destroy in 40 seconds a pyramid made of oil drum cans set on fire. The oil drums sometimes will spread fire and hurt the player.
 
 ![Drums stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/SF2-Bonus-Stage-Flames.png)
 

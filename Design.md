@@ -334,6 +334,8 @@ In the drums stage, the player has to destroy in 40 seconds a pyramid made of oi
 
 ![Drums stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/SF2-Bonus-Stage-Flames.png)
 
+# Gameplay
+
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page
 

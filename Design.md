@@ -10,7 +10,11 @@ Each character has his own backstory and reasons to be in this tournament, we wi
 
 # Characters
 
-## Playable characters
+There are a total of 12 characters in Street Fighter II: The World Warrior. In this section, we are gonna split the non-playable characters (4) and the playable characters (8), which we are gonna go in more detail later on.  
+
+## Playable characters and non-playable characters (Intro)
+
+These are the eight playable characters available.
 
 | Sprite  | Name  |  Country | Summary  |  
 |---|---|---|---|
@@ -23,7 +27,9 @@ Each character has his own backstory and reasons to be in this tournament, we wi
 | ![Zangief](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Zangief-sf2-s1.gif)  |  Zangief | USSR  | Zangief is a Russian bear-wrestler. He enters to represent Russia in the tournament.  | 
 |  ![Dhalsim](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Classic-dhalsim.gif) |  Dhalsim | India  | Dhalsim is one of the most memorable fighters of the cast for his long reaching body stretching moves and flaming attacks. He formally was a pacifist, but entered to raise money for his poor village.   | 
  
-## Non-playable characters (Grandmasters)
+
+***
+Also known as "The Grandmasters", these are the four non-playable characters and bosses of the evil coorp Shadaloo.
 
 | Sprite  |  Name |Country   | Summary  |   
 |---|---|---|---|
@@ -31,6 +37,168 @@ Each character has his own backstory and reasons to be in this tournament, we wi
 | ![Vega](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Vega-oldstance.gif)  |  Vega | Spain  | Vega is a Spanish fighter under employment of Shadaloo. He uses a mixture of bullfighting and ninjutsu.  |   
 |  ![Sagat](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Sagat-sf2-stance1.gif) | Sagat  | Thailand  | Sagat is the previous tournament's champion. However, a post-fight altercation with challenger Ryu left him scarred both physically and in his pride. He enters to get revenge against Ryu. Sagat is also a member of Shadaloo.   |   
 | ![M. Binson](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Bison-sf2-s1.gif)  | M. Binson  |  Unknown | M. Binson is the leader of the criminal organization Shadaloo. He is the one who organizes the very tournament in the game. Bison has dark ambitions and is the enemy of several of the tournament's participants.  | 
+
+## Playable characters.
+
+### RYU
+
+***
+
+**Nationality:** Japanese.
+ 
+**Date of Birth:** July 21 
+
+**Height:** 5' 10" (or about 175 cm) 
+
+**Weight: ** 150 lbs. 
+
+**Blood Type:** O 
+
+A student of Master Shen Long, Ryu has developed into a pure warrior. He has devoted his entire life to the perfection of his fighting skills and has forsaken everything else in his life, Ryu has no home, no friends and no family. Instead, he wanders the globe seeking to test his skills against other fighters. Cool and calculating, Ryu is very patient in combat.
+
+**Close attacks**: Shoulder throw, Back roll
+
+**Special moves**:
+* Fireball: By summoning all of his will, and channeling it through his hands, Ryu can create an energy wave or “HADOKEN”. This move drains most of Ryu’s energy and it takes him a few seconds to recover from it.
+
+* Dragon Punch: Using the ancient word, “SHORYUKEN”, Ryu can call forth the power of Dragon and channel it through his punch. As he leaps into the air, Ryu and the power of the Dragon Punch are unstoppable. 
+
+* Hurricane Kick: As he spins into the air, Ryu can create a small hurricane by saying “TATSU-MAKI-SEN-PU-KYAKU”. It knocks his opponent down with three quick kicks.
+
+### KEN
+
+***
+
+**Date of Birth:** 2-14-1965
+
+**Height:** 6'0"
+
+**Weight:** 205lbs
+
+**Blood Type:** B
+
+A disciple of the Shotokan school of karate, Ken Masters is a natural athlete. Unfortunately, his natural fighting skill has fuelled his giant ego and he is constantly reminding his opponents that he is the greatest fighter of all time. For the past year, he's let his skills deteriorate and has spent most of his time on the beach with his girlfriend. Only a challenge from his old training partner, Ryu, has rekindled his fighting spirit. Brash and arrogant, Ken Masters loves to show off during a fight. After knocking his opponent senseless with his Fireball, he loves to stand over his opponents and laugh at them
+
+**Close attacks**: Shoulder throw, Back roll
+
+**Special moves**:
+* Fireball: By summoning all of his will, and channeling it through his hands, Ryu can create an energy wave or “HADOKEN”. This move drains most of Ryu’s energy and it takes him a few seconds to recover from it.
+
+* Dragon Punch: Using the ancient word, “SHORYUKEN”, Ryu can call forth the power of Dragon and channel it through his punch. As he leaps into the air, Ryu and the power of the Dragon Punch are unstoppable. 
+
+* Hurricane Kick: As he spins into the air, Ryu can create a small hurricane by saying “TATSU-MAKI-SEN-PU-KYAKU”. It knocks his opponent down with three quick kicks.
+
+### CHUN-LI
+
+***
+
+**Date of Birth:** 3-1-1968
+
+**Height:** 5'8"
+
+**Weight:** (she won't tell)
+
+**Blood Type:** A
+
+Unlike many of the other contestants, Chun Li has not entered the tournament for personal glory. Instead, she has been secretly tracking the movements of an international smuggling operation known as Shadoloo. The trail has lead her to the tournament and she now believes that one of the Grand Masters may have been responsible for the disappearance of her father. Stunned by her good looks, opponents often underestimate Chun Li's ability and find themselves flattened by a few well placed kicks. Chun Li's quest for justice guides her life, but at heart she is still a young girl who yearns to live a normal life.
+
+**Close attacks**: Shoulder Trhow, Head Stomp.
+
+**Special moves:**
+
+* Lighting Kick - Years of training has allowed to Chun Loi to develop a series of powerful kicks which strike like lightning.
+
+* Whirlwind Kick - Not to be outdone by Ken and Ryu’s Hurricane Kick, Chun Li uses this move to confuse her opponents.
+
+### ZANGIEF
+
+***
+
+**Date of Birth:** 6-1-1956
+
+**Height:** 7'0"
+
+**Weight:** 340lbs
+
+**Blood Type:** A
+
+Many believe that Zangief entered the tournament out of his fierce respect for his country, but they are only partially correct. Zangief loves his country, but he loves to stomp on his opponents even more. What else would you expect from a man who wrestles bears for fun? Good natured with a great sense of humor, Zangief loves to fight. He left the Russian Wrestling Federation because of lack of competition and now seeks suitable opponents wherever he can find them. Totally fearless, Zangief is more than willing to walk into a punch as long as he can grab his opponent and drive them into the pavement with his Spinning Pile Driver.
+
+**Close attacks**: Power Slam, Pile Driver, Back Slam, Back Breaker, Alley Oop, Head Bite, Stomach Pump.
+**Special moves**:
+* Spinning Clothesline: Copied from the famous professional wrestler Mike Haggar, Zangief uses his Spinning Clothesline to clobber opponents and to avoid fireballs.
+
+* Spinning Pile Driver: After seeing the boring pile driver used by professional wrestlers, Zangief decided to add his own twist and grind his opponents into the ground.
+
+### DHALSIM
+
+***
+
+**Date of Birth:** 11-22-1952
+**Height:** 6'0"
+**Weight:** 148lbs
+**Blood Type: **O
+
+Over the course of his life, Dhalsim has sought to unify his mind, body and soul through the discipline of Yoga. Now, as he nears his goal, Dhalsim must test himself and his skills before he can rise to a higher state of consciousness. By controlling his mind and body, Dhalsim is able to extend his arms and legs great distances. Hower, Dhalsim's greatest skill is his patience. He knows that he does not stand a chance in a slugging match. Instead, he concentrates on using his unique abilities to keep his enemies at a distance and to slowly wear them down. While Dhalsim will do everything he can to win, he will never hurt his opponent more than necessary.
+
+**Close attacks:**  Yoga Nugie, Arm throw, Head Butt, Spinning Attack.
+**Special Moves:**
+
+* Yoga fire: By tapping mystical energies from deep within himself, Dhalsim can hurl a ball of flame that incinerate anything it touches.
+* Yoga Flame: Used for close attacks, Dhalsim can tap mystical energies to spew forth a cloud flame.
+
+### GUILE
+
+***
+
+**Date of Birth:** 12-23-1960
+
+**Height:** 6'2"
+
+**Weight:** 224lbs
+
+**Blood Type:** O
+
+An ex-member of the elite Special Forces team, Guile and his co-pilot Charlie were captured during a mission in Thailand six years ago. After many months of imprisonment, he and Charlie managed to escape from their jungle prison. During the perilous trek to civilisation, Charlie was recaptured and Guile has been consumed by vengeance ever since. Guile's calm and emotionless exterior hides rage inside. Driven by his need for revenge, he will let nothing stand in his way. Using a unique blend of Special Forces training and street fighting skills, Guile is a force to be reckoned with.
+
+**Close attacks**:  Shoulder Throw, Back breaker, Knee drop, Suplex.
+**Special attacks:**
+* Sonic Boom: By whipping his hands and arms through the air, Guile is able to create a burst of energy called the Sonic Boom. This energy burst speeds towards an opponents and momentarily stun anyone it hits.
+* Flash Kick: Similar to the Sonic Boom, Guile is also able to cause a momentary wall of energy by whipping his feet into the air as he does a backflip. 
+
+### BLANKA
+
+***
+
+**Date of Birth:** 2-12-1966
+**Height:** 6'2"
+**Weight: **338lbs
+**Blood Type:** B
+
+Very little is known about this bizarre fighter from the jungles of Brazil. For years, the natives have reported seeing a half-man, half-beast roaming the rain forests. But, it was only within the last year, that the beast named Blanka appeared in the cities of Brazil and challenged any fighter who would dare oppose him. Normally passive and docile, when enraged Blanka attacks like an uncaged animal. Blanka uses his speed and agility to inflict maximum damage on his opponents. He often uses his claws and razor sharp teeth to shred his opponents into small pieces.
+
+**Close attacks**: Head Bite, Double Knee, Head Butt.
+**Special moves:**
+* Electricity: Using a technique he learned from electric eels, Blanka can channel up to 1,000 volts through his skin. Anyone who tries to grab him during this time is in for a shocking discovery. 
+
+* Rolling attack: Rolling himself into a ball, Blanka can launch himself like a human projectile. Blanka’s rolling attack can inflict a huge amount of damage on an opponent, but if Blanka is hit during the attack, he will lose great deal of strength.
+
+### EDMOND HONDA
+
+***
+
+**Date of birth:** 11-3-1960
+**Height: **6’2”
+**Weight: **304 lbs.
+**Blood Type: **A
+
+Edmond Honda has been trained since birth to take his place as the greatest sumo wrestler to ever step into the ring. Upon receiving the title of “Yokozuna” or grand champion, Honda was shocked to learn that the rest of the world did not consider Sumo wrestling a true sport. Outraged, he has vowed to prove that Sumo wrestlers are the greatest fighters in the world
+
+**Close Attacks**: Shoulder Throw, Bear Hug, Knee Bash.
+**Special Moves:**
+* Hundrer hand slap: Trough years of training, honda has been able to build up the speed of his punches. His hands now move so quickly they are merely a blur.
+* Sumo Head Butt: Using his great leg strenght and the traditional sumo grunt, Honda can propel himself head first into his opponent. Best at short range, Honda’s Sumo Head Butt only inflicts a fair amount of damage.
+ 
 
 # Stages
 
@@ -144,3 +312,5 @@ In the drums stage, the player has to destroy in 40 seconds a pyramid made of oi
 
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page
+
+

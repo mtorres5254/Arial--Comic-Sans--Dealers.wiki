@@ -388,6 +388,10 @@ Close attacks can only be used when two players are right next to each other. Th
 
 * **Holds**: Allows you to grab an enemy and then smash them repeatedly. For example, to do Blanka's Head Bite, Blanka must **push forward** and then push the **L** button.
 
+## Special moves
+
+Each character has developed his o her own special move for use in battle before mentioned in the [Playable characters](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#playable-characters) section. Special moves are very powerful, but they are also very diffcult to learn and master. Now we are going to see how to execute all the special movements before mentioned.
+
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page
 
 

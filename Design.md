@@ -59,11 +59,13 @@ Edo no Yu is E.Honda's home stage. It is set inside  of Kapukon Yu (a public bat
 
 ### Air Force Base
 
-Air Force Base is Guile's home stage. It has some of his colleagues cheering for the battle and a jet on the background with the text CAP RF512. The stage has two crates that can be broken. Guile went to the air force base while searching who killed his comrade Charlie Nash, his only clue being the name M. Bison. 
+Air Force Base is Guile's home stage. It has some of his colleagues cheering for the battle and a jet on the background with the text CAP RF512. Guile went to the air force base while searching who killed his comrade Charlie Nash, his only clue being the name M. Bison. 
 
 ![Guile stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Guile-SF2-Stage.png)
 
 ### Shopping District, Taiping Road
+
+Shopping Disctrict is Chun-Li's home stage in the Street Fighter II series, a shopping street in China. Chun-Li went to the crowded shopping district to investigate a possible drug route and ended in a street fight. There are several shops such as a meat shop and a salon, and sometimes Bicyclists speed up by the street.
 
 ![Chun-Li stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Chun-Li-SF2-Stage.png)
 

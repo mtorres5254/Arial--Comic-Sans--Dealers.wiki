@@ -344,7 +344,7 @@ We are gonna explain all the mechanics and gameplay taking in mind that we are p
 
 **Forward flip**: Used to jump forward
 
-**Jummp: **Used to jump straight up 
+**Jump:** Used to jump straight up 
 
 **Backward flip:** Used to jump backward
 
@@ -359,6 +359,8 @@ We are gonna explain all the mechanics and gameplay taking in mind that we are p
 ## Punches and kicks
 
 There are three basic punches and kicks in Street Fighter II.
+
+***
 
 **Light Punch**: Press Y button. Quick and low damage punch.
 

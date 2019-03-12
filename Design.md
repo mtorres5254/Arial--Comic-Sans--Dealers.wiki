@@ -366,19 +366,19 @@ There are three basic punches and kicks in Street Fighter II.
 
 ***
 
-* **Light Punch**: Press Y button. Quick and low damage punch.
+* **Light Punch** (lp): Press Y button. Quick and low damage punch.
 
-* **Medium Punch**: Press the X button. Does a fair amount of damage.
+* **Medium Punch** (mp): Press the X button. Does a fair amount of damage.
 
-* **Hard Punch**: Press the L button. Slow and large amount of damage.
+* **Hard Punch** (hp): Press the L button. Slow and large amount of damage.
 
 ***
 
-* **Light Kick**: Press B button. Quick and low damage kick.
+* **Light Kick** (lk): Press B button. Quick and low damage kick.
 
-* **Medium Kick**: Press the A button. Does a fair amount of damage.
+* **Medium Kick** (mk): Press the A button. Does a fair amount of damage.
 
-* **Hard Kick**: Press the R button. Slow and large amount of damage.
+* **Hard Kick** (hk): Press the R button. Slow and large amount of damage.
 
 ## Close attacks
 

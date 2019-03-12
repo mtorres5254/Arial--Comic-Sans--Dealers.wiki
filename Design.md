@@ -39,7 +39,9 @@ having their own stage. Bonus stages were also introduced for the first time.
 
 ## Character Stages
 
-### Suzaku Castle
+### Suzaku Castle (Ryu)
+
+Suzaku castle is ryu's home stage. It is set on the rooftops of the Suzaku Castle, 10 meters above the ground. It has breakable signs on it and it has been crossovered in several games such as Super Smash Bros.
 
 ![Ryu Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Ryu-SF2-Stage.png)
 

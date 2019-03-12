@@ -34,7 +34,33 @@ Each character has his own backstory and reasons to be in this tournament, we wi
 
 # Stages
 
-## Suzaku Castle
+## Character Stages
+
+### Suzaku Castle
+
+### Temple Hideout
+
+### Flamenco Tabern
+
+### Battle Harbor
+
+### Air Force Base
+
+### Las Vegas
+
+### Amazon River Basin
+
+### Maharaja's palace
+
+### Shopping District, Taiping Road
+
+### Ayutthaya Ruins
+
+### Big Factory
+
+### Kapukon Yu
+
+
 - Analysis of each level: difficulty, items / powerups, enemies / bosses. Collision layout.
 - Gameplay: Describe the mechanics of how the player actually plays the game. What rules
   does the game implement? What objects need to be defined, what events need to be raised,

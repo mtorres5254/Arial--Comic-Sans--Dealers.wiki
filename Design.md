@@ -39,21 +39,27 @@ having their own stage. Bonus stages were also introduced for the first time.
 
 ## Character Stages
 
-### Suzaku Castle (Ryu)
+### Suzaku Castle (Japan)
 
-Suzaku castle is ryu's home stage. It is set on the rooftops of the Suzaku Castle, 10 meters above the ground. It has breakable signs on it and it has been crossovered in several games such as Super Smash Bros.
+Suzaku castle is Ryu's home stage. It is set on the rooftops of the Suzaku Castle, 10 meters above the ground. It has breakable signs on it and it has been crossovered in several games such as Super Smash Bros.
 
 ![Ryu Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Ryu-SF2-Stage.png)
 
-### Battle Harbor
+### Battle Harbor (USA)
+
+Battle Harbor is Ken's home stage. It is a port near a sleepy small town of a city county. There are sveral people cheering and screaming for the fighters. This stage has made that several real ports organize street fights near them. 
 
 ![Ken Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Ken-SF2-Stage.png)
 
-### Kapukon Yu
+### Edo no Yu
+
+Edo no Yu is E.Honda's home stage. It is set inside  of Kapukon Yu (a public bath in Higashi Komagata, Japan that has been in business for over 60 years and E. Honda's favorite spot). Honda always takes a bath after practice, and he grew up in a large bath since a young age, loving it. The sumo ring is made of vinyl to avoid sanitation problems with the water. 
 
 ![E.Honda Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/E.Honda-SF2-Stage.png)
 
 ### Air Force Base
+
+Air Force Base is Guile's home stage. It has some of his colleagues cheering for the battle and a jet on the background with the text CAP RF512. The stage has two crates that can be broken. Guile went to the air force base while searching who killed his comrade Charlie Nash, his only clue being the name M. Bison. 
 
 ![Guile stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Guile-SF2-Stage.png)
 

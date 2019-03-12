@@ -337,7 +337,7 @@ In the drums stage, the player has to destroy in 40 seconds a pyramid made of oi
 # Gameplay
 
 We are gonna explain all the mechanics and gameplay taking in mind that we are playing in SNES, so, all the controls will be translated at the SNES controller.
-
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Gameplayimages/controles1.jpg)
 ## Movement
 
 **Forward**: Used to walk forward.

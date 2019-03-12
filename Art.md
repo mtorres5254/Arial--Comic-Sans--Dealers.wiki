@@ -4,45 +4,42 @@
 - Level art: Analysis of each level art and it’s tileset ready to be used as a png.
 
 
-# Game Levels
+# Game Stages
 
-Street Fighter offers us a wide range of playeable scenarios. Some of them refers to a real place, like Las Vegas. Apart from that, there are some special stages which have a different desing.
-
-
-**Balrog Stage** 
+**Balrog** 
 ![Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/Balrog-SF2-Stage.png)
 
-**Blanka Stage** 
-![Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/Blanka-SF2-Stage.png)
+**Blanka** 
+![Blanka stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Blanka-SF2-Stage.png)
 
-**Chun-Li Stage** 
-![Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/Chun-Li-SF2-Stage.png)
+**Chun-Li** 
+![Chun-Li stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Chun-Li-SF2-Stage.png)
 
-**Dhalsim Stage** 
-![Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/Dhalsim-SF2-Stage.png)
+**Dhalsim** 
+![Dhalsim stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Dhalsim-SF2-Stage.png)
 
-**E.Honda Stage** 
-![Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/E.Honda-SF2-Stage.png)
+**E.Honda** 
+![E.Honda Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/E.Honda-SF2-Stage.png)
 
-**Guile Stage** 
-![Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/Guile-SF2-Stage.png)
+**Guile** 
+![Guile stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Guile-SF2-Stage.png)
 
-**Ken Stage** 
-![Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/Ken-SF2-Stage.png)
+**Ken** 
+![Ken Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Ken-SF2-Stage.png)
 
-**M.Bison Stage** 
-![Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/M.Bison-SF2-Stage.png)
+**M.Bison** 
+![M. Binson stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/M.Bison-SF2-Stage.png)
 
-**Ryu Stage** 
+**Ryu** 
 ![Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/Ryu-SF2-Stage.png)
 
-**Sagat Stage** 
-![Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/Sagat-SF2-Stage.png)
+**Sagat** 
+![Sagat Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Sagat-SF2-Stage.png)
 
-**Vega Stage** 
-![Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/Vega-SF2-Stage.png)
+**Vega** 
+![Vega stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Vega-SF2-Stage.png)
 
-**Zangief Stage** 
-![Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/Zangief-SF2-Stage.png)
+**Zangief** 
+![Zangief stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Zangief-SF2-Stage.png)
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/External-links) page

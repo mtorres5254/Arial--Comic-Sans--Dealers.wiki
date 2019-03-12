@@ -344,21 +344,21 @@ We are gonna explain all the mechanics and gameplay taking in mind that we are p
 
 ## Movement
 
-**Forward**: Used to walk forward.
+**Forward** (F): Used to walk forward.
 
-**Forward flip**: Used to jump forward
+**Forward flip** (FF): Used to jump forward
 
-**Jump:** Used to jump straight up 
+**Jump** (J): Used to jump straight up 
 
-**Backward flip:** Used to jump backward
+**Backward flip** (BF): Used to jump backward
 
-**Back defense:** Used to block high attacks from enemy
+**Back defense** (BD): Used to block high attacks from enemy
 
-**Defensive crouch:** Used to block low attacks from enemy
+**Defensive crouch** (DC): Used to block low attacks from enemy
 
-**Crouch:** Used to crouch
+**Crouch** (C): Used to crouch
 
-**Offensive crouch:** Used to make low attacks.
+**Offensive crouch** (OC): Used to make low attacks.
 
 ## Punches and kicks
 
@@ -391,6 +391,8 @@ Close attacks can only be used when two players are right next to each other. Th
 ## Special moves
 
 Each character has developed his o her own special move for use in battle before mentioned in the [Playable characters](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#playable-characters) section. Special moves are very powerful, but they are also very diffcult to learn and master. Now we are going to see how to execute all the special movements before mentioned.
+
+
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page
 

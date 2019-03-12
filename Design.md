@@ -138,8 +138,11 @@ Many believe that Zangief entered the tournament out of his fierce respect for h
 ![Dhalsim Avatr](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Characters%20Avatar/Dhalsim%20avatar.gif)
 
 **Date of Birth:** 11-22-1952
+
 **Height:** 6'0"
+
 **Weight:** 148lbs
+
 **Blood Type: **O
 
 Over the course of his life, Dhalsim has sought to unify his mind, body and soul through the discipline of Yoga. Now, as he nears his goal, Dhalsim must test himself and his skills before he can rise to a higher state of consciousness. By controlling his mind and body, Dhalsim is able to extend his arms and legs great distances. Hower, Dhalsim's greatest skill is his patience. He knows that he does not stand a chance in a slugging match. Instead, he concentrates on using his unique abilities to keep his enemies at a distance and to slowly wear them down. While Dhalsim will do everything he can to win, he will never hurt his opponent more than necessary.
@@ -154,7 +157,8 @@ Over the course of his life, Dhalsim has sought to unify his mind, body and soul
 ### GUILE
 
 ***
-![Guile Avatar](https://www.youtube.com/watch?v=tJPBO_gRhfMhttps://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Characters%20Avatar/Guile%20avatar.gif)
+
+![Guile avatar](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Characters%20Avatar/Guile%20avatar.gif)
 
 **Date of Birth:** 12-23-1960
 

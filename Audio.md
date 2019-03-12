@@ -14,14 +14,22 @@ Click [here](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/tree/mast
 |  [The World Warrior](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-02.%20The%20World%20Warrior.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/SF2%20Start%20logo.png)  |
 |  [Player Select](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-03.%20Player%20Select.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/SF2-Player%20Select.png)  |
 |  [Start Battle](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-04.%20Start%20Battle.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/SF2%20Versus%20charge.png)  |
-|  [Ryu](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-05.%20Ryu.ogg) | ![]()  |
-|  [E. Honda](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-06.%20E.Honda.ogg) | ![]()  |
-|  [Blanka](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-07.%20Blanka.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/Brazil%20Blanka.png)  |
-|  [Guile](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-08.%20Guile.ogg) | ![]()  |
-|  [Ken](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-09.%20Ken.ogg) | ![]()  |
-|  [Chun Li](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-10.%20Chun%20Li.ogg) | ![]()  |
-|  [Zangief](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-11.%20Zangief.ogg) | ![]()  |
-|  [Dhalsim](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-12.%20Dhalsim.ogg) | ![]()  |
+|  [Ryu - Japan](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-05.%20Ryu.ogg) | ![]()  |
+|  [Ryu - Japan (critical)]() | ![]()  |
+|  [E. Honda - Japan](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-06.%20E.Honda.ogg) | ![]()  |
+|  [E.Honda - Japan (critical)]() | ![]()  |
+|  [Blanka - Brazil](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-07.%20Blanka.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/Brazil%20Blanka.png)  |
+|  [Blanka - Brazil (critical)]() | ![]()  |
+|  [Guile - USA](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-08.%20Guile.ogg) | ![]()  |
+|  [Guile - USA (critical)]() | ![]()  |
+|  [Ken - USA](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-09.%20Ken.ogg) | ![]()  |
+|  [Ken - USA (critical)]() | ![]()  |
+|  [Chun Li - China](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-10.%20Chun%20Li.ogg) | ![]()  |
+|  [Chun Li - China (critical)]() | ![]()  |
+|  [Zangief - USSR](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-11.%20Zangief.ogg) | ![]()  |
+|  [Zangief - USSR (critical)]() | ![]()  |
+|  [Dhalsim - India](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-12.%20Dhalsim.ogg) | ![]()  |
+|  [Dhalsim - India (critical)]() | ![]()  |
 |  [End Battle](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-13.%20End%20Battle.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/Lose.png)  |
 |  [Continue...?](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-14.%20Continue....ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/Continue.png)  |
 |  [Game Over](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-15.%20Game%20Over!.ogg) | ![]()  |
@@ -45,6 +53,7 @@ Click [here](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/tree/mast
 |  [Credits](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-33.%20Credits.ogg) | ![]()  |
 |  [Pause](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-v-01.%20Pause.ogg) | ![]()  |
 |  [Fight!](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-v-02.%20Fight!.ogg) | ![]()  |
+|  [Bonus Stage]() | ![]()  |
 
 # SFX
 

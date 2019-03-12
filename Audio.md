@@ -36,10 +36,13 @@ Click [here](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/tree/mast
 |  [Ranking](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-16.%20Ranking.ogg) | ![]()  |
 |  [Here Comes A New Challenger!](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-17.%20Here%20Comes%20A%20New%20Challenger!.ogg) | ![]()  |
 |  [Bonus Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-18.%20Bonus%20Stage.ogg) | ![]()  |
-|  [M. Bison (jap) / Balrog (US, eur)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-19.%20M.%20Bison%20(jap)%2C%20Balrog%20(US%2C%20eur).ogg) | ![]()  |
-|  [Balrog (jap) / Vega (US, eur)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-20.%20Balrog%20(jap)%2C%20Vega%20(US%2C%20eur).ogg) | ![]()  |
+|  [M. Bison (jap) / Balrog (US, eur) - USA](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-19.%20M.%20Bison%20(jap)%2C%20Balrog%20(US%2C%20eur).ogg) | ![]()  |
+|  [M. Bison (jap) / Balrog (US, eur) - USA (critical)]() | ![]()  |
+|  [Balrog (jap) / Vega (US, eur) - Spain](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-20.%20Balrog%20(jap)%2C%20Vega%20(US%2C%20eur).ogg) | ![]()  |
+|  [Balrog (jap) / Vega (US, eur) - Spain (critical)]() | ![]()  |
 |  [Sagat](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-21.%20Sagat.ogg) | ![]()  |
-|  [Vega (jap) / M-Bison (US,eur)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-22.%20Vega%20(jap)%2C%20M-Bison%20(US%2Ceur).ogg) | ![]()  |
+|  [Vega (jap) / M-Bison (US,eur) - Thailand](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-22.%20Vega%20(jap)%2C%20M-Bison%20(US%2Ceur).ogg) | ![]()  |
+|  [Vega (jap) / M-Bison (US,eur) - Thailand (critical)]() | ![]()  |
 |  [Ryu's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-23.%20Ryu's%20Ending.ogg) | ![]()  |
 |  [E. Honda's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-24.%20E.Honda's%20Ending.ogg) | ![]()  |
 |  [Blanka's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-25.%20Blanka's%20Ending.ogg) | ![]()  |

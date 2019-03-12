@@ -336,6 +336,43 @@ In the drums stage, the player has to destroy in 40 seconds a pyramid made of oi
 
 # Gameplay
 
+We are gonna explain all the mechanics and gameplay taking in mind that we are playing in SNES, so, all the controls will be translated at the SNES controller.
+
+## Movement
+
+**Forward**: Used to walk forward.
+
+**Forward flip**: Used to jump forward
+
+**Jummp: **Used to jump straight up 
+
+**Backward flip:** Used to jump backward
+
+**Back defense:** Used to block high attacks from enemy
+
+**Defensive crouch:** Used to block low attacks from enemy
+
+**Crouch:** Used to crouch
+
+**Offensive crouch:** Used to make low attacks.
+
+## Punches and kicks
+
+There are three basic punches and kicks in Street Fighter II.
+
+**Light Punch**: Press Y button. Quick and low damage punch.
+
+**Medium Punch**: Press the X button. Does a fair amount of damage.
+
+**Hard Punch**: Press the L button. Slow and large amount of damage.
+
+***
+
+**Light Kick**: Press B button. Quick and low damage kick.
+
+**Medium Kick**: Press the A button. Does a fair amount of damage.
+
+**Hard Kick**: Press the R button. Slow and large amount of damage.
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page
 

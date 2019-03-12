@@ -27,10 +27,10 @@ Each character has his own backstory and reasons to be in this tournament, we wi
 
 | Sprite  |  Name |Country   | Summary  |   
 |---|---|---|---|
-|  ![Balrog](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Sf2_balrog_anim.gif) | Balrog  | USA  |   |   
-| ![Vega](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Vega-oldstance.gif)  |  Vega | Spain  |   |   
-|  ![Sagat](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Sagat-sf2-stance1.gif) | Sagat  | Thailand  |   |   
-| ![M. Binson](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Bison-sf2-s1.gif)  | M. Binson  |  Unknown |   | 
+|  ![Balrog](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Sf2_balrog_anim.gif) | Balrog  | USA  | Balrog is a boxer employed with M. Bison of Shadaloo. He fights purely with fists. |   
+| ![Vega](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Vega-oldstance.gif)  |  Vega | Spain  | Vega is a Spanish fighter under employment of Shadaloo. He uses a mixture of bullfighting and ninjutsu.  |   
+|  ![Sagat](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Sagat-sf2-stance1.gif) | Sagat  | Thailand  | Sagat is the previous tournament's champion. However, a post-fight altercation with challenger Ryu left him scarred both physically and in his pride. He enters to get revenge against Ryu. Sagat is also a member of Shadaloo.   |   
+| ![M. Binson](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Bison-sf2-s1.gif)  | M. Binson  |  Unknown | M. Binson is the leader of the criminal organization Shadaloo. He is the one who organizes the very tournament in the game. Bison has dark ambitions and is the enemy of several of the tournament's participants.  | 
 
 
 - Analysis of each level: difficulty, items / powerups, enemies / bosses. Collision layout.

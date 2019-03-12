@@ -270,7 +270,7 @@ The fight takes place inside the large factory. The center of the arena contains
 
 ![Zangief stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Zangief-SF2-Stage.png)
 
-## Maharaja's Palace (INDIA)
+## Maharaja's Palace (India)
 
  Maharaja's Palace is Dhalsim's home stage in Street Fighter II, set in the palace of a Maharaja from India. The room Dhalsim faces his opponent has several elephants and a picture of the Hindu deity Ganesha.
 

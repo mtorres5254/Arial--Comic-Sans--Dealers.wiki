@@ -32,7 +32,9 @@ Each character has his own backstory and reasons to be in this tournament, we wi
 |  ![Sagat](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Sagat-sf2-stance1.gif) | Sagat  | Thailand  | Sagat is the previous tournament's champion. However, a post-fight altercation with challenger Ryu left him scarred both physically and in his pride. He enters to get revenge against Ryu. Sagat is also a member of Shadaloo.   |   
 | ![M. Binson](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Bison-sf2-s1.gif)  | M. Binson  |  Unknown | M. Binson is the leader of the criminal organization Shadaloo. He is the one who organizes the very tournament in the game. Bison has dark ambitions and is the enemy of several of the tournament's participants.  | 
 
+# Stages
 
+## Suzaku Castle
 - Analysis of each level: difficulty, items / powerups, enemies / bosses. Collision layout.
 - Gameplay: Describe the mechanics of how the player actually plays the game. What rules
   does the game implement? What objects need to be defined, what events need to be raised,

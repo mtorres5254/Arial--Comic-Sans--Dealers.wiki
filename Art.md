@@ -8,7 +8,7 @@
 
 **Balrog** 
 
-![Balrog Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_Images/Balrog-SF2-Stage.png)
+![Balrog stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Balrog-SF2-Stage.png)
 
 **Blanka** 
 

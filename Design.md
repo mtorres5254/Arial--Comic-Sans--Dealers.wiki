@@ -50,7 +50,7 @@ Also known as "The Grandmasters", these are the four non-playable characters and
 
 **Height:** 5' 10" (or about 175 cm) 
 
-**Weight: ** 150 lbs. 
+**Weight:** 150 lbs. 
 
 **Blood Type:** O 
 

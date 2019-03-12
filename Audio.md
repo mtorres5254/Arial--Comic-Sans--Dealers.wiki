@@ -40,19 +40,20 @@ Click [here](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/tree/mast
 |  [M. Bison (jap) / Balrog (US, eur) - USA (critical)]() | > This track sounds when a player have low life  |
 |  [Balrog (jap) / Vega (US, eur) - Spain](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-20.%20Balrog%20(jap)%2C%20Vega%20(US%2C%20eur).ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Vega-SF2-Stage.png)  |
 |  [Balrog (jap) / Vega (US, eur) - Spain (critical)]() | > This track sounds when a player have low life  |
-|  [Sagat](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-21.%20Sagat.ogg) | ![]()  |
+|  [Sagat - Thailand](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-21.%20Sagat.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Sagat-SF2-Stage.png)  |
+|  [Sagat - Thailand (critical)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Audio/Musica/SF2-21.2.%20Sagat%20(critical).ogg) |  > This track sounds when a player have low life  |
 |  [Vega (jap) / M-Bison (US,eur) - Thailand](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-22.%20Vega%20(jap)%2C%20M-Bison%20(US%2Ceur).ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/M.Bison-SF2-Stage.png)  |
 |  [Vega (jap) / M-Bison (US,eur) - Thailand (critical)]() | > This track sounds when a player have low life  |
-|  [Ryu's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-23.%20Ryu's%20Ending.ogg) | ![]()  |
-|  [E. Honda's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-24.%20E.Honda's%20Ending.ogg) | ![]()  |
-|  [Blanka's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-25.%20Blanka's%20Ending.ogg) | ![]()  |
-|  [Guile's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-26.%20Guile's%20Ending.ogg) | ![]()  |
-|  [Ken's Ending (I)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-27.%20Ken's%20Ending%20(1).ogg) | ![]()  |
-|  [Ken's Ending (II)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-28.%20Ken's%20Ending%20(2).ogg) | ![]()  |
-|  [Chun Li's Ending (I)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-29.%20Chun%20Li's%20Ending%20(1).ogg) | ![]()  |
-|  [Chun Li's Ending (II)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-29.%20Chun%20Li's%20Ending%20(2).ogg) | ![]()  |
-|  [Zangief's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-31.%20Zangief's%20Ending.ogg) | ![]()  |
-|  [Dhalsim's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-32.%20Dhalsim's%20Ending.ogg) | ![]()  |
+|  [Ryu's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-23.%20Ryu's%20Ending.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/ryu_ending.png)  |
+|  [E. Honda's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-24.%20E.Honda's%20Ending.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/honda_ending.png)  |
+|  [Blanka's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-25.%20Blanka's%20Ending.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/blanka_ending.png)  |
+|  [Guile's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-26.%20Guile's%20Ending.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/guile_ending.png)  |
+|  [Ken's Ending (I)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-27.%20Ken's%20Ending%20(1).ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/ken_ending.png)  |
+|  [Ken's Ending (II)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-28.%20Ken's%20Ending%20(2).ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/ken_ending2.jpg)  |
+|  [Chun Li's Ending (I)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-29.%20Chun%20Li's%20Ending%20(1).ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/chunLi_ending_1.png)  |
+|  [Chun Li's Ending (II)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-29.%20Chun%20Li's%20Ending%20(2).ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/chunLi_ending_2.png)  |
+|  [Zangief's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-31.%20Zangief's%20Ending.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/zangief_ending.png)  |
+|  [Dhalsim's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-32.%20Dhalsim's%20Ending.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/dhalsim_ending.png)  |
 |  [Credits](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-33.%20Credits.ogg) | ![]()  |
 |  [Pause](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-v-01.%20Pause.ogg) | ![]()  |
 |  [Fight!](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-v-02.%20Fight!.ogg) | ![]()  |

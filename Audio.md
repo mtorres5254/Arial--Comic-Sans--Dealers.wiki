@@ -15,34 +15,34 @@ Click [here](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/tree/mast
 |  [Player Select](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-03.%20Player%20Select.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/SF2-Player%20Select.png)  |
 |  [Start Battle](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-04.%20Start%20Battle.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/SF2%20Versus%20charge.png)  |
 |  [Ryu - Japan](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-05.%20Ryu.ogg) | ![]()  |
-|  [Ryu - Japan (critical)]() | >   |
+|  [Ryu - Japan (critical)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Audio/Musica/SF2-05.2.%20Ryu%20(critical).ogg) | > This track sounds when a player have low life   |
 |  [E. Honda - Japan](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-06.%20E.Honda.ogg) | ![]()  |
-|  [E.Honda - Japan (critical)]() | ![]()  |
+|  [E.Honda - Japan (critical)]() | > This track sounds when a player have low life  |
 |  [Blanka - Brazil](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-07.%20Blanka.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/Brazil%20Blanka.png)  |
-|  [Blanka - Brazil (critical)]() | ![]()  |
+|  [Blanka - Brazil (critical)]() | > This track sounds when a player have low life  |
 |  [Guile - USA](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-08.%20Guile.ogg) | ![]()  |
-|  [Guile - USA (critical)]() | ![]()  |
+|  [Guile - USA (critical)]() | > This track sounds when a player have low life  |
 |  [Ken - USA](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-09.%20Ken.ogg) | ![]()  |
-|  [Ken - USA (critical)]() | ![]()  |
-|  [Chun Li - China](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-10.%20Chun%20Li.ogg) | ![]()  |
-|  [Chun Li - China (critical)]() | ![]()  |
+|  [Ken - USA (critical)]() | > This track sounds when a player have low life  |
+|  [Chun Li - China](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-10.%20Chun%20Li.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/China.png)  |
+|  [Chun Li - China (critical)]() | > This track sounds when a player have low life  |
 |  [Zangief - USSR](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-11.%20Zangief.ogg) | ![]()  |
-|  [Zangief - USSR (critical)]() | ![]()  |
-|  [Dhalsim - India](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-12.%20Dhalsim.ogg) | ![]()  |
-|  [Dhalsim - India (critical)]() | ![]()  |
+|  [Zangief - USSR (critical)]() | > This track sounds when a player have low life  |
+|  [Dhalsim - India](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-12.%20Dhalsim.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/India%20Dhalsim.png)  |
+|  [Dhalsim - India (critical)]() | > This track sounds when a player have low life  |
 |  [End Battle](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-13.%20End%20Battle.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/Lose.png)  |
 |  [Continue...?](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-14.%20Continue....ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/Continue.png)  |
 |  [Game Over](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-15.%20Game%20Over!.ogg) | ![]()  |
 |  [Ranking](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-16.%20Ranking.ogg) | ![]()  |
 |  [Here Comes A New Challenger!](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-17.%20Here%20Comes%20A%20New%20Challenger!.ogg) | ![]()  |
 |  [Bonus Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-18.%20Bonus%20Stage.ogg) | ![]()  |
-|  [M. Bison (jap) / Balrog (US, eur) - USA](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-19.%20M.%20Bison%20(jap)%2C%20Balrog%20(US%2C%20eur).ogg) | ![]()  |
-|  [M. Bison (jap) / Balrog (US, eur) - USA (critical)]() | ![]()  |
+|  [M. Bison (jap) / Balrog (US, eur) - USA](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-19.%20M.%20Bison%20(jap)%2C%20Balrog%20(US%2C%20eur).ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/USA%20Balrog.jpg)  |
+|  [M. Bison (jap) / Balrog (US, eur) - USA (critical)]() | > This track sounds when a player have low life  |
 |  [Balrog (jap) / Vega (US, eur) - Spain](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-20.%20Balrog%20(jap)%2C%20Vega%20(US%2C%20eur).ogg) | ![]()  |
-|  [Balrog (jap) / Vega (US, eur) - Spain (critical)]() | ![]()  |
+|  [Balrog (jap) / Vega (US, eur) - Spain (critical)]() | > This track sounds when a player have low life  |
 |  [Sagat](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-21.%20Sagat.ogg) | ![]()  |
-|  [Vega (jap) / M-Bison (US,eur) - Thailand](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-22.%20Vega%20(jap)%2C%20M-Bison%20(US%2Ceur).ogg) | ![]()  |
-|  [Vega (jap) / M-Bison (US,eur) - Thailand (critical)]() | ![]()  |
+|  [Vega (jap) / M-Bison (US,eur) - Thailand](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-22.%20Vega%20(jap)%2C%20M-Bison%20(US%2Ceur).ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/Thailand%20M.Bison.jpg)  |
+|  [Vega (jap) / M-Bison (US,eur) - Thailand (critical)]() | > This track sounds when a player have low life  |
 |  [Ryu's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-23.%20Ryu's%20Ending.ogg) | ![]()  |
 |  [E. Honda's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-24.%20E.Honda's%20Ending.ogg) | ![]()  |
 |  [Blanka's Ending](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-25.%20Blanka's%20Ending.ogg) | ![]()  |
@@ -56,7 +56,7 @@ Click [here](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/tree/mast
 |  [Credits](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-33.%20Credits.ogg) | ![]()  |
 |  [Pause](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-v-01.%20Pause.ogg) | ![]()  |
 |  [Fight!](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-v-02.%20Fight!.ogg) | ![]()  |
-|  [Bonus Stage]() | ![]()  |
+|  [Bonus Stage]() | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/Bonus%20stage.jpg)  |
 
 # SFX
 

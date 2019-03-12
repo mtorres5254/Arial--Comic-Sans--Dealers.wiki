@@ -43,7 +43,8 @@ Also known as "The Grandmasters", these are the four non-playable characters and
 ### RYU
 
 ***
- 
+ ![Ryu avatar](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Characters%20Avatar/Ryu%20avatar.gif)
+
 **Date of Birth:** July 21 
 
 **Height:** 5' 10" (or about 175 cm) 
@@ -66,6 +67,7 @@ A student of Master Shen Long, Ryu has developed into a pure warrior. He has dev
 ### KEN
 
 ***
+![Ken Avatar](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Characters%20Avatar/Ken%20avatar.gif)
 
 **Date of Birth:** 2-14-1965
 
@@ -89,6 +91,7 @@ A disciple of the Shotokan school of karate, Ken Masters is a natural athlete. U
 ### CHUN-LI
 
 ***
+![ChunLi avatar](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Characters%20Avatar/ChunLi%20Avatar.gif)
 
 **Date of Birth:** 3-1-1968
 
@@ -111,6 +114,7 @@ Unlike many of the other contestants, Chun Li has not entered the tournament for
 ### ZANGIEF
 
 ***
+![Zangief Avatar](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Characters%20Avatar/Zangief%20Avatar.gif)
 
 **Date of Birth:** 6-1-1956
 
@@ -131,6 +135,7 @@ Many believe that Zangief entered the tournament out of his fierce respect for h
 ### DHALSIM
 
 ***
+![Dhalsim Avatr](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Characters%20Avatar/Dhalsim%20avatar.gif)
 
 **Date of Birth:** 11-22-1952
 **Height:** 6'0"
@@ -149,6 +154,7 @@ Over the course of his life, Dhalsim has sought to unify his mind, body and soul
 ### GUILE
 
 ***
+![Guile Avatar](https://www.youtube.com/watch?v=tJPBO_gRhfMhttps://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Characters%20Avatar/Guile%20avatar.gif)
 
 **Date of Birth:** 12-23-1960
 
@@ -169,6 +175,7 @@ An ex-member of the elite Special Forces team, Guile and his co-pilot Charlie we
 ### BLANKA
 
 ***
+![Blanka avatar](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Characters%20Avatar/Blanka%20avatar.gif)
 
 **Date of Birth:** 2-12-1966
 **Height:** 6'2"
@@ -186,6 +193,7 @@ Very little is known about this bizarre fighter from the jungles of Brazil. For 
 ### EDMOND HONDA
 
 ***
+![Honda Avatar](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Characters%20Avatar/Honda%20avatar.gif)
 
 **Date of birth:** 11-3-1960
 **Height: **6’2”

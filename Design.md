@@ -34,6 +34,9 @@ Each character has his own backstory and reasons to be in this tournament, we wi
 
 # Stages
 
+There are 12 stages in Street Fighter II: The World Warrior in 8 different countries, with each character
+having their own stage. Bonus stages were also introduced for the first time. 
+
 ## Character Stages
 
 ### Suzaku Castle

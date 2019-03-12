@@ -14,7 +14,7 @@ Each character has his own backstory and reasons to be in this tournament, we wi
 
 | Sprite  | Name  |  Country | Summary  |  
 |---|---|---|---|
-| ![Ryu](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Sf-ryuold.gif)  |  Ryu |  Japan |   |   
+| ![Ryu](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Sf-ryuold.gif)  |  Ryu |  Japan | Ryu is a Japanese fighter who enters the tournament to test his fighting skills. Ryu is considered a "beginner" character, which means that is a character who is easy to master. Ryu is very famous for his Hadoken and Shoryuken attacks that we will see later on. Ryu and Sagat have a history, having first fought at the first World Warrior tournament.  |   
 | ![Ken](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Ken_breathe.gif)  | Ken  |  USA |   |  
 |  ![E. Honda](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/EHonda_breathe.gif) | Edmond Honda  | Japan  |   |
 |  ![Guile](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Guile-oldstance.gif) |  Guile | Usa  |   | 

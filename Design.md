@@ -185,8 +185,11 @@ An ex-member of the elite Special Forces team, Guile and his co-pilot Charlie we
 ![Blanka avatar](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Characters%20Avatar/Blanka%20avatar.gif)
 
 **Date of Birth:** 2-12-1966
+
 **Height:** 6'2"
+
 **Weight:** 338lbs
+
 **Blood Type:** B
 
 Very little is known about this bizarre fighter from the jungles of Brazil. For years, the natives have reported seeing a half-man, half-beast roaming the rain forests. But, it was only within the last year, that the beast named Blanka appeared in the cities of Brazil and challenged any fighter who would dare oppose him. Normally passive and docile, when enraged Blanka attacks like an uncaged animal. Blanka uses his speed and agility to inflict maximum damage on his opponents. He often uses his claws and razor sharp teeth to shred his opponents into small pieces.
@@ -204,8 +207,11 @@ Very little is known about this bizarre fighter from the jungles of Brazil. For 
 ![Honda Avatar](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Characters%20Avatar/Honda%20avatar.gif)
 
 **Date of birth:** 11-3-1960
+
 **Height:** 6’2”
+
 **Weight:** 304 lbs.
+
 **Blood Type: **A
 
 Edmond Honda has been trained since birth to take his place as the greatest sumo wrestler to ever step into the ring. Upon receiving the title of “Yokozuna” or grand champion, Honda was shocked to learn that the rest of the world did not consider Sumo wrestling a true sport. Outraged, he has vowed to prove that Sumo wrestlers are the greatest fighters in the world

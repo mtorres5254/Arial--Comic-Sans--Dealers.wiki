@@ -2,6 +2,13 @@
 - Sprites: All spritesheets as png with transparency: characters, items explosions, etc. This
   should include all animations and be ordered correctly (no memory dumps).
 
+# Sprite Sheets
+
+!(https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/Boxer,Claw,Ehonda1.png)
+!(https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/Blanka1.png)
+!(https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/Blanka2,Ehonda2.png)
+!(https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/Ehonda3.png)
+
 
 # Game Stages
 

@@ -51,29 +51,41 @@ Battle Harbor is Ken's home stage. It is a port near a sleepy small town of a ci
 
 ![Ken Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Ken-SF2-Stage.png)
 
-### Edo no Yu
+### Edo no Yu (Japan)
 
 Edo no Yu is E.Honda's home stage. It is set inside  of Kapukon Yu (a public bath in Higashi Komagata, Japan that has been in business for over 60 years and E. Honda's favorite spot). Honda always takes a bath after practice, and he grew up in a large bath since a young age, loving it. The sumo ring is made of vinyl to avoid sanitation problems with the water. 
 
 ![E.Honda Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/E.Honda-SF2-Stage.png)
 
-### Air Force Base
+### Air Force Base (USA)
 
 Air Force Base is Guile's home stage. It has some of his colleagues cheering for the battle and a jet on the background with the text CAP RF512. Guile went to the air force base while searching who killed his comrade Charlie Nash, his only clue being the name M. Bison. 
 
 ![Guile stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Guile-SF2-Stage.png)
 
-### Shopping District, Taiping Road
+### Shopping District, Taiping Road (China)
 
 Shopping Disctrict is Chun-Li's home stage in the Street Fighter II series, a shopping street in China. Chun-Li went to the crowded shopping district to investigate a possible drug route and ended in a street fight. There are several shops such as a meat shop and a salon, and sometimes Bicyclists speed up by the street.
 
 ![Chun-Li stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Chun-Li-SF2-Stage.png)
 
-### Amazon River Basin
+### Amazon River Basin (Brazil)
+
+Amazon River is Blanka's home stage. It is set in a town deep in the Amazon rainforest, where street fighters appear every day to get in a fight. But for the jungle king, Blanka, these fighters are nothing but kittens in front of him. Thi stage is set in the river and has a huge tree in the center of it. There are also several people cheering. 
 
 ![Blanka stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Blanka-SF2-Stage.png)
 
-### Big Factory
+### Big Factory (URSS)
+
+Big Factory is Zangief's home stage and it is set in Russia. After Zangief became famous for his fighting skills, the president called him and told him where would it be the perfect place to set fights.
+
+> President: "Please show the power of the Soviet Union to the people of the whole world, comrade Zangief. I wonder where would be a suitable place for a lot of spectators to go in..."
+
+> Zangief: "Ah, president, do you think that local big factory would be good? Everyone is familiar with it and I think they would enjoy my match."
+
+> President: "Well, that's okay over there. Moreover, it can be said that it is a triumph to the working class of our country. Do your best, comrade Zangief!"
+
+The fight takes place inside the large factory. The center of the arena contains the USSR mark, with some fences and chains nearby. Several people watch the fight.
 
 ![Zangief stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Zangief-SF2-Stage.png)
 

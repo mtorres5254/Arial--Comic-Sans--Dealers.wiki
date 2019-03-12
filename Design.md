@@ -41,35 +41,52 @@ having their own stage. Bonus stages were also introduced for the first time.
 
 ### Suzaku Castle
 
+
+![Ryu Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Ryu-SF2-Stage.png)
 ### Temple Hideout
+
+![M. Binson stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/M.Bison-SF2-Stage.png)
 
 ### Flamenco Tabern
 
+![Vega stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Vega-SF2-Stage.png)
 ### Battle Harbor
 
+![Ken Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Ken-SF2-Stage.png)
 ### Air Force Base
+
+![Guile stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Guile-SF2-Stage.png)
 
 ### Las Vegas
 
+![Balrog stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Balrog-SF2-Stage.png)
 ### Amazon River Basin
 
+![Blanka stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Blanka-SF2-Stage.png)
 ### Maharaja's palace
 
+![Dhalsim stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Dhalsim-SF2-Stage.png)
 ### Shopping District, Taiping Road
 
+![Chun-Li stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Chun-Li-SF2-Stage.png)
 ### Ayutthaya Ruins
 
+![Sagat Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Sagat-SF2-Stage.png)
 ### Big Factory
 
+![Zangief stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Zangief-SF2-Stage.png)
 ### Kapukon Yu
 
+![E.Honda Stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/E.Honda-SF2-Stage.png)
 ## Bonus Stages 
 
 ### Car Stage
-
+![Car stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/SF2-Bonus-Stage-Car.png)
 ### Barrels Stage
-
+![Barrels stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/SF2-Bonus-Stage-Barrels.png)
 ### Drums Stage
+
+![Drums stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/SF2-Bonus-Stage-Flames.png)
 
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page

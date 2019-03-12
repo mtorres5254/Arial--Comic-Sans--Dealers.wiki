@@ -392,7 +392,8 @@ Close attacks can only be used when two players are right next to each other. Th
 
 Each character has developed his or her own special moves to use in battle before mentioned in the [Playable characters](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#playable-characters) section. Special moves are very powerful, but they are also very diffcult to learn and master. Now we are going to see how to execute all the special movements before mentioned.
 
-* ### Fireball: Press (C+OC+F) in one continuous motion + any punch button.
+* ### Fireball
+      - Press (C+OC+F) in one continuous motion + any punch button.
 
 * ### Dragon Punch: 
 

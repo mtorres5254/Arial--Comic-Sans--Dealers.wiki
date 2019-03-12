@@ -22,7 +22,7 @@ Click [here](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/tree/mast
 |  [Blanka - Brazil (critical)]() | > This track sounds when a player have low life  |
 |  [Guile - USA](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-08.%20Guile.ogg) | ![]()  |
 |  [Guile - USA (critical)]() | > This track sounds when a player have low life  |
-|  [Ken - USA](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-09.%20Ken.ogg) | ![]()  |
+|  [Ken - USA](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-09.%20Ken.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/USA%20Ken.png)  |
 |  [Ken - USA (critical)]() | > This track sounds when a player have low life  |
 |  [Chun Li - China](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-10.%20Chun%20Li.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/China.png)  |
 |  [Chun Li - China (critical)]() | > This track sounds when a player have low life  |

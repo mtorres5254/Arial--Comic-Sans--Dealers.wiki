@@ -107,9 +107,9 @@ Unlike many of the other contestants, Chun Li has not entered the tournament for
 
 **Special moves:**
 
-* Lighting Kick - Years of training has allowed to Chun Loi to develop a series of powerful kicks which strike like lightning.
+* Lighting Kick: Years of training has allowed to Chun Loi to develop a series of powerful kicks which strike like lightning.
 
-* Whirlwind Kick - Not to be outdone by Ken and Ryu’s Hurricane Kick, Chun Li uses this move to confuse her opponents.
+* Whirlwind Kick: Not to be outdone by Ken and Ryu’s Hurricane Kick, Chun Li uses this move to confuse her opponents.
 
 ### ZANGIEF
 
@@ -219,7 +219,7 @@ Edmond Honda has been trained since birth to take his place as the greatest sumo
 **Close Attacks**: Shoulder Throw, Bear Hug, Knee Bash.
 
 **Special Moves:**
-* Hundrer hand slap: Trough years of training, honda has been able to build up the speed of his punches. His hands now move so quickly they are merely a blur.
+* Hundred hand slap: Trough years of training, honda has been able to build up the speed of his punches. His hands now move so quickly they are merely a blur.
 
 * Sumo Head Butt: Using his great leg strenght and the traditional sumo grunt, Honda can propel himself head first into his opponent. Best at short range, Honda’s Sumo Head Butt only inflicts a fair amount of damage.
  
@@ -393,9 +393,49 @@ Close attacks can only be used when two players are right next to each other. Th
 Each character has developed his or her own special moves to use in battle before mentioned in the [Playable characters](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#playable-characters) section. Special moves are very powerful, but they are also very diffcult to learn and master. Now we are going to see how to execute all the special movements before mentioned.
 
 * ### Fireball
-      - Press (C+OC+F) in one continuous motion + any punch button.
+       Press (C+OC+F) in one continuous motion + any punch button.
 
 * ### Dragon Punch: 
+       Press (F+C+OC) in one continuous motion + any punch button.
+
+* ### Hurricane Kick:
+       Press  (C+DC+BD) in one continuous motion + any kick button.
+
+*  ### Lightning Kick:
+       Press any kick button repeatedly.
+
+*  ### Whirlwind Kick:
+       Press (C) for 2 seconds + (J) + any kick button.
+
+*  ### Spinning Clothesline:
+       Press all three punch buttons simultaneously.
+
+*  ### Spinning Pile Driver:
+       Do a 360 degree rotation on the control pad + any punch button.
+
+*  ### Yoga Fire: 
+       Press (C+OC+F) in continuous motion + any punch button.
+
+*  ### Yoga Flame: 
+       Press (BD+DC+C+OC+F) in continuos motion + any punch button.
+
+*  ### Sonic Boom:
+       Hold (BD) for 2 seconds + (F) + any punch button.
+
+*  ### Flash kick:
+       Hold (C) for 2 seconds + (J) + any kick button.
+
+*  ### Electricity:
+       Press any punch button repeatedly.
+
+*  ### Rolling attack:
+       Hold (BD) for 2 seconds + (F) + any punch button.
+
+*  ### Hundred hand slap:
+       Press any punch button repeatedly.
+
+*  ### Sumo Head Butt:
+       Hold (BD) for 2 seconds + (F) + any punch button.
 
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page

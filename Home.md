@@ -10,7 +10,7 @@ The success of Street Fighter II is credited with popularizing the fighting game
 ## Members
 Martí Torres
 
-* CEO / Management
+* Management
 * [mtorres5254](https://github.com/mtorres5254)
 
 Adrià Ávila

@@ -15,7 +15,7 @@ Click [here](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/tree/mast
 |  [Player Select](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-03.%20Player%20Select.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/SF2-Player%20Select.png)  |
 |  [Start Battle](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-04.%20Start%20Battle.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/SF2%20Versus%20charge.png)  |
 |  [Ryu - Japan](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-05.%20Ryu.ogg) | ![]()  |
-|  [Ryu - Japan (critical)]() | ![]()  |
+|  [Ryu - Japan (critical)]() | >   |
 |  [E. Honda - Japan](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-06.%20E.Honda.ogg) | ![]()  |
 |  [E.Honda - Japan (critical)]() | ![]()  |
 |  [Blanka - Brazil](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Aduio/Musica/SF2-07.%20Blanka.ogg) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/Brazil%20Blanka.png)  |

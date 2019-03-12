@@ -12,7 +12,7 @@ After this transition, the game title shows up, it gets closer, the company name
 
 ![Title Screen](https://github.com/xatrilu/Imagenes-UI-Street-Fighter/blob/master/Title%20Screen.jpg?raw=true)
 
-It is then when, in order to play de game, the player has to press the “Start” button. However if he or she waits long enough, a new screen will be shown, revealing some information of one of the playable characters, and a gameplay video will be played. This video matches the previous character with another playable fighter at random and, along with the previous screen, gives an idea of how this character is and how it plays. 
+It is then when, in order to play the game, the player has to press the “Start” button. However if he or she waits long enough, a new screen will be shown, revealing some information of one of the playable characters, and a gameplay video will be played. This video matches the previous character with another playable fighter at random and, along with the previous screen, gives an idea of how this character is and how it plays. 
 
 ![Character Stats](https://github.com/xatrilu/Imagenes-UI-Street-Fighter/blob/master/Character%20Stats.jpg?raw=true)
 

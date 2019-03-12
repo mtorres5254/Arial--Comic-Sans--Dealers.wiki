@@ -43,8 +43,6 @@ Also known as "The Grandmasters", these are the four non-playable characters and
 ### RYU
 
 ***
-
-**Nationality:** Japanese.
  
 **Date of Birth:** July 21 
 

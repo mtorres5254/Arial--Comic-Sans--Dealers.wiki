@@ -366,19 +366,27 @@ There are three basic punches and kicks in Street Fighter II.
 
 ***
 
-**Light Punch**: Press Y button. Quick and low damage punch.
+* **Light Punch**: Press Y button. Quick and low damage punch.
 
-**Medium Punch**: Press the X button. Does a fair amount of damage.
+* **Medium Punch**: Press the X button. Does a fair amount of damage.
 
-**Hard Punch**: Press the L button. Slow and large amount of damage.
+* **Hard Punch**: Press the L button. Slow and large amount of damage.
 
 ***
 
-**Light Kick**: Press B button. Quick and low damage kick.
+* **Light Kick**: Press B button. Quick and low damage kick.
 
-**Medium Kick**: Press the A button. Does a fair amount of damage.
+* **Medium Kick**: Press the A button. Does a fair amount of damage.
 
-**Hard Kick**: Press the R button. Slow and large amount of damage.
+* **Hard Kick**: Press the R button. Slow and large amount of damage.
+
+## Close attacks
+
+Close attacks can only be used when two players are right next to each other. There are basically two basic categories: Throws and Holds.
+
+* **Throws**: Allows you to grab an enemy and toss them across the room. Some characters can do mid-air throws. The Ryu's signature throw over his shoulder can be realized pushing the **L** button while **pushing forward.**
+
+* **Holds**: Allows you to grab an enemy and then smash them repeatedly. For example, to do Blanka's Head Bite, Blanka must **push forward** and then push the **L** button.
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page
 

@@ -143,6 +143,7 @@ Over the course of his life, Dhalsim has sought to unify his mind, body and soul
 **Special Moves:**
 
 * Yoga fire: By tapping mystical energies from deep within himself, Dhalsim can hurl a ball of flame that incinerate anything it touches.
+
 * Yoga Flame: Used for close attacks, Dhalsim can tap mystical energies to spew forth a cloud flame.
 
 ### GUILE
@@ -162,6 +163,7 @@ An ex-member of the elite Special Forces team, Guile and his co-pilot Charlie we
 **Close attacks**:  Shoulder Throw, Back breaker, Knee drop, Suplex.
 **Special attacks:**
 * Sonic Boom: By whipping his hands and arms through the air, Guile is able to create a burst of energy called the Sonic Boom. This energy burst speeds towards an opponents and momentarily stun anyone it hits.
+
 * Flash Kick: Similar to the Sonic Boom, Guile is also able to cause a momentary wall of energy by whipping his feet into the air as he does a backflip. 
 
 ### BLANKA
@@ -195,6 +197,7 @@ Edmond Honda has been trained since birth to take his place as the greatest sumo
 **Close Attacks**: Shoulder Throw, Bear Hug, Knee Bash.
 **Special Moves:**
 * Hundrer hand slap: Trough years of training, honda has been able to build up the speed of his punches. His hands now move so quickly they are merely a blur.
+
 * Sumo Head Butt: Using his great leg strenght and the traditional sumo grunt, Honda can propel himself head first into his opponent. Best at short range, Honda’s Sumo Head Butt only inflicts a fair amount of damage.
  
 

@@ -495,6 +495,12 @@ The option mode allows the player to change characteristics of the game. You can
 
 ## Frame Data/Damage and Score points
 
+In the SNES version, the full life meter of each fighter consists of 175 single tiles, each of them "worth" 100 points. Therefore, the full life bar is "worth" 17500 points. By hitting an opponent with an attack, the life meter (naturally) decreases, until it reaches a point LOWER than zero. At this point, the round ends, either with the fighter having zero or more energy left being declared the winner of the round or with a double-KO.
+
+> Each attack after the first one has the tendency to add 100 points  of damage to the initial attack damage. This goes for all moves
+
+With each attack, you receive a determined amount of points. These points just give you information about high-scores and rankings.
+ 
 Next, we are going to detail all the frame data, damage and score points from all the characters and their respective moves and attacks. 
 
 * Misc: 

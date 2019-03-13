@@ -1,3 +1,23 @@
+### Page Content
+1. [Narrative structure](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#narrative-structure)
+2. [Characters](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#characters)
+   * [Playable characters and non-playable characters (Intro)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#playable-characters-and-non-playable-characters-intro)
+   * [Playable characters (Extended)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#playable-characters)
+3. [Endings](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#endings)
+4. [Stages](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#stages)
+   * [Bonus stages](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#bonus-stages)
+5. [Gameplay and mechanics](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#gameplay)
+   * [movement](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#movement)
+   * [Punches and kicks](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#punches-and-kicks)
+   * [Close attacks](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#close-attacks)
+   * [Special moves](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#special-moves)
+   * [Difficulty](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#difficulty)
+   * [The option mode](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#the-option-mode)
+   * [Frame data/Damage/Score](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#frame-datadamage-and-score-points)
+
+
+
+***
 # Narrative Structure
 
 The story of Street Fighter II: The World Warrior, is quite simple. Since Street Fighter is an arcade fighting game, all we know about the general background story is that a grand-tournament is being held and eight participants will compete to win and achieve their goals. In this single-player tournament, the player has to face off againts the other seven fighters and then beat four non-selectable-characters bosses known as "The Grandmasters". 
@@ -38,7 +58,7 @@ Also known as "The Grandmasters", these are the four non-playable characters and
 |  ![Sagat](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Sagat-sf2-stance1.gif) | Sagat  | Thailand  | Sagat is the previous tournament's champion. However, a post-fight altercation with challenger Ryu left him scarred both physically and in his pride. He enters to get revenge against Ryu. Sagat is also a member of Shadaloo.   |   
 | ![M. Binson](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Design%20images/Spritescharacters/Bison-sf2-s1.gif)  | M. Binson  |  Unknown | M. Binson is the leader of the criminal organization Shadaloo. He is the one who organizes the very tournament in the game. Bison has dark ambitions and is the enemy of several of the tournament's participants.  | 
 
-## Playable characters.
+## Playable characters (Extended).
 
 ### RYU
 
@@ -349,7 +369,7 @@ In the drums stage, the player has to destroy in 40 seconds a pyramid made of oi
 
 ![Drums stage](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/SF2-Bonus-Stage-Flames.png)
 
-# Gameplay
+# Gameplay and mechanics
 
 We are gonna explain all the mechanics and gameplay taking in mind that we are playing in SNES, so, all the controls will be translated at the SNES controller.
 

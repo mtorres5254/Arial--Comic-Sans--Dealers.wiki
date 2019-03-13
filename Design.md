@@ -549,18 +549,18 @@ Next, we are going to detail all the frame data, damage and score points from al
 
 |Attack   | Frames  | 
 |---|---|
-|  close st. punch | 4　**4**　2 <br> 6　**4**　4 <br> 6　**3　4**　17| 
-|  close st. kick | 6　**3**　3 <br> 6　**5**　7 <br> 7　**3　5**　17 |  
-|  far st. punch | 4　**4**　2 <br> 6　**4**　4 <br> 6　**3　4**　17|  
-|  far st. kick | 9　**4**　6 <br> 9　**4**　11  <br> 9　**6**　18|  
-|  cr. punch | 4　**8**　2 <br> 6　**8**　10 <br> 5　**4**　27|  
-|  cr. kick | 9　**3**　6 <br> 6　**3　6**　9 <br> 7　**6**　4　**8**　6|  
-|  neutral j. punch  | 11　**4**　28 <br> 7　**4　4**　28 <br> 7　**4**　32|  
-|  neutral j. kick | 7　**30**　6 <br> 7　**12**　24 <br> 7　**6**　30|  
+|  close st. punch | 4　**4**　2 <br> 6　**4**　4 <br> 6　**3　4**　17| 3300 <br> 3800 <br> 4500| 300 <br> 400 <br> 500|
+|  close st. kick | 6　**3**　3 <br> 6　**5**　7 <br> 7　**3　5**　17 | ? <br> 3800 <br> 4500/3600 | 500 <br> 500 <br> 500/400|
+|  far st. punch | 4　**4**　2 <br> 6　**4**　4 <br> 6　**3　4**　17|  3300 <br> 3800 <br> 4500| 300 <br> 400 <br> 500|
+|  far st. kick | 9　**4**　6 <br> 9　**4**　11  <br> 9　**6**　18|  3100 <br> 3600 <br> 4300 | 200 <br> 400 <br> 500|
+|  cr. punch | 4　**8**　2 <br> 6　**8**　10 <br> 5　**4**　27|  3100 <br> 3600 <br> 4300 | 200 <br> 400 <br> 500|
+|  cr. kick | 9　**3**　6 <br> 6　**3　6**　9 <br> 7　**6**　4　**8**　6|  3100 <br> 3600 <br> 4300 | 200 <br> 400 <br> 500|
+|  neutral j. punch  | 11　**4**　28 <br> 7　**4　4**　28 <br> 7　**4**　32|  3600 <br> 4000 <br> 4800 | 400 <br> 500 <br> 500|
+|  neutral j. kick | 7　**30**　6 <br> 7　**12**　24 <br> 7　**6**　30|  3300 <br> 3800 <br> 4500| 400 <br> 400 <br> 500|
 |  diagonal j. punch |  11　**4**　27 <br> 7　**4　4**　27 <br> 7　**4**　31| 
-|  diagonal j. kick | 7　**35** <br> 7　**35** (belly flop) <br> 7　**12**　23| 
-|  Hundred Hand Slap| 8　**4　4　4　4　4**　… <br> 8　**2　2　2　2　2**　… <br> 8　**1　1　1　1　1**　… | 
-|  Headbutt| 12　3　**3　53**　12　8 <br>  12　3　**3　53**　12　8 <br> 12　3　**3　53**　12　8|   
+|  diagonal j. kick | 7　**35** <br> 7　**35** (belly flop) <br> 7　**12**　23| 3300 <br> 3800 <br> 4500| 300 <br> 400 <br> 500|
+|  Hundred Hand Slap| 8　**4　4　4　4　4**　… <br> 8　**2　2　2　2　2**　… <br> 8　**1　1　1　1　1**　… | 4500 <br> 4500 <br> 5300| 500 <br> 500 <br> 1000|
+|  Headbutt| 12　3　**3　53**　12　8 <br>  12　3　**3　53**　12　8 <br> 12　3　**3　53**　12　8| 4800 | 500 |  
 
 ### Chun-Li 
 

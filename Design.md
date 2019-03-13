@@ -366,9 +366,8 @@ We are gonna explain all the mechanics and gameplay taking in mind that we are p
 
 ## Punches and kicks
 
-There are three basic punches and kicks in Street Fighter II.
+There are three basic punches and kicks in Street Fighter II:
 
-***
 
 * **Light Punch** (lp): Press **Y** button. Quick and low damage punch.
 

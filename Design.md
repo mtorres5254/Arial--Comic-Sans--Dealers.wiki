@@ -547,8 +547,8 @@ Next, we are going to detail all the frame data, damage and score points from al
 
 ### E. Honda
 
-|Attack   | Frames  | 
-|---|---|
+|Attack   | Frames  | Damage | Points |
+|---|---|---|---|
 |  close st. punch | 4　**4**　2 <br> 6　**4**　4 <br> 6　**3　4**　17| 3300 <br> 3800 <br> 4500| 300 <br> 400 <br> 500|
 |  close st. kick | 6　**3**　3 <br> 6　**5**　7 <br> 7　**3　5**　17 | ? <br> 3800 <br> 4500/3600 | 500 <br> 500 <br> 500/400|
 |  far st. punch | 4　**4**　2 <br> 6　**4**　4 <br> 6　**3　4**　17|  3300 <br> 3800 <br> 4500| 300 <br> 400 <br> 500|

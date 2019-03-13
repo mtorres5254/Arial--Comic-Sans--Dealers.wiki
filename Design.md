@@ -539,8 +539,8 @@ Next, we are going to detail all the frame data, damage and score points from al
 
 ### Ryu
 
-|Attack   | Frames  | Damage | Points | 
-|---|---|---|---|
+|Attack   | Frames  | Damage | Points | Hitbox diagram |
+|---|---|---|---|---|
 |  close st. punch light | 3　**4**　5 | 2600 | 100 |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-lp-s1.png) ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-lp-a.png) ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-lp-s1.png) ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-lp-r1.png) |
 |  close st. punch medium |4　**2**　17 | 3600 | 400 |
 |  close st. punch hard |4　**2　6**　23 | 4500 | 500 |
@@ -577,7 +577,7 @@ Next, we are going to detail all the frame data, damage and score points from al
 
 ### E. Honda
 
-|Attack   | Frames  | Damage | Points |
+|Attack   | Frames  | Damage | Points | 
 |---|---|---|---|
 |  close st. punch | 4　**4**　2 <br> 6　**4**　4 <br> 6　**3　4**　17| 3300 <br> 3800 <br> 4500| 300 <br> 400 <br> 500|
 |  close st. kick | 6　**3**　3 <br> 6　**5**　7 <br> 7　**3　5**　17 | ? <br> 3800 <br> 4500/3600 | 500 <br> 500 <br> 500/400|

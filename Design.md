@@ -576,7 +576,7 @@ Next, we are going to detail all the frame data, damage and score points from al
 |  neutral j. kick | 6　**39** <br> 6　**16**　23 <br> 3　**5　4　4**　29 | 2300 <br> 2800 <br> 3300| 100 <br> 200 <br> 300|
 |  diagonal j. punch | 6　**38** <br> 6　**16**　22 <br> 6　**8**　30 | 2600 <br> 3100 <br> 3600| 100 <br> 200 <br> 400|
 |  diagonal j. kick | 6　**38** <br> 6　**16**　22 <br> 6　**6　4　6**　22| 2600 <br> 3100 <br> 3600| 100 <br> 200 <br> 400|
-|  head stomp | 3　**41** |  
+|  head stomp | 3　**41** | ?? | ?? | 
 |  Lightning Kick| ?　**4　4　4　4　4** <br> ?　**2　2　2　2　2** <br> ?　**1　1　1　1　1** | 4800 | 500 | 
 |  Whirlwind Kick | 24　5　17　**3**　6　**2**　3　**1**　3　**1**　4　**1**　4　**2**　7　**3**　6　**5**　19 <br> 24　**5**　18　**3**　7　**2**　4　**1**　3　**1**　3　**1**　3　**1**　3　**2**　3　**2**　7　**3**　8　**5**　19 <br> 24　5　20　**3**　8　**2**　4　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**2**　4　**2**　8　**3**　6　5　19| 4800 | 500 |  
 
@@ -594,7 +594,7 @@ Next, we are going to detail all the frame data, damage and score points from al
 |  neutral j. kick | 5　**20**　13 <br> 5　**12**　21 <br> 5　**6**　27| 3300 <br> 3800 <br> 4300| 300 <br> 400 <br> 500| 
 |  diagonal j. punch | 5　**20**　13 <br> 5　**12**　21 <br> 5　**6**　27 | 3100 <br> 3600 <br> 4000| 200 <br> 400 <br> 500|
 |  diagonal j. kick | 5　**20**　13 <br> 5　**12**　21 <br> 5　**6**　27 | 3100 <br> 3600 <br> 4000| 200 <br> 400 <br> 500| 
-|  Headbutt | 8　**4　3　2**　12 | 
+|  Headbutt | 8　**4　3　2**　12 | ?? | ?? | 
 |  Electricity| 8　**4　4　4　4**　…　0 <br> 8　**2　2　2　2**　…　0 <br> 8　**1　1　1　1**　…　0 | 5800 | 1000 |
 |  Rolling attack| 0　**51**　0 <br> 0　**51**　0 <br> 0　**51**　0 | 4500 | 500 |
 
@@ -619,40 +619,40 @@ Next, we are going to detail all the frame data, damage and score points from al
 ### Guile
 |Attack   | Frames  | Damage | Points |
 |---|---|---|---|
-|  close st. punch | 3　**3**　8 <br> 4　**3**　12 <br> 4　**3**　29| 
-|  close st. kick | 5　**4**　6 <br> 7　**4**　6 <br> 6　**4**　9 |  
-|  far st. punch | 3　**3**　4 <br> 3　**2**　13 <br> 10　**5**　18|  
-|  far st. kick | 5　**4**　6 <br> 13　**5**　13 <br> 6　**5**　24 |  
-|  cr. punch |3　**3**　5 <br> 4　**4**　8 <br> 6　**4　12**　10 |  
-|  cr. kick | 7　**4**　7 <br> 8　**5**　7 <br> 8　**5**　28　**5**　10|  
-|  neutral j. punch  | 7　**40**　28 <br> 7　**20**　20 <br> 7　**8**　32|  
-|  neutral j. kick | 7　**40** <br> 7　**20**　20 <br> 6　**5**　36|  
-|  diagonal j. punch | 7　**40** <br> 7　**20**　20 <br> 7　**8**　32 | 
-|  diagonal j. kick | 7　**40** <br> 7　**20**　20 <br> 6　**5**　36| 
-|  Bazooka Knee| 10　**5**　7 |  
-|  Upside down kick| 16　**6**　16 |    
-|  Sonic boom| 10　20 | 
-|  Flash Kick| 5　**4**　4　**4**　26　0 <br> 5　**3**　4　**5**　33　0 <br> 5　**2**　4　**6**　49　0 | 
+|  close st. punch | 3　**3**　8 <br> 4　**3**　12 <br> 4　**3**　29| 2600 <br> 3600 <br> 4600| 100 <br> 400 <br> 500| 
+|  close st. kick | 5　**4**　6 <br> 7　**4**　6 <br> 6　**4**　9 | 3600 <br> 3600 <br> 4500| 100 <br> 400 <br> 500| 
+|  far st. punch | 3　**3**　4 <br> 3　**2**　13 <br> 10　**5**　18| 2300 <br> 3300 <br> 4300| 100 <br> 300 <br> 500| 
+|  far st. kick | 5　**4**　6 <br> 13　**5**　13 <br> 6　**5**　24 | 2600 <br> 3300 <br> 4300| 100 <br> 300 <br> 500| 
+|  cr. punch |3　**3**　5 <br> 4　**4**　8 <br> 6　**4　12**　10 | 2300 <br> 3300 <br> 4300| 100 <br> 300 <br> 500|  
+|  cr. kick | 7　**4**　7 <br> 8　**5**　7 <br> 8　**5**　28　**5**　10| 2300 <br> 3300 <br> 4300| 100 <br> 300 <br> 500|  
+|  neutral j. punch  | 7　**40**　28 <br> 7　**20**　20 <br> 7　**8**　32| 2600 <br> 3600 <br> 4600| 100 <br> 400 <br> 500| 
+|  neutral j. kick | 7　**40** <br> 7　**20**　20 <br> 6　**5**　36 | 2600 <br> 3600 <br> 4600| 100 <br> 400 <br> 500|  
+|  diagonal j. punch | 7　**40** <br> 7　**20**　20 <br> 7　**8**　32 | 2600 <br> 3600 <br> 4600| 100 <br> 400 <br> 500|
+|  diagonal j. kick | 7　**40** <br> 7　**20**　20 <br> 6　**5**　36| 2300 <br> 3300 <br> 4300| 100 <br> 300 <br> 500|  
+|  Bazooka Knee| 10　**5**　7 |  ?? | ?? |
+|  Upside down kick| 16　**6**　16 | ?? | ?? |
+|  Sonic boom| 10　20 | 4500 | 500 |
+|  Flash Kick| 5　**4**　4　**4**　26　0 <br> 5　**3**　4　**5**　33　0 <br> 5　**2**　4　**6**　49　0 | 5300 | 1000 |
 
 ### Dhalsim 
-|Attack   | Frames  | 
-|---|---|
-|  close st. punch | 3　**3　6**　5 <br> 3　**3　6**　5 <br> 6　**3　8**　17| 
-|  close st. kick | 4　**8**　5 <br> 4　**8**　5 <br> 9　**8**　8 |  
-|  far st. punch | 6　**6**　5 <br> 8　**4　6**　9 <br> 8　**4　6**　19|  
-|  far st. kick | 6　**8**　9 <br> 6　**8**　9 <br> 11　**6**　18 |  
-|  close cr. punch | 4　**6**　5 <br> 8　**8**　7 <br> 12　**6**　19 |  
-|  close cr. kick | 4　**8**　5 <br> 4　**8**　5 <br> 9　**18**　21|  
-|  far cr. punch | 9　**6**　9 <br> 9　**6**　9 <br> 12　**6**　19 |  
-|  far cr. kick | 9　**14**　5 <br> 9　**15**　5 <br> 9　**18**　21|  
-|  neutral j. punch  | 7　**4**　52 <br> 7　**4**　52 <br> 7　**4**　52|  
-|  neutral j. kick | 10　**6**　47 <br> 10　**6**　47 <br> 10　**6**　47|  
-|  diagonal j. punch | 7　**4**　52 <br> 7　**4**　52 <br> 7　**4**　52 | 
-|  diagonal j. kick | 10　**6**　47 <br> 10　**6**　47 <br> 10　**6**　47| 
-|  Mummy| 5　**4　4　4　4**　…　7 |  
-|  Drills| 5　**4　4　4　4**　…　7 |    
-|  Yoga Fire| 14　39 | 
-|  Yoga Flame| 24　51 <br> 24　67 <br> 24　83 |   
+|Attack   | Frames  | Damage | Points | 
+|---|---|---|---|
+|  close st. punch | 3　**3　6**　5 <br> 3　**3　6**　5 <br> 6　**3　8**　17| 2300 <br> 2800 <br> 3300| 100 <br> 200 <br> 300| 
+|  close st. kick | 4　**8**　5 <br> 4　**8**　5 <br> 9　**8**　8 | 2300 <br> 2800 <br> 3300| 100 <br> 100 <br> 300|   
+|  far st. punch | 6　**6**　5 <br> 8　**4　6**　9 <br> 8　**4　6**　19| 2100 <br> 2600 <br> 3100| 100 <br> 200 <br> 300|  
+|  far st. kick | 6　**8**　9 <br> 6　**8**　9 <br> 11　**6**　18 | 2800 <br> 2600 <br> 3100| 200 <br> 100 <br> 200|  
+|  close cr. punch | 4　**6**　5 <br> 8　**8**　7 <br> 12　**6**　19 | 2300 <br> 2800 <br> 3300| 100 <br> 200 <br> 300|  
+|  close cr. kick | 4　**8**　5 <br> 4　**8**　5 <br> 9　**18**　21| 2300 <br> 2800 <br> 3300| 100 <br> 200 <br> 300| 
+|  far cr. punch | 9　**6**　9 <br> 9　**6**　9 <br> 12　**6**　19 | 2100 <br> 2100 <br> 3300| 100 <br> 100 <br> 300|  
+|  far cr. kick | 9　**14**　5 <br> 9　**15**　5 <br> 9　**18**　21| 2100 <br> 2600 <br> 3300| 100 <br> 100 <br> 300|  
+|  neutral j. punch  | 7　**4**　52 <br> 7　**4**　52 <br> 7　**4**　52| 2300 <br> 2800 <br> 3300| 100 <br> 200 <br> 400|  
+|  neutral j. kick | 10　**6**　47 <br> 10　**6**　47 <br> 10　**6**　47| 2300 <br> 2800 <br> 3600| 100 <br> 200 <br> 400| 
+|  diagonal j. punch | 7　**4**　52 <br> 7　**4**　52 <br> 7　**4**　52 | 2300 <br> 2800 <br> 3300| 100 <br> 200 <br> 400|
+|  diagonal j. kick | 10　**6**　47 <br> 10　**6**　47 <br> 10　**6**　47| 2300 <br> 2800 <br> 3300| 100 <br> 200 <br> 400|
+|  Mummy| 5　**4　4　4　4**　…　7 | ?? | ?? | 
+|  Drills| 5　**4　4　4　4**　…　7 | ?? | ?? |    
+|  Yoga Fire| 14　39 | 4800 | 500 |
+|  Yoga Flame| 24　51 <br> 24　67 <br> 24　83 | 5300 | 1000 | 
 
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page

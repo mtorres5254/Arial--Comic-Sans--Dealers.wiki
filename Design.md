@@ -539,8 +539,8 @@ Next, we are going to detail all the frame data, damage and score points from al
 
 ### Ryu
 
-|Attack   | Frames  | Damage | Points |  | |||
-|---|---|---|---|---|---|---|---|
+|Attack   | Frames  | Damage | Points | 
+|---|---|---|---|
 |  close st. punch | 3　**4**　5 <br> 4　**2**　17 <br> 4　**2　6**　23 | 2600 <br> 3600 <br> 4500| 100 <br> 400 <br> 500|
 |  close st. punch medium |4　**2**　17 | 3600 | 400 |
 |  close st. punch hard |4　**2　6**　23 | 4500 | 500 |

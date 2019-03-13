@@ -444,7 +444,7 @@ Each character has developed his or her own special moves to use in battle befor
 
 ## Difficulty
 
-Since we are analyzing a fighting game, it is hard to set a specified difficulty to the game because each player has his/her own skills and that's difficult to rate. On the other hand, in the arcade mode we have seen that the further you get trhough all the battles, we feel that it gets more complicated. 
+Since we are analyzing a fighting game, it is hard to set a specified difficulty to the game because each player has his/her own skills and that's difficult to rate. On the other hand, in the arcade mode we have seen that the further you get through all the battles, we feel that it gets more complicated. Furthermore, in the [option mode](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design/_edit#the-option-mode), you can set the CPU difficulty from 0 to 7.
 
 Although we can't rate the game difficulty, we are going to detail a bunch of tips that can help begginers players to improve their fighting skills.
 
@@ -463,6 +463,22 @@ Although we can't rate the game difficulty, we are going to detail a bunch of ti
 7. If you practice all the characters, you will know their strenghts and weaknesses in battle.
 
 8. Set the difficulty level in 0 to make it easier to learn how to use your punches and kicks.
+
+## The Option Mode
+
+The option mode allows the player to change characteristics of the game. You can get in this mode in the title screen. These are the following features that you can change.
+
+* **Difficulty:** This option changes the difficulty of the computer opponent. There are seven levels of difficulty, each one of them getting more complicated.
+
+* **Time limit:** This option allows the player to turn on or off the Time limit.
+
+* **Configure:**  This option allows you to change the button configuration for your fighter's punches and kicks. These can be changed both for player 1 and player 2.
+
+* **Stereo:** This option allows to select either STEREO or MONOAURAL sound.
+
+* **Music Test:** This option allows you to hear various pieces of music used in the game.
+
+* **S.E Test:** This option allows you to hear varius sound effects used in the game.
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page
 

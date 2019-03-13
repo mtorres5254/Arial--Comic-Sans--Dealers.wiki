@@ -212,7 +212,7 @@ Very little is known about this bizarre fighter from the jungles of Brazil. For 
 
 **Weight:** 304 lbs.
 
-**Blood Type: **A
+**Blood Type:** A
 
 Edmond Honda has been trained since birth to take his place as the greatest sumo wrestler to ever step into the ring. Upon receiving the title of “Yokozuna” or grand champion, Honda was shocked to learn that the rest of the world did not consider Sumo wrestling a true sport. Outraged, he has vowed to prove that Sumo wrestlers are the greatest fighters in the world
 
@@ -338,6 +338,8 @@ In the drums stage, the player has to destroy in 40 seconds a pyramid made of oi
 
 We are gonna explain all the mechanics and gameplay taking in mind that we are playing in SNES, so, all the controls will be translated at the SNES controller.
 
+> The button configuration can be changed using the option mode.
+
 
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Gameplayimages/controles1.jpg)
 
@@ -360,25 +362,27 @@ We are gonna explain all the mechanics and gameplay taking in mind that we are p
 
 **Offensive crouch** (OC): Used to make low attacks.
 
+> We are going to use the shortcuts in order to explain how to execute the  [Special moves](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#special-moves).
+
 ## Punches and kicks
 
 There are three basic punches and kicks in Street Fighter II.
 
 ***
 
-* **Light Punch** (lp): Press Y button. Quick and low damage punch.
+* **Light Punch** (lp): Press **Y** button. Quick and low damage punch.
 
-* **Medium Punch** (mp): Press the X button. Does a fair amount of damage.
+* **Medium Punch** (mp): Press the **X** button. Does a fair amount of damage.
 
-* **Hard Punch** (hp): Press the L button. Slow and large amount of damage.
+* **Hard Punch** (hp): Press the **L** button. Slow and large amount of damage.
 
 ***
 
-* **Light Kick** (lk): Press B button. Quick and low damage kick.
+* **Light Kick** (lk): Press **B** button. Quick and low damage kick.
 
-* **Medium Kick** (mk): Press the A button. Does a fair amount of damage.
+* **Medium Kick** (mk): Press the **A** button. Does a fair amount of damage.
 
-* **Hard Kick** (hk): Press the R button. Slow and large amount of damage.
+* **Hard Kick** (hk): Press the **R** button. Slow and large amount of damage.
 
 ## Close attacks
 

@@ -449,12 +449,19 @@ Since we are analyzing a fighting game, it is hard to set a specified difficulty
 Although we can't rate the game difficulty, we are going to detail a bunch of tips that can help begginers players to improve their fighting skills.
 
 1. Use the Back Defense (BD) and Defensive Crouch (DC) positions to block the attacks.
+
 2. Wait for a mistake by your opponent and then attack.
+
 3. Do not use special moves too much. They will often leave you vulnerable to attack.
+
 4. You can nullify a Fireball with a Fireball.
+
 5. You can make the enemy dizzy if you hit three strong hits to him. When your opponent is dizzy, inflict as much damage as possible.
+
 6. If you are dizzy, keep pressing left and right to shake off the stars generated.
+
 7. If you practice all the characters, you will know their strenghts and weaknesses in battle.
+
 8. Set the difficulty level in 0 to make it easier to learn how to use your punches and kicks.
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page

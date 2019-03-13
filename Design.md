@@ -614,7 +614,43 @@ Next, we are going to detail all the frame data from all the characters and thei
 |  Splash| 5　**34** |    
 |  Spinning Clothesline| 11　**5**　5　**5**　5　**5**　5　**5**　5　**5**　5 | 
 
-  
+### Guile
+|Attack   | Frames  | 
+|---|---|
+|  close st. punch | 3　**3**　8 <br> 4　**3**　12 <br> 4　**3**　29| 
+|  close st. kick | 5　**4**　6 <br> 7　**4**　6 <br> 6　**4**　9 |  
+|  far st. punch | 3　**3**　4 <br> 3　**2**　13 <br> 10　**5**　18|  
+|  far st. kick | 5　**4**　6 <br> 13　**5**　13 <br> 6　**5**　24 |  
+|  cr. punch |3　**3**　5 <br> 4　**4**　8 <br> 6　**4　12**　10 |  
+|  cr. kick | 7　**4**　7 <br> 8　**5**　7 <br> 8　**5**　28　**5**　10|  
+|  neutral j. punch  | 7　**40**　28 <br> 7　**20**　20 <br> 7　**8**　32|  
+|  neutral j. kick | 7　**40** <br> 7　**20**　20 <br> 6　**5**　36|  
+|  diagonal j. punch | 7　**40** <br> 7　**20**　20 <br> 7　**8**　32 | 
+|  diagonal j. kick | 7　**40** <br> 7　**20**　20 <br> 6　**5**　36| 
+|  Bazooka Knee| 10　**5**　7 |  
+|  Upside down kick| 16　**6**　16 |    
+|  Sonic boom| 10　20 | 
+|  Flash Kick| 5　**4**　4　**4**　26　0 <br> 5　**3**　4　**5**　33　0 <br> 5　**2**　4　**6**　49　0 | 
+
+### Dhalsim 
+|Attack   | Frames  | 
+|---|---|
+|  close st. punch | 3　**3　6**　5 <br> 3　**3　6**　5 <br> 6　**3　8**　17| 
+|  close st. kick | 4　**8**　5 <br> 4　**8**　5 <br> 9　**8**　8 |  
+|  far st. punch | 6　**6**　5 <br> 8　**4　6**　9 <br> 8　**4　6**　19|  
+|  far st. kick | 6　**8**　9 <br> 6　**8**　9 <br> 11　**6**　18 |  
+|  close cr. punch | 4　**6**　5 <br> 8　**8**　7 <br> 12　**6**　19 |  
+|  close cr. kick | 4　**8**　5 <br> 4　**8**　5 <br> 9　**18**　21|  
+|  far cr. punch | 9　**6**　9 <br> 9　**6**　9 <br> 12　**6**　19 |  
+|  far cr. kick | 9　**14**　5 <br> 9　**15**　5 <br> 9　**18**　21|  
+|  neutral j. punch  | 7　**4**　52 <br> 7　**4**　52 <br> 7　**4**　52|  
+|  neutral j. kick | 10　**6**　47 <br> 10　**6**　47 <br> 10　**6**　47|  
+|  diagonal j. punch | 7　**4**　52 <br> 7　**4**　52 <br> 7　**4**　52 | 
+|  diagonal j. kick | 10　**6**　47 <br> 10　**6**　47 <br> 10　**6**　47| 
+|  Mummy| 5　**4　4　4　4**　…　7 |  
+|  Drills| 5　**4　4　4　4**　…　7 |    
+|  Yoga Fire| 14　39 | 
+|  Yoga Flame| 24　51 <br> 24　67 <br> 24　83 |   
 
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page

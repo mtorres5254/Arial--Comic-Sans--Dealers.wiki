@@ -600,25 +600,25 @@ Next, we are going to detail all the frame data, damage and score points from al
 
 ### Zangief
 
-|Attack   | Frames  | 
-|---|---|
-|  close st. punch | 3　**2　2**　15 <br> 5　**3**　5 <br> 7　**6**　29| 
-|  close st. kick |8　**8**　5 <br> 7　**4**　9 <br> 10　**6**　8　26 |  
-|  far st. punch | 3　**4**　5 <br> 5　**3**　5 <br> 7　**6**　29|  
-|  far st. kick | 5　**5**　0 <br> 7　**4**　9 <br> 5　**8**　11 |  
-|  cr. punch | 4　**5**　0 <br> 7　**8**　9 <br> 7　**8**　23 |  
-|  cr. kick | 4　**4**　7 <br> 4　**6**　9 <br> 4　**10**　13|  
-|  neutral j. punch  | 2　**3　8**　28 <br> 2　**3　8**　28 <br> 2　**3　8**　28|  
-|  neutral j. kick | 3　**3 8** <br> 3　**16**　8　6　8 <br> 3　**8**　8　16|  
-|  diagonal j. punch | 2　**3　8**　26 <br> 2　**3　8**　26 <br> 7　**7**　25 | 
-|  diagonal j. kick | 5　**34** <br> 3　**16**　8　6　6 <br> 3　**8**　8　6　14| 
-|  Stomach pump| 5　**36** <br> 3　**6**　32 |  
-|  Splash| 5　**34** |    
-|  Spinning Clothesline| 11　**5**　5　**5**　5　**5**　5　**5**　5　**5**　5 | 
+|Attack   | Frames  | Damage | Points |
+|---|---|---|---|
+|  close st. punch | 3　**2　2**　15 <br> 5　**3**　5 <br> 7　**6**　29| 3100 <br> 3300 <br> 3800| 200 <br> 300 <br> 400|
+|  close st. kick |8　**8**　5 <br> 7　**4**　9 <br> 10　**6**　8　26 | 3100 <br> 3600 <br> 3800/400| 200 <br> 400 <br> 400/100 | 
+|  far st. punch | 3　**4**　5 <br> 5　**3**　5 <br> 7　**6**　29|  2800 <br> 3300 <br> 3800| 200 <br> 300 <br> 400|
+|  far st. kick | 5　**5**　0 <br> 7　**4**　9 <br> 5　**8**　11 |  2800 <br> 3300 <br> 3800| 200 <br> 300 <br> 400|
+|  cr. punch | 4　**5**　0 <br> 7　**8**　9 <br> 7　**8**　23 | 2800 <br> 2800 <br> 3800| 200 <br> 400 <br> 300| 
+|  cr. kick | 4　**4**　7 <br> 4　**6**　9 <br> 4　**10**　13| 2800 <br> 3300 <br> 3800| 200 <br> 300 <br> 400| 
+|  neutral j. punch  | 2　**3　8**　28 <br> 2　**3　8**　28 <br> 2　**3　8**　28| 3100 <br> 4000 <br> 3300| 200 <br> 500 <br> 300| 
+|  neutral j. kick | 3　**3 8** <br> 3　**16**　8　6　8 <br> 3　**8**　8　16| 3100 <br> 3600 <br> 4000| 200 <br> 400 <br> 500 |   
+|  diagonal j. punch | 2　**3　8**　26 <br> 2　**3　8**　26 <br> 7　**7**　25 | 3600 <br> 3800 <br> 3800| 400 <br> 200 <br> 400|
+|  diagonal j. kick | 5　**34** <br> 3　**16**　8　6　6 <br> 3　**8**　8　6　14| 2800 <br> 3300 <br> 3800| 200 <br> 300 <br> 400| 
+|  Stomach pump| 5　**36** <br> 3　**6**　32 |  ?? | ?? |
+|  Splash| 5　**34** | ?? | ?? |
+|  Spinning Clothesline| 11　**5**　5　**5**　5　**5**　5　**5**　5　**5**　5 | 4300 | 500
 
 ### Guile
-|Attack   | Frames  | 
-|---|---|
+|Attack   | Frames  | Damage | Points |
+|---|---|---|---|
 |  close st. punch | 3　**3**　8 <br> 4　**3**　12 <br> 4　**3**　29| 
 |  close st. kick | 5　**4**　6 <br> 7　**4**　6 <br> 6　**4**　9 |  
 |  far st. punch | 3　**3**　4 <br> 3　**2**　13 <br> 10　**5**　18|  

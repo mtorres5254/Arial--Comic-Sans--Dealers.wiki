@@ -2,7 +2,7 @@
 1. [Narrative structure](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#narrative-structure)
 2. [Characters](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#characters)
    * [Playable characters and non-playable characters (Intro)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#playable-characters-and-non-playable-characters-intro)
-   * [Playable characters (Extended)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design/_edit#playable-characters-extended)
+   * [Playable characters (Extended)](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design/#playable-characters-extended)
 3. [Endings](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#endings)
 4. [Stages](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#stages)
    * [Bonus stages](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#bonus-stages)

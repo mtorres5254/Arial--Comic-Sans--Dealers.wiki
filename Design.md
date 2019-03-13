@@ -543,6 +543,42 @@ Next, we are going to detail all the frame data from all the characters and thei
 |  Dragon punch|  4　**4　14**　17　6 <br> 4　**4　22**　20　6 <br> 4　**4　26**　27　6|    
 |  Hurricane kick | 11　**2**　3　**3**　3　**3**　3　3　3　**3**　3　**3**　15　0 <br> 11　**2**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　15　0 <br> 11　**2**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　15　0|
 
+### E. Honda
+
+|Attack   | Frames  | 
+|---|---|
+|  close st. punch | 4　**4**　2 <br> 6　**4**　4 <br> 6　**3　4**　17| 
+|  close st. kick | 6　**3**　3 <br> 6　**5**　7 <br> 7　**3　5**　17 |  
+|  far st. punch | 4　**4**　2 <br> 6　**4**　4 <br> 6　**3　4**　17|  
+|  far st. kick | 9　**4**　6 <br> 9　**4**　11  <br> 9　**6**　18|  
+|  cr. punch | 4　**8**　2 <br> 6　**8**　10 <br> 5　**4**　27|  
+|  cr. kick | 9　**3**　6 <br> 6　**3　6**　9 <br> 7　**6**　4　**8**　6|  
+|  neutral j. punch  | 11　**4**　28 <br> 7　**4　4**　28 <br> 7　**4**　32|  
+|  neutral j. kick | 7　**30**　6 <br> 7　**12**　24 <br> 7　**6**　30|  
+|  diagonal j. punch |  11　**4**　27 <br> 7　**4　4**　27 <br> 7　**4**　31| 
+|  diagonal j. kick | 7　**35** <br> 7　**35** (belly flop) <br> 7　**12**　23| 
+|  Hundred Hand Slap| 8　**4　4　4　4　4**　… <br> 8　**2　2　2　2　2**　… <br> 8　**1　1　1　1　1**　… | 
+|  Headbutt| 12　3　**3　53**　12　8 <br>  12　3　**3　53**　12　8 <br> 12　3　**3　53**　12　8|   
+
+### Chun-Li 
+
+|Attack   | Frames  | 
+|---|---|
+|  close st. punch | 5　**4**　4 <br> 5　**4**　4 <br> 4　**20**　11| 
+|  close st. kick | 7　**5**　5<br> 7　**3　4**　8<br> 7　**6**　19|  
+|  far st. punch | 3　**2**　8 <br> 5　**4**　4 <br> 6　**6**　18 |  
+|  far st. kick | 7　**5**　5 <br> 7　**5**　8 <br> 11　**8**　14|  
+|  cr. punch | 5　**4**　5 <br> 5　**4**　5 <br> 7　**6**　19 |  
+|  cr. kick | 7　**4**　5 <br> 5　**5**　5 <br> 7　**6**　20 |  
+|  neutral j. punch  | 8　**37** <br> 8　**16**　21 <br> 8　**8**　29|  
+|  neutral j. kick | 6　**39** <br> 6　**16**　23 <br> 3　**5　4　4**　29 |  
+|  diagonal j. punch | 6　**38** <br> 6　**16**　22 <br> 6　**8**　30 | 
+|  diagonal j. kick | 6　**38** <br> 6　**16**　22 <br> 6　**6　4　6**　22| 
+|  head stomp| 3　**41** |  
+|  Lightning Kick| ?　**4　4　4　4　4** <br> ?　**2　2　2　2　2** <br> ?　**1　1　1　1　1** | 
+|  Whirlwind Kick | 24　5　17　**3**　6　**2**　3　**1**　3　**1**　4　**1**　4　**2**　7　**3**　6　**5**　19 <br> 24　**5**　18　**3**　7　**2**　4　**1**　3　**1**　3　**1**　3　**1**　3　**2**　3　**2**　7　**3**　8　**5**　19 <br> 24　5　20　**3**　8　**2**　4　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**2**　4　**2**　8　**3**　6　5　19|   
+
+
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page
 
 

@@ -223,6 +223,19 @@ Edmond Honda has been trained since birth to take his place as the greatest sumo
 
 * [Sumo Head Butt](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#sumo-head-butt): Using his great leg strenght and the traditional sumo grunt, Honda can propel himself head first into his opponent. Best at short range, Honda’s Sumo Head Butt only inflicts a fair amount of damage.
  
+# Endings
+### Ryu's Ending
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/ryu_ending.png)
+
+
+***
+### Ken's Ending
+![]()
+
+
+***
+### Chun Li's Ending
+![]()
 
 # Stages
 
@@ -479,42 +492,6 @@ The option mode allows the player to change characteristics of the game. You can
 * **Music Test:** This option allows you to hear various pieces of music used in the game.
 
 * **S.E Test:** This option allows you to hear varius sound effects used in the game.
-
-## Frame Data
-
-Next, we are going to detail all the frame data from all the characters and their respective moves and attacks. 
-
-* Misc: 
-  * st. = standing
-  * cr. = crouching
-  * j. = jumping
-  * The numbers in **bold** are the hitting frames. 
-  * In each attack, there are three rows. From top to bottom: Light/medium/hard attack.
-  * We can not guarantee that this document is error-free
-
-***
-
-### Ryu
-
-
-
-
-|Attack   | Frames  | 
-|---|---|
-|  close st. punch | 3　**4**　5 <br> 4　**2**　17 <br> 4　**2　6**　23 | 
-|  close st. kick |  6　**6**　4 <br> 5　**6**　8 <br> 8　**8　4**　11 |  
-|  far st. punch | 3　**4**　4  <br> 4　**4**　6 <br> 6　**6**　22|  
-|  far st. kick | 7　**8**　5  <br> 12　**12**　7 <br> 3　**4　8**　17  |  
-|  cr. punch | 3　**4**　4 <br> 4　**4**　6 <br> 4　**3　8**　22 |  
-|  cr. kick | 3　**4**　4 <br> 4　**6**　8 <br> 4　**6**　25  |  
-|  neutral j. punch  | 2　**47**<br> 4　**20**　25 <br> 4　**20**　25  |  
-|  neutral j. kick | 3　**40**　6<br> 5　**13**　31 <br> 2　**4　6**　37  |  
-|  diagonal j. punch | 2　**46**<br> 4　**8**　36 <br> 4　**8**　36   | 
-|  diagonal j. kick | 5　**43** <br>  5　**13**　30  <br> 5　**7**　36| 
-|  Fireball| 14　39 (not hitting frames in the cast)  | 
-|  Dragon punch|  4　**4　14**　17　6 <br> 4　**4　22**　20　6 <br> 4　**4　26**　27　6|    
-|  Hurricane kick | 11　**2**　3　**3**　3　**3**　3　3　3　**3**　3　**3**　15　0 <br> 11　**2**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　15　0 <br> 11　**2**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　15　0|
-    
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page
 

@@ -539,9 +539,9 @@ Next, we are going to detail all the frame data, damage and score points from al
 
 ### Ryu
 
-|Attack   | Frames  | Damage | Points | Hitbox diagram |
-|---|---|---|---|---|
-|  close st. punch light | 3　**4**　5 | 2600 | 100 |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-lp-s1.png), ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-lp-a.png), ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-lp-s1.png), ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-lp-r1.png) |
+|Attack   | Frames  | Damage | Points |  | |||
+|---|---|---|---|---|---|---|---|
+|  close st. punch light | 3　**4**　5 | 2600 | 100 |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-lp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-lp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-lp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-lp-r1.png) |
 |  close st. punch medium |4　**2**　17 | 3600 | 400 |
 |  close st. punch hard |4　**2　6**　23 | 4500 | 500 |
 |  close st. kick |  6　**6**　4 <br> 5　**6**　8 <br> 8　**8　4**　11 |  2600 <br> 3300 <br> 4500/400 | 100 <br> 300 <br> 500/100 |

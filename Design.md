@@ -578,6 +578,44 @@ Next, we are going to detail all the frame data from all the characters and thei
 |  Lightning Kick| ?　**4　4　4　4　4** <br> ?　**2　2　2　2　2** <br> ?　**1　1　1　1　1** | 
 |  Whirlwind Kick | 24　5　17　**3**　6　**2**　3　**1**　3　**1**　4　**1**　4　**2**　7　**3**　6　**5**　19 <br> 24　**5**　18　**3**　7　**2**　4　**1**　3　**1**　3　**1**　3　**1**　3　**2**　3　**2**　7　**3**　8　**5**　19 <br> 24　5　20　**3**　8　**2**　4　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**1**　3　**2**　4　**2**　8　**3**　6　5　19|   
 
+### Blanka
+
+|Attack   | Frames  | 
+|---|---|
+|  close st. punch | 4　**2**　8 <br> 3　**4**　2 <br> 21　**6**　14　**6**　18| 
+|  close st. kick | 13　**4**　12 <br> 11　**2　4**　12 <br> 7　4　17|  
+|  far st. punch | 4　**3**　10 <br> 5　**2**　6 <br> 5　**4　6**　17 |  
+|  far st. kick | 6　**4**　6 <br> 6　**4**　6 <br> 6　**6　5**　20|  
+|  cr. punch | 8　**3**　7 <br> 6　**3**　17 <br> 8　**6**　17 |  
+|  cr. kick | 4　**4**　6 <br> 4　**4**　6 <br> 7　**4**　17|  
+|  neutral j. punch  | 5　**20**　13 <br> 5　**12**　21 <br> 0　**2**　36 |  
+|  neutral j. kick | 5　**20**　13 <br> 5　**12**　21 <br> 5　**6**　27|  
+|  diagonal j. punch | 5　**20**　13 <br> 5　**12**　21 <br> 5　**6**　27 | 
+|  diagonal j. kick | 5　**20**　13 <br> 5　**12**　21 <br> 5　**6**　27 | 
+|  Headbutt| 8　**4　3　2**　12 |
+|  Electricity| 8　**4　4　4　4**　…　0 <br> 8　**2　2　2　2**　…　0 <br> 8　**1　1　1　1**　…　0 | 
+|  Rolling attack| 0　**51**　0 <br> 0　**51**　0 <br> 0　**51**　0 | 
+
+### Zangief
+
+|Attack   | Frames  | 
+|---|---|
+|  close st. punch | 3　**2　2**　15 <br> 5　**3**　5 <br> 7　**6**　29| 
+|  close st. kick |8　**8**　5 <br> 7　**4**　9 <br> 10　**6**　8　26 |  
+|  far st. punch | 3　**4**　5 <br> 5　**3**　5 <br> 7　**6**　29|  
+|  far st. kick | 5　**5**　0 <br> 7　**4**　9 <br> 5　**8**　11 |  
+|  cr. punch | 4　**5**　0 <br> 7　**8**　9 <br> 7　**8**　23 |  
+|  cr. kick | 4　**4**　7 <br> 4　**6**　9 <br> 4　**10**　13|  
+|  neutral j. punch  | 2　**3　8**　28 <br> 2　**3　8**　28 <br> 2　**3　8**　28|  
+|  neutral j. kick | 3　**3 8** <br> 3　**16**　8　6　8 <br> 3　**8**　8　16|  
+|  diagonal j. punch | 2　**3　8**　26 <br> 2　**3　8**　26 <br> 7　**7**　25 | 
+|  diagonal j. kick | 5　**34** <br> 3　**16**　8　6　6 <br> 3　**8**　8　6　14| 
+|  Stomach pump| 5　**36** <br> 3　**6**　32 |  
+|  Splash| 5　**34** |    
+|  Spinning Clothesline| 11　**5**　5　**5**　5　**5**　5　**5**　5　**5**　5 | 
+
+  
+
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page
 

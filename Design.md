@@ -509,8 +509,23 @@ Next, we are going to detail all the frame data from all the characters and thei
 
 ### Ryu
 
+|Attack   | Frames  | 
+|---|---|
+|  close st. punch | 3　**4**　5 <br> 4　**2**　17 <br> 4　**2　6**　23 | 
+|  close st. kick |  6　**6**　4 <br> 5　**6**　8 <br> 8　**8　4**　11 |  
+|  far st. punch | 3　**4**　4  <br> 4　**4**　6 <br> 6　**6**　22|  
+|  far st. kick | 7　**8**　5  <br> 12　**12**　7 <br> 3　**4　8**　17  |  
+|  cr. punch | 3　**4**　4 <br> 4　**4**　6 <br> 4　**3　8**　22 |  
+|  cr. kick | 3　**4**　4 <br> 4　**6**　8 <br> 4　**6**　25  |  
+|  neutral j. punch  | 2　**47**<br> 4　**20**　25 <br> 4　**20**　25  |  
+|  neutral j. kick | 3　**40**　6<br> 5　**13**　31 <br> 2　**4　6**　37  |  
+|  diagonal j. punch | 2　**46**<br> 4　**8**　36 <br> 4　**8**　36   | 
+|  diagonal j. kick | 5　**43** <br>  5　**13**　30  <br> 5　**7**　36| 
+|  Fireball| 14　39 (not hitting frames in the cast)  | 
+|  Dragon punch|  4　**4　14**　17　6 <br> 4　**4　22**　20　6 <br> 4　**4　26**　27　6|    
+|  Hurricane kick | 11　**2**　3　**3**　3　**3**　3　3　3　**3**　3　**3**　15　0 <br> 11　**2**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　15　0 <br> 11　**2**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　3　**3**　15　0|
 
-
+### Ken 
 
 |Attack   | Frames  | 
 |---|---|

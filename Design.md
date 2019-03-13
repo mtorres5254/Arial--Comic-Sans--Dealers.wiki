@@ -229,6 +229,8 @@ Edmond Honda has been trained since birth to take his place as the greatest sumo
 There are 12 stages in Street Fighter II: The World Warrior in 8 different countries, with each character
 having their own stage. Bonus stages were also introduced for the first time. 
 
+If the users are playing the versus mode there will be an option named "Stage select" where the player 1 can select the location of the match. 
+
 ## Character Stages
 
 ### Suzaku Castle (Japan)

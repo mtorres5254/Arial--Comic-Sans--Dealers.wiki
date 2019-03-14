@@ -1779,6 +1779,171 @@ Attack | 2 | 3 | 4 | 6 | 8 | 6 | 4 | 3 | 1 |
 |---|---|---|---|
 | **...** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-dizzy1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-dizzy2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-dizzy3.png)|
 
+### Blanka
+
+|Attack   | 3 | 2 | 2 | 2 | 4 | 2 | 1 |
+|---|---|---|---|---|---|---|---|
+|  **close st. punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllp-r3.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllp-s.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllp-a.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllp-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllp-r2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllp-s.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllp-r3.png)  |
+
+|Attack   | 2 | 4 | 2 | 1 |
+|---|---|---|---|---|
+|  **close st. punch medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clmp-s.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clmp-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clmp-s.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllp-r3.png) |
+
+|Attack   | 5 | 4 | 6 | 2 | 2 | 1 | 7 | 3 | 4 |
+|---|---|---|---|---|---|---|---|---|---|
+|  **close st. punch high(I)** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-s3.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-s4.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-s5.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-s6.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-s3.png) |
+
+|Attack   | 3 | 2 | 3 | 6 | 3 | 5 | 4 | 6 |
+|---|---|---|---|---|---|---|---|---|
+|  **close st. punch high(II)** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-s4.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-s5.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-s6.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-a2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-r1.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-r2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-r3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhp-r4.png) |
+
+|Attack   | 3 | 3 | 3 | 2 | 2 | 3 | 4 | 3 | 3 | 3 | 3 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **close st.kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s0.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s4.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s5.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s5.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s4.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s1.png)|
+
+|Attack   | 3 | 3 | 3 | 2 | 2 | 4 | 3 | 3 | 3 | 3 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **close st.kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s0.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s4.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clmk-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clmk-a2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s5.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s4.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s1.png) |
+
+|Attack   | 2 | 3 | 4 | 10 | 7 |
+|---|---|---|---|---|---|
+| **close st.kick high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhk-a1.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhk-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-clhk-s1.png) | 
+
+|Attack   | 2 | 3 | 4 | 3 | 3 |
+|---|---|---|---|---|---|
+| **far st.punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-lp-sup1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-lp-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-lp-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-lp-r2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-lp-sup1.png)| 
+
+|Attack   | 2 | 2 | 3 | 3 |
+|---|---|---|---|---|
+| **far st.punch medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-mp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-mp-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-mp-r1.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-mp-r2.png) |
+
+|Attack   | 3 | 4 | 4 | 6 | 10 |  
+|---|---|---|---|---|---|
+| **far st.punch high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-hp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-hp-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-hp-a2.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-hp-r1.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-hp-s1.png) |
+
+
+|Attack   | 2 | 3 | 8 | 4 | 4 |
+|---|---|---|---|---|---|
+| **far st.kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-lk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-lk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-lk-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-lk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-lk-s1.png) |
+
+
+|Attack   | 3 | 3 | 4 | 4 | 5 |
+|---|---|---|---|---|---|
+|**far st.kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-mk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-mk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-mk-a.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-mk-s2.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-mk-s1.png)  |
+
+|Attack   | 1 | 2 | 3 | 4 | 6 | 10 | 8 |
+|---|---|---|---|---|---|---|---|
+| **far st.kick high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-hk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-hk-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-hk-a2.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-hk-r1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-hk-r2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-hk-r3.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-cllk-s1.png) | 
+
+|Attack   | 2 | 4 | 3 | 3 | 3 | 1 |
+|---|---|---|---|---|---|---|
+| **cr.punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlp-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlp-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlp-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlp-r3.png) |
+
+|Attack   | 3 | 3 | 3 | 7 | 3 | 3 | 3 |
+|---|---|---|---|---|---|---|---|
+| **cr.punch medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crmp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crmp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crmp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crmp-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crmp-r2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crmp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crmp-s1.png) |
+
+|Attack   | 3 | 4 | 4 | 6 | 10 |
+|---|---|---|---|---|---|
+| **cr.punch high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crhp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crhp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crhp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crhp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crhp-s1.png) |
+
+|Attack   | 2 | 2 | 4 | 3 | 3 |
+|---|---|---|---|---|---|
+|**cr.kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlk-a.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlk-s2.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlk-s1.png)  
+
+|Attack   | 2 | 2 | 4 | 3 | 3 |
+|---|---|---|---|---|---|
+| **cr.kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crmk-a.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlk-s2.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crlk-s1.png)  |
+
+|Attack   | 3 | 4 | 18 | 20 | 1 |
+|---|---|---|---|---|---|
+| **cr.kick high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crhk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crhk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crhk-a.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crhk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-crhk-s1.png)  |
+
+|Attack   | 2 | 3 | 20 | 3 | ∞ |
+|---|---|---|---|---|---|
+| **neutral/diagonal j.punch low**| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njlp-a.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njlp-s2.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njlp-s1.png)  |
+
+|Attack   | 2 | 3 | 12 | 3 | ∞ |
+|---|---|---|---|---|---|
+| **neutral/diagonal j.punch medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njmp-a.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njlp-s2.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njlp-s1.png)  |
+
+|Attack   | 1 | 3 | 3 | 6 | 3 | 3 | ∞ |
+|---|---|---|---|---|---|---|---|
+| **neutral j.punch high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njhp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njhp-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njhp-r1.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njhp-r2.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njhp-r1.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njhp-r4.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njhp-f.png)  |
+
+|Attack   | 2 | 3 | 6 | ∞ |
+|---|---|---|---|---|
+| **diagonal j.punch high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-djhp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-djhp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-djhp-a.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-djhp-r.png)  |
+
+
+|Attack   | 2 | 3 | 20 | 3 | ∞ |
+|---|---|---|---|---|---|
+| **neutral j.kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njlk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s1.png) |
+
+|Attack   | 4 | 6 | 12 | 4 | ∞ |
+|---|---|---|---|---|---|
+| **neutral j.kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njmk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s1.png) |
+
+|Attack   | 2 | 3 | 6 | 3 | ∞ |
+|---|---|---|---|---|---|
+| **neutral j.kick high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njhk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njhk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njhk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njhk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-njhk-s1.png) | 
+
+|Attack   | 2 | 3 | 20 | 3 | ∞ |
+|---|---|---|---|---|---|
+| **diagonal j.kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-djlk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s1.png) | 
+
+|Attack   | 2 | 3 | 12 | 3 | ∞ |
+|---|---|---|---|---|---|
+| **diagonal j.kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-djmk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s1.png) | 
+
+|Attack   | 2 | 3 | 12 | 3 | ∞ |
+|---|---|---|---|---|---|
+| **diagonal j.kick high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-djhk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-jk-s1.png) | 
+
+
+|Attack   | 4 | 4 | 3 | 2 | 5 | 4 | 3 |
+|---|---|---|---|---|---|---|---|
+| **Headbutt** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-fmp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-fmp-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-fmp-a2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-fmp-a3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-fmp-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-fmp-r2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blankaa-fmp-s1.png) |
+
+|Attack   | 8 | 52+ |
+|---|---|---|
+|**Electricity low **| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-cllp-r3.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-elec-lp-a.png) |
+
+|Attack   | 8 | 34+ |
+|---|---|---|
+|**Electricity medium **| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-cllp-r3.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-elec-mp-a.png) |
+
+|Attack   | 8 | 25+ |
+|---|---|---|
+|**Electricity high **| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-cllp-r3.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-elec-hp-a.png) |
+
+|Attack   | ∞ |
+|---|---|
+|**Rolling attack **| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-roll-lp-a1.png) | 
+
+
+
+|**Walk back**|**Neutral**|**Walk fwd**|**Crouch**|
+|---|---|---|---|
+|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-bwd.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-cllp-r3.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-fwd.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-crlp-r3.png)|
+
+|**Standing reel:**|  |  |  |  |
+|---|---|---|---|---|
+| **...** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-reel1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-reel2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-reel3.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-reel4.png)|
+
+|**Standing gut reel:**|  |  |  |  |
+|---|---|---|---|---|
+| **...** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-gutreel1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-gutreel2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-gutreel3.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-gutreel4.png)|
+
+
+| **Crouching reel** |  |  |
+|---|---|---|
+| **...** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-creel1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-creel2.png)|
+
+|**Dizzy**|  |  |  |
+|---|---|---|---|
+| **...** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-dizzy1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-dizzy2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-dizzy3.png)|
+
 
 
 

@@ -10,7 +10,9 @@ Some concept art made by Akiman:
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/KenConcept.jpg)![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/RyuConcept.jpg)![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/VegaConcept.jpg)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/Street_Fighter_II_Art_01Concept.jpg)
 
-# Sprite Sheets
+
+
+# Characters Sprite Sheets
 
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/Boxer,Claw,Ehonda1.png)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/Blanka1.png)

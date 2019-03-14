@@ -975,7 +975,7 @@ Attack | 2 | 2 | 20 | 4 | 4 | 4 | ∞ |
 
 |Attack   | 5 | 6 | 12 | 6 | 
 |---|---|---|---|---|
-| **far st. kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-lp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-mk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-lk-a.png) |  ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-lk-s2.png) |
+| **far st. kick medium** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-mp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-lk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-lk-a.png) |  ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-lk-s1.png) |
 
 |Attack   | 2 | 4 | 8 | 10 | 7 | 
 |---|---|---|---|---|---|
@@ -1063,7 +1063,7 @@ Attack | 2 | 2 | 20 | 4 | 4 | 4 | ∞ |
 
 |Attack   | 2 | 3 | 13 | 3 | 3 | 3 | ∞|
 |---|---|---|---|---|---|---|---|
-|  **diagonal jump kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-djlk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-djmk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-djmk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-djmk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-jmp-r1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-jmp-r2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-jmp-r3.png) |
+|  **diagonal jump kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-djlk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-djmk-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-djmk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-djmk-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-jmp-r1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-jmp-r2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ken/Sf2ww-ken-jmp-r3.png) |
 
 |Attack   | 2 | 4 | 4 | 3 | 3 | 3 | ∞|
 |---|---|---|---|---|---|---|---|

@@ -1438,7 +1438,7 @@ Attack | 3 | 3 | 6 | 8 | 11 |
 
 |Attack | 2 | 2 | 4 | 2 | 1 |
 |---|---|---|---|---|---|
-| **far st. punch low** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E. Honda/Sf2ww-honda-ohh-a1.png) | | | | |
+| **far st. punch low** |https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-clhk-a11-15.png) | | | | |
 
 |Attack | 2 | 2 | 2 | 4 | 2 |2 |1|
 |---|---|---|---|---|---|---|---|
@@ -1560,8 +1560,8 @@ Attack | 2 | 3 | 4 | 6 | 8 | 6 | 4 | 3 | 1 |
 | **One Hundred slaps startup** | | |
 
 |Attack | 4 | 4 | 4 | 4 | 4 | 4 |
-|---|---|---|---|---|
-| **One Hundred slaps active** | | | | |
+|---|---|---|---|---|---|---|
+| **One Hundred slaps active** | | | | | | |
 
 |Attack | 1 | 1 | 
 |---|---|---|

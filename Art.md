@@ -8,7 +8,7 @@ Some concept art:
 
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/BalrogConcept.jpg)![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/Chun_LiConcept.jpg)![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/DhalsimConcept.jpg)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/KenConcept.jpg)![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/RyuConcept.jpg)![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/VegaConcept.jpg)
-![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/Street_Fighter_II_Art_01Concept.jpg)
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/Street_Fighter_II_Art_01Concept.jpg)![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/Concept1.jpg)![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/Concept2.jpg)![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/Concept4.jpg)![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/Concept5.jpg)
 
 
 # Characters Sprite Sheets

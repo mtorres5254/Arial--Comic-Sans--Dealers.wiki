@@ -821,15 +821,15 @@ Next, we are going to detail all the frame data, damage and score points from al
 
 |Attack   | 2 | 4 | 5 | 
 |---|---|---|---|
-| **close st. punch low** |  |  |  |
+| **close st. punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-cllp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-cllp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-cllp-s1.png) |
 
 |Attack   | 1 | 2 | 2 | 6  | 4 | 3 | 4 |
 |---|---|---|---|---|---|---|---|
-| **close st. punch medium** |  |  |  | | | | |
+| **close st. punch medium** | ![](http://wiki.shoryuken.com/File:Sf2ww-ryu-mp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-s.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-r2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-s.png) | ![](http://wiki.shoryuken.com/File:Sf2ww-ryu-mp-s1.png) |
 
 |Attack   | 3 | 2 | 6 | 10 | 13 |
 |---|---|---|---|---|---|
-| **close st. punch hard** |  |  |  | | |
+| **close st. punch hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clhp-s.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clhp-a1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clhp-a2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clhp-r1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clhp-r2.png)|
 
 |Attack   | 2 | 3 | 6 | 3 | 1 |
 |---|---|---|---|---|---|

@@ -1177,123 +1177,130 @@ Attack | 2 | 2 | 20 | 4 | 4 | 4 | ∞ |
 
 |Attack | 3 | 3 | 3 | 6 | 3 | 4 | 1 |
 |---|---|---|---|---|---|---|---|
-| **close st. kick medium** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-cllk-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-cllk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |
+| **close st. kick medium** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-cllk-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-cllk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-clmk-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-clmk-a2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-clmk-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-clmk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-cllk-s1.png) |
 
 Attack | 3 | 3 | 6 | 8 | 11 |
 |---|---|---|---|---|---|
-| **close st. kick hard** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) | 
+| **close st. kick hard** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-lk-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-mk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-clhk-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-mk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-lk-s1.png) | 
 
 |Attack | 2 | 2 | 4 | 4 | 1 |
 |---|---|---|---|---|---|
-| **cr. punch low** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |
+| **cr. punch low** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlp-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlp-s1.png) |
 
 |Attack | 2 | 2 | 4 | 4 | 1 |
 |---|---|---|---|---|---|
-| **cr. punch medium** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |
+| **cr. punch medium** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crmp-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlp-s1.png) |
 
 |Attack | 3 | 3 | 6 | 8 | 11 |
 |---|---|---|---|---|---|
-| **cr. punch hard** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/)|
+| **cr. punch hard** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crmp-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlp-s1.png) |
 
 |Attack | 3 | 3 | 4 | 4 | 1 |
-|---|---|---|---|---|
-| **cr. kick low** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |
+|---|---|---|---|---|---|
+| **cr. kick low** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlk-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlk-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlk-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crlk-s1.png) |
 
 |Attack | 1+4 | 5 | 4 |
 |---|---|---|---|
-| **cr. kick medium** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |
+| **cr. kick medium** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crmk-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crmk-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crmk-s2.png) |
 
 |Attack | 3 | 3 | 6 | 8 | 11 |
+|---|---|---|---|---| ---|
+| **cr. kick hard** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crhk-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crhk-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crhk-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crhk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-crhk-s1.png)|
+
+|Attack | 3 | 3 | 2 | ∞ |
 |---|---|---|---|---|
-| **cr. kick hard** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/)|
+| **jump punch low** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s3.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-a.png) 
 
-|Attack | 2 | ∞ |
-|---|---|---|
-| **jump punch low** | | |
-
-|Attack | 2 | ∞ |
-|---|---|---|
-| **diagonal jump punch low** | | |
-
-|Attack | 2 | 2 | 20 | 4 | 4 | 4 | ∞ |
-|---|---|---|---|---|---|---|---|
-| **neutral/diagonal jump punch mid** | | | | | | | |
-
-|Attack | 2 | 2 | 20 | 4 | 4 | 4 | ∞ |
-|---|---|---|---|---|---|---|---|
-| **diagonal jump punch mid** | | | | | | | |
-
-|Attack | 2 | 2 | 20 | 4 | 4 | 4 | ∞ |
-|---|---|---|---|---|---|---|---|
-| **neutral jump punch hard** | | | | | | | |
-
-|Attack | 2 | 2 | 20 | 4 | 4 | 4 | ∞ |
-|---|---|---|---|---|---|---|---|
-| **diagonal jump punch hard** | | | | | | | |
-
-|Attack | 3 | 40 | ∞ |
+|Attack | 2 | 3 |∞|
 |---|---|---|---|
-| **neutral jump kick low** | | | |
+| **diagonal jump punch low** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlp-a.png) |
 
-|Attack | 2 | 3 | ∞ |
-|---|---|---|---|
-| **diagonal jump kick low** | | | |
-
-|Attack | 5 | 13 | 6 | 6 | ∞ |
-|---|---|---|---|---|---|
-| **neutral jump kick medium** | | | | | |
-
-|Attack | 2 | 3 | 13 | 3 | 3 | 3 | ∞|
-|---|---|---|---|---|---|---|---|
-| **diagonal jump kick medium** | | | | | | | |
-
-|Attack | 2 | 4 | 4 | 3 | 3 | 3 | ∞|
-|---|---|---|---|---|---|---|---|
-| **neutral jump kick hard** | | | | | | | |
-
-|Attack | 2 | 3 | 7 | 3 | 3 | 3 | ∞|
-|---|---|---|---|---|---|---|---|
-| **diagonal jump kick hard** | | | | | | | |
-
-|Attack | 2 | 6 |
-|---|---|---|
-| **Lightning Kick startup** | | |
-
-|Attack | 1 | 1 | 2 | 0 | | | | |
+|Attack | 3 | 3 | 2 | 16 | 2 | 3 | 4 | ∞ |
 |---|---|---|---|---|---|---|---|---|
-| **Lightning Kick active** | | | | | | | | |
+| **neutral jump punch mid** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njmp-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-j-r.png) |
+
+|Attack | 3 | 3 | 8 | 3 | 4 | ∞ |
+|---|---|---|---|---|---|---|
+| **diagonal jump punch mid** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlp-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djmp-a.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-j-r.png) |
+
+|Attack | 3 | 3 | 2 | 8 | 2 | 3 | 4 | ∞|
+|---|---|---|---|---|---|---|---|---|
+| **neutral jump punch hard** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njhp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s3.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlp-s1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-j-r.png)|
+
+|Attack | 3 | 3 | 8 | 3 | 4 | ∞ |
+|---|---|---|---|---|---|---|
+| **diagonal jump punch hard** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djhp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlp-s1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-j-r.png) | 
+
+|Attack | 3 | 3 | ∞ |
+|---|---|---|---|
+| **neutral jump kick low** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlk-s2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlk-a.png) |
+
+|Attack | 3 | 3 | ∞ |
+|---|---|---|---|
+| **diagonal jump kick low** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djmk-a.png)|
+
+|Attack | 3 | 3 | 16 | 3 | ∞ |
+|---|---|---|---|---|---|
+| **neutral jump kick medium** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlk-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlk-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlk-s1.png)|
+
+|Attack | 3 | 3 | 16 | 3 | ∞|
+|---|---|---|---|---|---|
+| **diagonal jump kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djmk-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djlk-s1.png)| 
+
+|Attack | 1 | 2 | 5 | 4 | 4 | 4 | 6 |∞ |
+|---|---|---|---|---|---|---|---|---|
+| **neutral jump kick hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njhk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njhk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njhk-a1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njhk-a2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njhk-a3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njhk-r1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njhk-r2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njhk-r3.png) |
+
+|Attack | 3 | 3 | 6 | 4 | 6 | 6 | ∞|
+|---|---|---|---|---|---|---|---|
+| **diagonal jump kick hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlk-s1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-njlk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djhk-a1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djhk-s3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djhk-a2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djhk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-djhk-s1.png)|
+
+|Attack | 7|8|
+|---|---|---|
+| **Lightning Kick startup** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-hkk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-hkk-s2.png) |
+
+|Attack | 4 | 4 | 4 | 4 | 4|4 |4 |4 |
+|---|---|---|---|---|---|---|---|---|
+| **Lightning Kick active** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-hkk-a1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-hkk-a2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-hkk-a3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-hkk-a4.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-hkk-a5.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-hkk-a6.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-hkk-a7.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-hkk-a4.png)|
 
 |Attack | 2 | 2 |
-|---|---|
-| **Lightning kick recovery** | | |
+|---|---|---|
+| **Lightning kick recovery** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-hkk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-hkk-s1.png)|
 
-|Attack | 4 | 4 | 3 |
-|---|---|---|---|
-| **Whirlwind startup** | | | |
+|Attack | 1 | 4 | 3 | 2 | 3 | 4 | 6 |
+|---|---|---|---|---|---|---|---|
+| **Lightning Kick startup** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-ssbk-a1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-ssbk-a2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-ssbk-a3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-ssbk-a4.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-ssbk-a5.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-ssbk-a6.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-ssbk-a7.png) |
 
-|Attack | 3 | 3 | 3 | 3 |
-|---|---|---|---|---|
-| **Whirlwind active** | | | | |
+|Attack | 4 | 3 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 2 | 2 | 3 | 4 | 4 | 2 |
+|---|---|---|---|---|---|---|---|---|
+| **Whirlwind active** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-s2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-s3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-s4.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-s5.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-s6.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-a2.png) |
+|----| 2 | 1 | 2 | 2 | 3 | 4 | 4 | 2 |
+| --- | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-s3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-s4.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-s5.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-s6.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-sbk-a2.png) |
 
-|Attack | 4 | 4 | 4 | 0 |
-|---|---|---|---|---|
-| **Whirlwind recovery** | | | | |
+|Attack | 2 | 3 | 2 | 2 | 3 | 3 |1|
+|---|---|---|---|---|---|---|---|
+| **Whirlwind recovery** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-rsbk-1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-rsbk-s.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-rsbk-1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-rsbk-3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-rsbk-4.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-rsbk-5.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-rsbk-6.png) |
 
 |Walk back | Neutral | Walk Forward | Crouch |
 |---|---|---|---|
-| | | | | |
+| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-bwd.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-cllp-n.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-fwd.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-cr-n.png) | 
+
 | Standing reel | | | | |
 |---|---|---|---|---|
-| ----| | | | |
+| ----|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-reel1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-reel2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-reel3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-reel4.png)|
+
 | Standing out reel | | | | |
 |---|---|---|---|---|
-| ----| | | | |
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-gutreel1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-gutreel2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-gutreel3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-gutreel4.png)|
+
 | crouching reel | | | | |
 |---|---|---|---|---|
-| ----| | | | |
-| dizzy | | | |
-|---|---|---|---|
-| ----| | | |
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-creel1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-creel2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-creel3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-creel4.png)|
+
+| dizzy | | | | |
+|---|---|---|---|---|
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-dizzy1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-dizzy2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-dizzy3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Chun-Li/Sf2ww-chunli-dizzy4.png)|
+
 
 ### Zangief
 

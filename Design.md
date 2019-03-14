@@ -250,12 +250,32 @@ Edmond Honda has been trained since birth to take his place as the greatest sumo
 
 ***
 ### Ken's Ending
-![]()
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/ken_ending.png)
 
 
 ***
 ### Chun Li's Ending
-![]()
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/chunLi_ending_1.png)
+
+***
+### Zangief's Ending
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/zangief_ending.png)
+
+***
+### Dhalsim's Ending
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/dhalsim_ending.png)
+
+***
+### Guile's Ending
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/guile_ending.png)
+
+***
+### Blanka's Ending
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/blanka_ending.png)
+
+***
+### E.Honda's Ending
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/honda_ending.png)
 
 # Stages
 

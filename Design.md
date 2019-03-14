@@ -821,11 +821,11 @@ Next, we are going to detail all the frame data, damage and score points from al
 
 |Attack   | 2 | 4 | 5 | 
 |---|---|---|---|
-|  **close st. punch low** |  |  |  |
+| **close st. punch low** |  |  |  |
 
 |Attack   | 1 | 2 | 2 | 6  | 4 | 3 | 4 |
 |---|---|---|---|---|---|---|---|
-|  **close st. punch medium** |  |  |  | | | | |
+| **close st. punch medium** |  |  |  | | | | |
 
 |Attack   | 3 | 2 | 6 | 10 | 13 |
 |---|---|---|---|---|---|
@@ -905,7 +905,7 @@ Attack   | 1 | 2 | 6 | 4 | 4 | 1 |
 
 |Attack   | 2 | 4 | 4 | 3 | 3 | 3 | ∞|
 |---|---|---|---|---|---|---|---|
-| ** neutral jump kick hard** |  |  |  |  |  |  |  |
+| **neutral jump kick hard** |  |  |  |  |  |  |  |
 
 |Attack   | 2 | 3 | 7 | 3 | 3 | 3 | ∞|
 |---|---|---|---|---|---|---|---|

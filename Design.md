@@ -825,7 +825,7 @@ Next, we are going to detail all the frame data, damage and score points from al
 
 |Attack   | 1 | 2 | 2 | 6  | 4 | 3 | 4 |
 |---|---|---|---|---|---|---|---|
-| **close st. punch medium** | ![](http://wiki.shoryuken.com/File:Sf2ww-ryu-mp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-s.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-r2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-s.png) | ![](http://wiki.shoryuken.com/File:Sf2ww-ryu-mp-s1.png) |
+| **close st. punch medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-hk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-s.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-r2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmp-s.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-hk-s1.png) |
 
 |Attack   | 3 | 2 | 6 | 10 | 13 |
 |---|---|---|---|---|---|
@@ -833,127 +833,127 @@ Next, we are going to detail all the frame data, damage and score points from al
 
 |Attack   | 2 | 3 | 6 | 3 | 1 |
 |---|---|---|---|---|---|
-| **close st. kick low** |  |  |   |  |  |
+| **close st. kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-mp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-cllk-s1.png)   | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-cllk-a1.png)  |  ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-cllk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-mp-s1.png) |
 
 |Attack   | 2 | 1 | 6 | 4 | 4 | 1 |
 |---|---|---|---|---|---|---|
-| **close st. kick medium** |  |  |   |  |  |  |
+| **close st. kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmk-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmk-a.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmk-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clmk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-mk-r1.png) |
 
 Attack   | 3 | 4 | 8 | 4 | 10 | 1 |
 |---|---|---|---|---|---|---|
-|  **close st. kick hard** |  |  |   |  |  |  |
+|  **close st. kick hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-mp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clhk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clhk-a1.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clhk-a2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-clhk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-mp-s1.png) |
 
 |Attack   | 2 | 4 | 4 |  1 |
 |---|---|---|---|---|
-|  **cr. punch low** |  |  |  | |
+|  **cr. punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crlp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crlp-r1.png)|
 
 Attack   | 1 | 2 | 4 | 3 | 3 | 1 |
 |---|---|---|---|---|---|---|
-| **cr. punch mid** |  |  |   |  |  |  |
+| **cr. punch mid** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crmp-s1.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crmp-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crmp-a.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crmp-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crmp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crlp-r1.png) |
 
 Attack   | 3 | 3 | 8 | 10 | 12 | 1 |
 |---|---|---|---|---|---|---|
-|  **cr. punch hard** |  |  |   |  |  |  |
+|  **cr. punch hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crhp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crhp-a1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crhp-a2.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crhp-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crhp-s1.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crhp-r2.png) |
 
 |Attack   | 2 | 4 | 4 |  1 |
 |---|---|---|---|---|
-|  **cr. kick low** |  |  |  | |
+|  **cr. kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crlk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crlk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crlk-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crlp-r1.png) |
 
 Attack   | 1 | 2 | 6 | 4 | 4 | 1 |
 |---|---|---|---|---|---|---|
-|  **cr. kick mid** |  |  |   |  |  |  |
+|  **cr. kick mid** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crlk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crlk-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crmk-a.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crlk-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crlk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crlp-r1.png)  |
 
 |Attack   | 3 | 6 | 6 | 8 | 11 |
 |---|---|---|---|---|---|
-|  **cr. high kick** |  |  |   |  |  |
+|  **cr. high kick** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crhk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crhk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crhk-s2.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crhk-r1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-crhk-r2.png) |
 
 |Attack   | 2 | ∞ |
 |---|---|---|
-|  **jump punch low** |  |  |  
+|  **jump punch low** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-njlp-s1.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-njlp-a.png) |  
 
 |Attack   | 2 | ∞ |
 |---|---|---|
-|  **diagonal jump punch low** |  |  |
+|  **diagonal jump punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-njlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-njlp-a.png) |
 
 |Attack   | 2 | 2 | 20 | 4  | 4 | 4 | ∞ |
 |---|---|---|---|---|---|---|---|
-|  **neutral/diagonal jump punch mid** |  |  |  |  |  |  |  |
+|  **neutral/diagonal jump punch mid** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-njlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-r1.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-r2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-r3.png) |
 
 |Attack   | 2 | 2 | 20 | 4  | 4 | 4 | ∞ |
 |---|---|---|---|---|---|---|---|
-|  **neutral jump punch hard** |  |  |  |  |  |  |  |
+|  **neutral jump punch hard** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-njlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-r1.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-r2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-r3.png) |
 
-|Attack   | 2 | 2 | 20 | 4  | 4 | 4 | ∞ |
+Attack | 2 | 2 | 20 | 4 | 4 | 4 | ∞ |
 |---|---|---|---|---|---|---|---|
-|  **diagonal jump punch hard** |  |  |  |  |  |  |  |
+| **diagonal jump punch hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-njlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-r1.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-r2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-jmp-r3.png) |
 
 |Attack   | 3 | 40 | ∞ |
 |---|---|---|---|
-| **neutral  jump kick low** |  |  |  |
+| **neutral  jump kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |
 
 |Attack   | 2 | 3 | ∞ |
 |---|---|---|---|
-|  **diagonal jump kick low** |  |  |  |
+|  **diagonal jump kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |
 
 |Attack   | 5 | 13 | 6 | 6 | ∞  |
 |---|---|---|---|---|---|
-|  **neutral jump kick medium** |  |  |  |  |  |
+|  **neutral jump kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |  ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)  |
 
 |Attack   | 2 | 3 | 13 | 3 | 3 | 3 | ∞|
 |---|---|---|---|---|---|---|---|
-|  **diagonal jump kick medium** |  |  |  |  |  |  |  |
+|  **diagonal jump kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |
 
 |Attack   | 2 | 4 | 4 | 3 | 3 | 3 | ∞|
 |---|---|---|---|---|---|---|---|
-| **neutral jump kick hard** |  |  |  |  |  |  |  |
+| **neutral jump kick hard** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |
 
 |Attack   | 2 | 3 | 7 | 3 | 3 | 3 | ∞|
 |---|---|---|---|---|---|---|---|
-|  **diagonal jump kick hard** |  |  |  |  |  |  |  |
+|  **diagonal jump kick hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |
 
 |Attack   | 2 | 6 | 1 |  1 |
 |---|---|---|---|---|
-|  **Fireball startup** |  |  |  |  |
+|  **Fireball startup** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |
 
 |Attack   | 1 | 1 | 2 |  2... |
 |---|---|---|---|---|
-|  **Fireball active** |  |  |  |  |
+|  **Fireball active** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |
 
 |Attack   | 4 | 4 | 14 | 6 |11 | 5 |
 |---|---|---|---|---|---|---|
-| **Dragon punch** |  |  |  |  |  |  |
+| **Dragon punch** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)  |
 
 |Attack   | 4 | 4 | 3 | 
 |---|---|---|---|
-|  **Hurricane startup** |  |  |  |
+|  **Hurricane startup** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)  |
 
 |Attack   | 3 | 3 | 3 | 3 |
 |---|---|---|---|---|
-|  **Fireball active** |  |  |  |  |
+|  **Fireball active** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |
 
 |Attack   | 4 | 4 | 4 | 0 |
 |---|---|---|---|---|
-|  **Fireball recovery** |  |  |  |  |
+|  **Fireball recovery** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)  |  ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)  |
 
 |Walk back   | Neutral | Walk Forward | Crouch | 
 |---|---|---|---|
-| |  |  |  |  |
+| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |
 
 | Standing reel   |  |  |  |  |
 |---|---|---|---|---|
-| ----|  |  |  |  |
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |
 
 | Standing out reel   |  |  |  |  |
 |---|---|---|---|---|
-| ----|  |  |  |  |
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/)  |
 
 | crouching reel   |  |  |  |  |
 |---|---|---|---|---|
-| ----|  |  |  |  |
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |
 
 | dizzy  |  |  |  | 
 |---|---|---|---|
-| ----|  |  |  |  
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/) |  
 
 
 

@@ -1,4 +1,3 @@
-- Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art.
 - Sprites: 8/12 spritesheets, only characters yet
 # Art Analisis
 

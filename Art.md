@@ -1,5 +1,13 @@
 - Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art.
-- Sprites: 4/12 spritesheets, only characters yet
+- Sprites: 8/12 spritesheets, only characters yet
+# Art Analisis
+
+The art of Street Fighter 2 was created by Akira Yasuda, alias Akiman, which works for Capcom.
+
+Some concept art made by Akiman:
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/BalrogConcept.jpg)![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/Chun LiConcept.jpg)![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/DhalsimConcept.jpg)
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/KenConcept.jpg)![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/RyuConcept.jpg)![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/VegaConcept.jpg)
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/Street_Fighter_II_Art_01Concept.jpg)
 
 # Sprite Sheets
 

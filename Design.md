@@ -1434,6 +1434,155 @@ Attack | 3 | 3 | 6 | 8 | 11 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 |**Spinning Clothesline**|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-s1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-m2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-a1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-m1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-a2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-m2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-a1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-m1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-a2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-m2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-a1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-m1.png) |
 
+### E. Honda
+
+|Attack | 2 | 2 | 4 | 2 | 1 |
+|---|---|---|---|---|---|
+| **far st. punch low** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E. Honda/Sf2ww-honda-ohh-a1.png) | | | | |
+
+|Attack | 2 | 2 | 2 | 4 | 2 |2 |1|
+|---|---|---|---|---|---|---|---|
+| **far st. punch medium** | | | | | | | |
+
+
+|Attack | 3 | 3 | 3 | 4 | 7 | 5 | 3 | 2 | 1 |
+|---|---|---|---|---|---|---|---|---|---|
+| **far st. punch hard** | | | | | | | | | |
+
+|Attack | 3 | 3 | 3 | 4 | 3 | 3 | 1 |
+|---|---|---|---|---|---|---|---|
+| **far st. kick low** | | | | | | | |
+
+|Attack | 3 | 3 | 3 | 4 | 5 | 6 | 1 |
+|---|---|---|---|---|---|---|---|
+| **far st. kick medium** | | | | | | | |
+
+
+|Attack | 3 | 3 | 3 | 6 | 8 | 10 | 1 |
+|---|---|---|---|---|---|---|---|
+| **far st. kick hard** | | | | | | | |
+
+
+|Attack | 3 | 3 | 3 | 3 | 1 |
+|---|---|---|---|---|---|
+| **close st. kick low** | | | | | |
+
+|Attack | 3 | 3 | 3 | 3 | 1 |
+|---|---|---|---|---|---|
+| **close st. kick medium** | | | | | |
+
+|Attack | 2 | 2 | 3 | 3 | 5 | 8 | 6 | 3 | 1 |
+|---|---|---|---|---|---|---|---|---|---|
+| **close st. kick hard** | | | | | | | | | |
+
+|Attack | 2 | 2 | 8 | 2 | 1 |
+|---|---|---|---|---|---|
+| **cr. punch low** | | | | | |
+
+Attack | 2 | 2 | 2 | 8 | 6 | 4 | 1 |
+|---|---|---|---|---|---|---|---|
+| **cr. punch mid** | | | | | | | |
+
+Attack | 2 | 3 | 4 | 6 | 8 | 6 | 4 | 3 | 1 |
+|---|---|---|---|---|---|---|---|---|---|
+| **cr. punch hard** | | | | | | | | | |
+
+|Attack | 3 | 3 | 3 | 3 | 3 | 3 | 1 |
+|---|---|---|---|---|---|---|---|
+| **cr. kick low** | | | | | | | |
+
+|Attack | 3 | 3 | 3 | 6 | 5 | 4 | 1 |
+|---|---|---|---|---|---|---|---|
+| **cr. kick medium** | | | | | | | |
+
+|Attack | 3 | 4 | 6 | 4 | 8 | 6 | 1 |
+|---|---|---|---|---|---|---|---|
+| **cr. kick hard** | | | | | | | |
+
+|Attack | 3 | 4 | 4 | 30 | ∞ |
+|---|---|---|---|---|---|
+| **jump punch low** | | | | | |
+
+|Attack | 3 | 4 | 4 | 30 | ∞ |
+|---|---|---|---|---|---|
+| **diagonal jump punch low** | | | | | |
+
+|Attack | 3 | 4 | 4 |12 | 8 | 4 | 4 | ∞ |
+|---|---|---|---|---|---|---|---|---|
+| **jump punch medium** | | | | | | | | |
+
+|Attack | 3 | 4 | 4 |12 | 8 | 4 | 4 | ∞ |
+|---|---|---|---|---|---|---|---|---|
+| **diagonal jump punch medium** | | | | | | | | |
+
+|Attack | 3 | 4 | 6 | 8 | 4 | 4 | ∞ |
+|---|---|---|---|---|---|---|---|
+| **neutral jump punch hard** | | | | | | | |
+
+|Attack | 3 | 4 | 6 | 8 | 4 | 4 | ∞ |
+|---|---|---|---|---|---|---|---|
+| **diagonal jump punch hard** | | | | | | | |
+
+|Attack | 3 | 4 | 30 | 4 | ∞  |
+|---|---|---|---|---|---|
+| **neutral jump kick low** | | | | | |
+
+|Attack | 3 | 4 | ∞ |
+|---|---|---|---|
+| **diagonal jump kick low** | | | |
+
+|Attack | 3 | 4 | 12 | 4 | 4 | 4 | 4| 4| ∞ |
+|---|---|---|---|---|---|---|---|---|---|
+| **neutral jump kick medium** | | | | | | | | | |
+
+|Attack | 3 | 4 | ∞ | 
+|---|---|---|---|
+| **diagonal jump kick medium** | | | |
+
+|Attack | 2 | 4 | 6 | 4 | 4 | 4 | 4| 4| ∞ |
+|---|---|---|---|---|---|---|---|---|---|
+| **neutral jump kick hard** | | | | | | | | | |
+
+|Attack | 3 | 4 | 12 | 4 | 4 | 4 | 4 | 4 | ∞|
+|---|---|---|---|---|---|---|---|---|---|
+| **diagonal jump kick hard** | | | | | | | | | |
+
+|Attack | 3 | 4 | 6 | 3 | 3 | 22 |
+|---|---|---|---|---|---|---|
+| **Sumo Headbutt pt1** | | | | | | |
+
+|Attack | 4 | 4 | 4 | 8 | 2 | 2 | 1 |
+|---|---|---|---|---|---|---|---|
+| **Sumo Headbutt pt2** | | | | | | | |
+
+|Attack | 4 | 4 | 
+|---|---|---|
+| **One Hundred slaps startup** | | |
+
+|Attack | 4 | 4 | 4 | 4 | 4 | 4 |
+|---|---|---|---|---|
+| **One Hundred slaps active** | | | | |
+
+|Attack | 1 | 1 | 
+|---|---|---|
+| **One hundred slaps recovery** | | |
+
+|Walk back | Neutral | Walk Forward | Crouch |
+|---|---|---|---|
+| | | | | |
+| Standing reel | | | | |
+|---|---|---|---|---|
+| ----| | | | |
+| Standing out reel | | | | |
+|---|---|---|---|---|
+| ----| | | | |
+| crouching reel | | | | |
+|---|---|---|---|---|
+| ----| | | | |
+| dizzy | | | |
+|---|---|---|---|
+| ----| | | |
+
 
 
 

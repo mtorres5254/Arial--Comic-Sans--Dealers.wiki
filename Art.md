@@ -11,7 +11,6 @@ Some concept art made by Akiman:
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/ConceptArt/Street_Fighter_II_Art_01Concept.jpg)
 
 
-
 # Characters Sprite Sheets
 
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/Boxer,Claw,Ehonda1.png)

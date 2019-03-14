@@ -14,6 +14,7 @@
    * [Difficulty](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#difficulty)
    * [The option mode](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#the-option-mode)
    * [Frame data/Damage/Score](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#frame-datadamage-and-score-points)
+   * [Hitboxes diagram](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design#hitboxes-diagram)
 
 
 
@@ -1586,6 +1587,179 @@ Attack | 2 | 3 | 4 | 6 | 8 | 6 | 4 | 3 | 1 |
 | dizzy | | | |
 |---|---|---|---|
 | ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-honda-dizzy1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-honda-dizzy2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-honda-dizzy3.png)|
+
+###Dhalsim
+
+|Attack   | 2 | 3 | 6 | 5 |
+|---|---|---|---|---|
+|  **close st. punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-cllp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-cllp-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-cllp-a2.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-cllp-r1.png) |
+
+|Attack   | 2 | 3 | 6 | 4 | 1 |
+|---|---|---|---|---|---|
+|  **close st. punch medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clmp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clmp-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clmp-a2.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clmp-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clmp-s1.png) |
+
+|Attack   | 2 | 3 | 3 | 8 | 10 | 7 |
+|---|---|---|---|---|---|---|
+|  **close st. punch high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clhp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clhp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clhp-a1.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clhp-a2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clhp-r1.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clhp-s2.png) |
+
+
+|Attack   | 3 | 8 | 5 |
+|---|---|---|---|
+| **close st.kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-cllk-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lk-s1.png)|
+
+|Attack   | 3 | 8 | 5 |
+|---|---|---|---|
+| **close st.kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clmk-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lk-s1.png)|
+
+|Attack   | 2 | 2 | 2 | 3 | 6 | 8 | 8 |
+|---|---|---|---|---|---|---|---|
+| **close st.kick high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clhk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clhk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clhk-s3.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clhk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clhk-s3.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clhk-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-clhk-s1.png) |
+
+|Attack   | 2 | 3 | 6 | 5 |
+|---|---|---|---|---|
+| **far st.punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lp-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lp-s2.png) |
+
+|Attack   | 3 | 4 | 4 | 6 | 4 | 4 | 1 |  
+|---|---|---|---|---|---|---|---| 
+| **far st.punch medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-mp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-mp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-mp-a1.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-mp-a2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-mp-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-mp-s2.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-mp-s1.png)|
+
+|Attack   | 3 | 4 | 4 | 6 | 10 | 8 | 1 |  
+|---|---|---|---|---|---|---|---|
+| **far st.punch high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-mp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-mp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-hp-a1.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-hp-a2.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-hp-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-hp-r2.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-mp-s1.png)  |
+
+
+|Attack   | 2 | 3 | 8 | 4 | 4 | 1 |
+|---|---|---|---|---|---|---|
+| **far st.kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lk-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lk-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lk-s1.png)|
+
+
+|Attack   | 3 | 3 | 4 | 4 | 5 |
+|---|---|---|---|---|---|
+|** far st.kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-mk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-mk-a.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-mk-r1.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-lk-s1.png)  |
+
+|Attack   | 1 | 2 | 3 | 4 | 6 | 10 | 8 | 1 |
+|---|---|---|---|---|---|---|---|---|
+| **far st.kick high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-hk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-hk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-hk-s3.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-hk-s4.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-hk-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-hk-r1.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-hk-r2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-hk-r3.png) |
+
+|Attack   | 2 | 3 | 3 | 6 | 4 | 5 |
+|---|---|---|---|---|---|---|
+| **cr.punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-s2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-r.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-r.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-s2.png) |
+
+|Attack   | 2 | 3 | 3 | 6 | 4 | 5 |
+|---|---|---|---|---|---|---|
+| **cr.punch medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-r.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crmp-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-r.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crp-a.png) |
+
+|Attack   | 3 | 4 | 4 | 6 | 10 | 9 |
+|---|---|---|---|---|---|---|
+| **cr.punch high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-r.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crhp-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-r.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlp-s2.png) |
+
+|Attack   | 1 | 1 | 14 | 5 |
+|---|---|---|---|---|
+|** cr.kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlk-a.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlk-s2.png)  |
+
+|Attack   | 3 | 4 | 16 | 5 |
+|---|---|---|---|---|
+| **cr.kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crmk-a.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlk-s2.png)  |
+
+|Attack   | 3 | 4 | 18 | 20 | 1 |
+|---|---|---|---|---|---|
+| **cr.kick high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crhk-a.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crlk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-crhk-r1.png)  |
+
+|Attack   | 3 | 4 | 16 | ? | ∞ |
+|---|---|---|---|---|---|
+| **neutral/diagonal j.punch low **| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njlp-a.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njlp-r1.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njlp-s1.png)  |
+
+|Attack   | 2 | 3 | 8 | ? | ∞ |
+|---|---|---|---|---|---|
+| **neutral/diagonal j.punch medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njmp-a.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njlp-r1.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njlp-s1.png)  |
+
+|Attack   | 2 | 3 | 8 | ∞ |
+|---|---|---|---|---|
+| **neutral/diagonal j.punch high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njlp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njhp-a.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njlp-r1.png)  |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njlp-s1.png)  |
+
+|Attack   | 3 | 4 | 4 | ? | ∞ |
+|---|---|---|---|---|---|
+| **neutral/diagonal j.kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-jk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-jk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njlk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-jk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-jk-s1.png) |
+
+|Attack   | 4 | 6 | 12 | 4 | ∞ |
+|---|---|---|---|---|---|
+| **neutral/diagonal j.kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-jk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-jk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njmk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-jk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-jk-s1.png) |
+
+|Attack   | 1 | 2 | 3 | 4 | 6 | 4 | 3 | ∞ |
+|---|---|---|---|---|---|---|---|---|
+| **neutral/diagonal j.kick high** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njhk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njhk-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njhk-s3.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njhk-s4.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njhk-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njhk-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njhk-r2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-njhk-r3.png) |
+
+|Attack   | 3 | 8 | ∞ |
+|---|---|---|---|
+| **stomach pump low **| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-ump-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-ump-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-ump-r.png) |
+
+|Attack   | 5 | ∞ |
+|---|---|---|---|
+| **Mummy** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-dhp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-dhp-a1.png) |
+
+|Attack   | 5 | ∞ |
+|---|---|---|
+|** Drill **| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-dhk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-dhk-a1.png) |
+
+|Attack  | 2 | 2 | 7 | 1 |
+|---|---|---|---|---|
+|**Yoga fire start up**|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-fire-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-fire-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-fire-s3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-fire-s4.png)|
+
+|Attack  | 1 | 1 | 3 | 6 | 9... |
+|---|---|---|---|---|---|
+|**Yoga fire low**|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firelp-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firelp-a2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firelp-a3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firelp-a4.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firelp-a5.png)|
+
+|Attack  | 1 | 1 | 3 | 6 | 9... |
+|---|---|---|---|---|---|
+|**Yoga fire low**|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firelp-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firelp-a2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firelp-a3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firelp-a4.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firelp-a5.png)|
+
+
+|Attack  | 1 | 1 | 3 | 6 | 9... |
+|---|---|---|---|---|---|
+|**Yoga fire medium**|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firemp-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firemp-a2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firemp-a3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firemp-a4.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firemp-a5.png)|
+
+|Attack  | 1 | 1 | 3 | 6 | 9... |
+|---|---|---|---|---|---|
+|**Yoga fire high**|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firehp-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firehp-a2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firehp-a3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firehp-a4.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-firehp-a5.png)|
+
+
+|Attack   | 2 | 2 | 3 | 2 | 2 | 1 | 1 | 1 | 2 | 2 | 1 | 3 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Yoga flame start up **| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-sflame-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-sflame-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-sflame-s3.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim / Sf2ww-dhalsim-sflame-s4.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim / Sf2ww-dhalsim-sflame-s5.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-sflame-s6.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-sflame-s6a.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim / Sf2ww-dhalsim-sflame-s7.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-sflame-s8.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-sflame-s9.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-sflame-a10.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim / Sf2ww-dhalsim-sflame-s11.png) |
+
+|Attack   | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 |
+|---|---|---|---|---|---|---|---|---|
+| **Yoga flame precycle** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-pflame-1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-pflame-2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-pflame-3.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-pflame-2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-pflame-4.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-pflame-5.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-pflame-6.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-pflame-5.png) |
+
+|Attack   | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 |
+|---|---|---|---|---|---|---|---|---|
+| **Yoga flame cycle** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-flame-1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-pflame-5.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-flame-.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-pflame-5.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-flame-3.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-pflame-5.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-flame-1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-pflame-5.png) |
+
+|Attack   | 3 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 1 | 2 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Yoga flame recovery**| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Dhalsim/Sf2ww-dhalsim-rflame-a2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-rflame-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-rflame-a3.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim / Sf2ww-dhalsim-rflame-a1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim / Sf2ww-dhalsim-rflame-a4.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-rflame-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-rflame-a5.png)  | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim / Sf2ww-dhalsim-rflame-a1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-rflame-a6.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-rflame-a1.png) |
+
+|**Walk back**|**Neutral**|**Walk fwd**|**Crouch**|
+|---|---|---|---|
+|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-bwd.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-cllp-n.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/:Sf2ww-dhalsim-fwd.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-cr-n.png)|
+
+|**Standing reel:**|  |  |  |  |
+|---|---|---|---|---|
+| **...** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/:Sf2ww-dhalsim-reel1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-reel2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-reel3.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-reel4.png)|
+
+|**Standing gut reel:**|  |  |  |  |
+|---|---|---|---|---|
+| **...** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/:Sf2ww-dhalsim-gutreel1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-gutreel2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-gutreel3.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-gutreel4.png)|
+
+
+| **Crouching reel** |  |  |
+|---|---|---|
+| **...** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-creel1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-creel2.png)|
+
+|**Dizzy**|  |  |  |
+|---|---|---|---|
+| **...** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-dizzy1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-dizzy2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/ Dhalsim/Sf2ww-dhalsim-dizzy3.png)|
+
 
 
 

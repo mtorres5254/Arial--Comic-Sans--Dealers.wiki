@@ -364,6 +364,22 @@ I GAVE TO YOY ON YOUR BIRTHDAY!"
 ### E.Honda's Ending
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/honda_ending.png)
 
+In E.Honda's ending shows a scene of Edmund Honda  talking with his students. The scenes go with the next text:
+
+"SO MY STUDENTS, NOW YOU SEE WHAT REWARDS MAY BE REAPED
+
+IF THE MIND AND BODY ARE IN PERFECT HARMONY.
+
+DO YOU THINK I WILL RELAX MY DISCIPLINE JUST BECAUSE I HAVE WON?
+
+NO! I WILL TRAIN VERY HARD.
+
+AND I WILL STILL COOK!"
+
+AS HONDA EATS AND CHATS WITH HIS DISCIPLES, EVERYONE IS IN HARMONY CONCENTRATING
+
+ONLY ON FOOD ANF FRIENSHIP.
+
 # Stages
 
 There are 12 stages in Street Fighter II: The World Warrior in 8 different countries, with each character

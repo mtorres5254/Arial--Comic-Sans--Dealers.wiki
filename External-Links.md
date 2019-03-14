@@ -9,6 +9,7 @@
 # Audio
 
 * [SNESmusic.org](https://vgmrips.net/packs/pack/last-resort-snk-neo-geo) SNES Music archive
+* [vgmuseum.com](http://www.vgmuseum.com/)
 
 # Art
 

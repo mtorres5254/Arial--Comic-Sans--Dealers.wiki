@@ -247,31 +247,118 @@ Edmond Honda has been trained since birth to take his place as the greatest sumo
 ### Ryu's Ending
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/ryu_ending.png)
 
+In Ryu's ending it shows a scene with the award ceremony and the next, shows Ryu walk into the sunshine, and while the player choose his name for the ranking, shows Ryus training in a waterfall. The scenes go with the next text:
+
+AS THE AWARD CEREMONY BEGINS, THE CROWD CAN BE HEARD WHISPERING ...
+
+"WHERE IS THE CHAMPION?" "WHERE IS RYU?"
+
+ALREADY SEEKING THE NEXT CHALLENGE, CEREMONY MEANS NOTHING TO HIM.
+
+THE FIGHT IS EVERYTHING.
+
 
 ***
 ### Ken's Ending
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/ken_ending.png)
 
+In Ken's ending it shows a scene how Eliza reunited with Ken and the next, shows like it was a photo, Ken and Eliza dressed for their wedding. The scenes go with the next text:
+
+"KEN!"
+
+"OH ELIZA, WHAT ARE YOU DOING HERE?"
+
+"I CAME HERE TO FIND YOU."
+
+"SO WE CAN BE TOGETHER AGAIN."
 
 ***
 ### Chun Li's Ending
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/chunLi_ending_1.png)
 
+In Chun Li's ending shows a scene of Chun Li in her father tomb's, and the next shows Chun Li dessed like a normal girl. The scenes go with the next text:
+
+"FATHER, YOUR DEATH IS AVENGED.
+
+NOW THAT I HAVE DESTROYED BISON,
+
+HIS EMPIRE WILL SURELY COLLAPSE.
+
+FINALLY, YOU CAN REST IN PEACE..."
+
+"AND I CAN GET BACK TO BEING A YOUNG SINGLE GIRL."
+
 ***
 ### Zangief's Ending
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/zangief_ending.png)
+
+In Zangief's ending shows a scene of Zangief talking with the ex-president of the URSS, then shows a scene of Zangies with the ex-president dancing. The scenes go with the next text:
+
+ "COMRADE ZANGIEF, YOU HAVE MADE YOUR COUNTRY PROUD
+
+AND SHOW THAT OUR COUNTRY'S SPIRIT CAN OVERCOME ALL OBSTACLES."
+
+"NOW IT'S TIME TO CELEBRATE IN OUR APROPIATE FASHION."
+
+"MR. EX-PRESIDENT, YOU DANCE VERY WELL."
+
+"WELL, YOU KNOW, IT KEEPS ME IN SHAPE!"
 
 ***
 ### Dhalsim's Ending
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/dhalsim_ending.png)
 
+In Dhalsim's ending shows a scene of Dhalsim meditating, then shows a scene of Dhalsim's familly 3 years later. The scenes go with the next text:
+
+"I CAN FINALLY GO HOME TO MY FAMILY. I'VE BEEN GONE SO LONG."
+
+3 YEARS LATER...
+
+"DAD, WHAT'S THAT PICTURE?" "THAT'S YOUR DAD IN HIS PAST LIFE."
+
 ***
 ### Guile's Ending
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/guile_ending.png)
 
+In Guile's ending shows Guile trying to kill Bison searching Charlie's revenge, but Guile's wife and son stop him. The scenes go with the next text:
+
+"HEY BISON, REMERBER ME? REMEBER ME AND CHARLIE?"
+
+"I REMEMBER, GUILE.  YOU?RE NOT THE RUNT YOU WERE THEN. GO AHEAD ... GET IT OVER WITH!"
+
+"HONEY, STOP!"
+
+"JANE?"
+
+"PLEASE DEAR, LET HIM GO. DESTROYING BISON WON'T BRING CHARLIE BACK.
+
+PLEASE COME HOME. LEST'S START OVER."
+
+"BUT I DESERTED YOU!"
+
+"PLEASE DADDY! MOMMY AND I STILL LOVE YOU."
+
+"AMY? IS THAT MY LITTLE AMY?"
+
 ***
 ### Blanka's Ending
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Audio%20images/blanka_ending.png)
+
+In Blanka's ending shows how blanka reunited with his mother. The scenes go with the next text:
+
+"JIMMY...? ARE YOU MY LONG LOST SON, JIMMY?"
+
+"WHO ARE YOU? WHY WOULD I BE YOUR SON? MY NAME'S BLANKA."
+
+"MY SON WAS LOST IN AN AIRPLANE CRASH OVER BRAZIL
+
+WHEN HE WAS ONLY A LITTLE BOY."
+
+"WAIT! THAT ANKLET...
+
+I GAVE TO YOY ON YOUR BIRTHDAY!"
+
+"MOMMY!" "JIMMY!" 
 
 ***
 ### E.Honda's Ending

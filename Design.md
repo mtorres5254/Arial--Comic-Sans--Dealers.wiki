@@ -868,7 +868,7 @@ Attack   | 1 | 2 | 6 | 4 | 4 | 1 |
 |  **cr. high kick** |  |  |   |  |  |
 
 |Attack   | 2 | ∞ |
-|---|---|
+|---|---|---|
 |  **jump punch low** |  |  |  
 
 |Attack   | 2 | ∞ |
@@ -926,6 +926,35 @@ Attack   | 1 | 2 | 6 | 4 | 4 | 1 |
 |Attack   | 4 | 4 | 3 | 
 |---|---|---|---|
 |  **Hurricane startup** |  |  |  |
+
+|Attack   | 3 | 3 | 3 | 3 |
+|---|---|---|---|---|
+|  **Fireball active** |  |  |  |  |
+
+|Attack   | 4 | 4 | 4 | 0 |
+|---|---|---|---|---|
+|  **Fireball recovery** |  |  |  |  |
+
+|Walk back   | Neutral | Walk Forward | Crouch | 
+|---|---|---|---|
+| |  |  |  |  |
+
+| Standing reel   |  |  |  |  |
+|---|---|---|---|---|
+| ----|  |  |  |  |
+
+| Standing out reel   |  |  |  |  |
+|---|---|---|---|---|
+| ----|  |  |  |  |
+
+| crouching reel   |  |  |  |  |
+|---|---|---|---|---|
+| ----|  |  |  |  |
+
+| dizzy  |  |  |  | 
+|---|---|---|---|
+| ----|  |  |  |  
+
 
 
 

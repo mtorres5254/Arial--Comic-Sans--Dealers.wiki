@@ -1435,6 +1435,28 @@ Attack | 3 | 3 | 6 | 8 | 11 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 |**Spinning Clothesline**|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-s1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-m2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-a1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-m1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-a2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-m2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-a1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-m1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-a2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-m2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-a1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dl-m1.png) |
 
+|**Walk back**|**Neutral**|**Walk fwd**|**Crouch**|
+|---|---|---|---|
+|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-bwd.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-cllp-n.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-fwd.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-cr-n.png)|
+
+|**Standing reel:**|  |  |  |  |
+|---|---|---|---|---|
+| **...** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-reel1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-reel2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-reel3.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-reel4.png)|
+
+|**Standing gut reel:**|  |  |  |  |
+|---|---|---|---|---|
+| **...** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/:Sf2ww-zangief-gutreel1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-gutreel2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-gutreel3.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-gutreel4.png)|
+
+
+| **Crouching reel** |  |  |
+|---|---|---|
+| **...** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-creel1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-creel2.png)|
+
+|**Dizzy**|  |  |  |
+|---|---|---|---|
+| **...** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dizzy1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dizzy2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Zangief/Sf2ww-zangief-dizzy3.png)|
+
+
 ### E. Honda
 
 |Attack | 2 | 2 | 4 | 2 | 1 |

@@ -1438,150 +1438,154 @@ Attack | 3 | 3 | 6 | 8 | 11 |
 
 |Attack | 2 | 2 | 4 | 2 | 1 |
 |---|---|---|---|---|---|
-| **far st. punch low** |https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-clhk-a11-15.png) | | | | |
+| **far st. punch low** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png) |
 
 |Attack | 2 | 2 | 2 | 4 | 2 |2 |1|
 |---|---|---|---|---|---|---|---|
-| **far st. punch medium** | | | | | | | |
+| **far st. punch medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-mp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-mp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-mp-a1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-mp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-mp-s1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png) |
 
 
 |Attack | 3 | 3 | 3 | 4 | 7 | 5 | 3 | 2 | 1 |
 |---|---|---|---|---|---|---|---|---|---|
-| **far st. punch hard** | | | | | | | | | |
+| **far st. punch hard** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-hp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-hp-a1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-hp-a2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-hp-r1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-hp-r2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-hp-r3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-hp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png) |
 
 |Attack | 3 | 3 | 3 | 4 | 3 | 3 | 1 |
 |---|---|---|---|---|---|---|---|
-| **far st. kick low** | | | | | | | |
+| **far st. kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-a1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png)|
 
 |Attack | 3 | 3 | 3 | 4 | 5 | 6 | 1 |
 |---|---|---|---|---|---|---|---|
-| **far st. kick medium** | | | | | | | |
+| **far st. kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-a1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png)|
 
 
 |Attack | 3 | 3 | 3 | 6 | 8 | 10 | 1 |
 |---|---|---|---|---|---|---|---|
-| **far st. kick hard** | | | | | | | |
+| **far st. kick hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-a1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png)|
 
 
 |Attack | 3 | 3 | 3 | 3 | 1 |
 |---|---|---|---|---|---|
-| **close st. kick low** | | | | | |
+| **close st. kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-cllk-s4-6.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-cllk-a7-9.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-cllk-s4-6.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png)|
 
 |Attack | 3 | 3 | 3 | 3 | 1 |
 |---|---|---|---|---|---|
-| **close st. kick medium** | | | | | |
+| **close st. kick medium** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-cllk-s4-6.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-cllk-a7-9.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-cllk-s4-6.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png)|
 
 |Attack | 2 | 2 | 3 | 3 | 5 | 8 | 6 | 3 | 1 |
 |---|---|---|---|---|---|---|---|---|---|
-| **close st. kick hard** | | | | | | | | | |
+| **close st. kick hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-clhk-r30-32.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-clhk-r24-29.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-clhk-a8-10.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-clhk-a11-15.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-clhk-r16-23.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-clhk-r24-29.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-clhk-r30-32.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-s0.png)|
 
 |Attack | 2 | 2 | 8 | 2 | 1 |
 |---|---|---|---|---|---|
-| **cr. punch low** | | | | | |
+| **cr. punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crmp-s1-2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crlp-s3-4.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-ehonda-crlp-a5-12.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crlp-s3-4.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crmp-s1-2.png)|
 
 Attack | 2 | 2 | 2 | 8 | 6 | 4 | 1 |
 |---|---|---|---|---|---|---|---|
-| **cr. punch mid** | | | | | | | |
+| **cr. punch mid** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crmp-s1-2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crmp-s3-4.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crmp-s5-6.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-lp-ehonda-crmp-a7-14.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crmp-s5-6.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crmp-s3-4.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crmp-s1-2.png)|
 
 Attack | 2 | 3 | 4 | 6 | 8 | 6 | 4 | 3 | 1 |
 |---|---|---|---|---|---|---|---|---|---|
-| **cr. punch hard** | | | | | | | | | |
+| **cr. punch hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crmp-s1-2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crhp-s3-5.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-lp-ehonda-crhp-a6-9.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crhp-r10-15.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crhp-r16-23.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crhp-r10-15.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crhp-r30-33.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crhp-r34-36.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crmp-s1-2.png)|
 
 |Attack | 3 | 3 | 3 | 3 | 3 | 3 | 1 |
 |---|---|---|---|---|---|---|---|
-| **cr. kick low** | | | | | | | |
+| **cr. kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crmp-s1-2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-lp-ehonda-crlk-s4-6.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-lp-ehonda-crlk-s7-9.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-ehonda-crlk-a10-12.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-lp-ehonda-crlk-s7-9.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-lp-ehonda-crlk-s4-6.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crmp-s1-2.png)|
 
 |Attack | 3 | 3 | 3 | 6 | 5 | 4 | 1 |
 |---|---|---|---|---|---|---|---|
-| **cr. kick medium** | | | | | | | |
+| **cr. kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crmp-s1-2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-lp-ehonda-crlk-s4-6.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-lp-ehonda-crlk-s7-9.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-lp-ehonda-crlk-a10-12.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-lp-ehonda-crlk-s7-9.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-lp-ehonda-crlk-s4-6.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/Sf2ww-ehonda-crmp-s1-2.png)|
 
 |Attack | 3 | 4 | 6 | 4 | 8 | 6 | 1 |
 |---|---|---|---|---|---|---|---|
-| **cr. kick hard** | | | | | | | |
+| **cr. kick hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 3 | 4 | 4 | 30 | ∞ |
 |---|---|---|---|---|---|
-| **jump punch low** | | | | | |
+| **jump punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 3 | 4 | 4 | 30 | ∞ |
 |---|---|---|---|---|---|
-| **diagonal jump punch low** | | | | | |
+| **diagonal jump punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 3 | 4 | 4 |12 | 8 | 4 | 4 | ∞ |
 |---|---|---|---|---|---|---|---|---|
-| **jump punch medium** | | | | | | | | |
+| **jump punch medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 3 | 4 | 4 |12 | 8 | 4 | 4 | ∞ |
 |---|---|---|---|---|---|---|---|---|
-| **diagonal jump punch medium** | | | | | | | | |
+| **diagonal jump punch medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 3 | 4 | 6 | 8 | 4 | 4 | ∞ |
 |---|---|---|---|---|---|---|---|
-| **neutral jump punch hard** | | | | | | | |
+| **neutral jump punch hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 3 | 4 | 6 | 8 | 4 | 4 | ∞ |
 |---|---|---|---|---|---|---|---|
-| **diagonal jump punch hard** | | | | | | | |
+| **diagonal jump punch hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 3 | 4 | 30 | 4 | ∞  |
 |---|---|---|---|---|---|
-| **neutral jump kick low** | | | | | |
+| **neutral jump kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 3 | 4 | ∞ |
 |---|---|---|---|
-| **diagonal jump kick low** | | | |
+| **diagonal jump kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 3 | 4 | 12 | 4 | 4 | 4 | 4| 4| ∞ |
 |---|---|---|---|---|---|---|---|---|---|
-| **neutral jump kick medium** | | | | | | | | | |
+| **neutral jump kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 3 | 4 | ∞ | 
 |---|---|---|---|
-| **diagonal jump kick medium** | | | |
+| **diagonal jump kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 2 | 4 | 6 | 4 | 4 | 4 | 4| 4| ∞ |
 |---|---|---|---|---|---|---|---|---|---|
-| **neutral jump kick hard** | | | | | | | | | |
+| **neutral jump kick hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 3 | 4 | 12 | 4 | 4 | 4 | 4 | 4 | ∞|
 |---|---|---|---|---|---|---|---|---|---|
-| **diagonal jump kick hard** | | | | | | | | | |
+| **diagonal jump kick hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 3 | 4 | 6 | 3 | 3 | 22 |
 |---|---|---|---|---|---|---|
-| **Sumo Headbutt pt1** | | | | | | |
+| **Sumo Headbutt pt1** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 4 | 4 | 4 | 8 | 2 | 2 | 1 |
 |---|---|---|---|---|---|---|---|
-| **Sumo Headbutt pt2** | | | | | | | |
+| **Sumo Headbutt pt2** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 4 | 4 | 
 |---|---|---|
-| **One Hundred slaps startup** | | |
+| **One Hundred slaps startup** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 4 | 4 | 4 | 4 | 4 | 4 |
 |---|---|---|---|---|---|---|
-| **One Hundred slaps active** | | | | | | |
+| **One Hundred slaps active** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Attack | 1 | 1 | 
 |---|---|---|
-| **One hundred slaps recovery** | | |
+| **One hundred slaps recovery** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 |Walk back | Neutral | Walk Forward | Crouch |
 |---|---|---|---|
-| | | | | |
+| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
+
 | Standing reel | | | | |
 |---|---|---|---|---|
-| ----| | | | |
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
+
 | Standing out reel | | | | |
 |---|---|---|---|---|
-| ----| | | | |
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
+
 | crouching reel | | | | |
 |---|---|---|---|---|
-| ----| | | | |
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
+
 | dizzy | | | |
 |---|---|---|---|
-| ----| | | |
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/E.%20Honda/)|
 
 
 

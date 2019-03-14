@@ -819,6 +819,134 @@ Next, we are going to detail all the frame data, damage and score points from al
 |---|---|---|---|---|---|
 | **far st. kick hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-hk-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-hk-a1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-hk-a2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-hk-r1.png) |  ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Ryu/Sf2ww-ryu-hk-r2.png) |
 
+|Attack   | 2 | 4 | 5 | 
+|---|---|---|---|
+|  **close st. punch low** |  |  |  |
+
+|Attack   | 1 | 2 | 2 | 6  | 4 | 3 | 4 |
+|---|---|---|---|---|---|---|---|
+|  **close st. punch medium** |  |  |  | | | | |
+
+|Attack   | 3 | 2 | 6 | 10 | 13 |
+|---|---|---|---|---|---|
+| **close st. punch hard** |  |  |  | | |
+
+|Attack   | 2 | 3 | 6 | 3 | 1 |
+|---|---|---|---|---|---|
+| **close st. kick low** |  |  |   |  |  |
+
+|Attack   | 2 | 1 | 6 | 4 | 4 | 1 |
+|---|---|---|---|---|---|---|
+| **close st. kick medium** |  |  |   |  |  |  |
+
+Attack   | 3 | 4 | 8 | 4 | 10 | 1 |
+|---|---|---|---|---|---|---|
+|  **close st. kick hard** |  |  |   |  |  |  |
+
+|Attack   | 2 | 4 | 4 |  1 |
+|---|---|---|---|---|
+|  **cr. punch low** |  |  |  | |
+
+Attack   | 1 | 2 | 4 | 3 | 3 | 1 |
+|---|---|---|---|---|---|---|
+| **cr. punch mid** |  |  |   |  |  |  |
+
+Attack   | 3 | 3 | 8 | 10 | 12 | 1 |
+|---|---|---|---|---|---|---|
+|  **cr. punch hard** |  |  |   |  |  |  |
+
+|Attack   | 2 | 4 | 4 |  1 |
+|---|---|---|---|---|
+|  **cr. kick low** |  |  |  | |
+
+Attack   | 1 | 2 | 6 | 4 | 4 | 1 |
+|---|---|---|---|---|---|---|
+|  **cr. kick mid** |  |  |   |  |  |  |
+
+|Attack   | 3 | 6 | 6 | 8 | 11 |
+|---|---|---|---|---|---|
+|  **cr. high kick** |  |  |   |  |  |
+
+|Attack   | 2 | ∞ |
+|---|---|
+|  **jump punch low** |  |  |  
+
+|Attack   | 2 | ∞ |
+|---|---|---|
+|  **diagonal jump punch low** |  |  |
+
+|Attack   | 2 | 2 | 20 | 4  | 4 | 4 | ∞ |
+|---|---|---|---|---|---|---|---|
+|  **neutral/diagonal jump punch mid** |  |  |  |  |  |  |  |
+
+|Attack   | 2 | 2 | 20 | 4  | 4 | 4 | ∞ |
+|---|---|---|---|---|---|---|---|
+|  **neutral jump punch hard** |  |  |  |  |  |  |  |
+
+|Attack   | 2 | 2 | 20 | 4  | 4 | 4 | ∞ |
+|---|---|---|---|---|---|---|---|
+|  **diagonal jump punch hard** |  |  |  |  |  |  |  |
+
+|Attack   | 3 | 40 | ∞ |
+|---|---|---|---|
+| **neutral  jump kick low** |  |  |  |
+
+|Attack   | 2 | 3 | ∞ |
+|---|---|---|---|
+|  **diagonal jump kick low** |  |  |  |
+
+|Attack   | 5 | 13 | 6 | 6 | ∞  |
+|---|---|---|---|---|---|
+|  **neutral jump kick medium** |  |  |  |  |  |
+
+|Attack   | 2 | 3 | 13 | 3 | 3 | 3 | ∞|
+|---|---|---|---|---|---|---|---|
+|  **diagonal jump kick medium** |  |  |  |  |  |  |  |
+
+|Attack   | 2 | 4 | 4 | 3 | 3 | 3 | ∞|
+|---|---|---|---|---|---|---|---|
+| ** neutral jump kick hard** |  |  |  |  |  |  |  |
+
+|Attack   | 2 | 3 | 7 | 3 | 3 | 3 | ∞|
+|---|---|---|---|---|---|---|---|
+|  **diagonal jump kick hard** |  |  |  |  |  |  |  |
+
+|Attack   | 2 | 6 | 1 |  1 |
+|---|---|---|---|---|
+|  **Fireball startup** |  |  |  |  |
+
+|Attack   | 1 | 1 | 2 |  2... |
+|---|---|---|---|---|
+|  **Fireball active** |  |  |  |  |
+
+|Attack   | 4 | 4 | 14 | 6 |11 | 5 |
+|---|---|---|---|---|---|---|
+| **Dragon punch** |  |  |  |  |  |  |
+
+|Attack   | 4 | 4 | 3 | 
+|---|---|---|---|
+|  **Hurricane startup** |  |  |  |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/General-analysis) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/UI) page
 
 

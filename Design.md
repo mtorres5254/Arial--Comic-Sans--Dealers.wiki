@@ -1944,6 +1944,160 @@ Attack | 2 | 3 | 4 | 6 | 8 | 6 | 4 | 3 | 1 |
 |---|---|---|---|
 | **...** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-dizzy1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-dizzy2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Blanka/Sf2ww-blanka-dizzy3.png)|
 
+### Guile
+
+|Attack | 3 | 4 | 2 | 3| 3 |
+|---|---|---|---|---|---|
+| **far st. punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-lp-s1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-lp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-lp-a1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-lp-s2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-lp-s1.png) |
+
+|Attack | 2| 2 | 4 | 3 | 3 | 3 |
+|---|---|---|---|---|---|---|
+| **far st. punch medium** |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mp-s1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mp-a.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mp-r1.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mp-r2.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mp-r3.png) |![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mp-r4.png) |
+
+|Attack | 2| 3 | 4 | 5 | 10 | 8 |
+|---|---|---|---|---|---|---|
+| **far st. punch hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-hp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-hp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-hp-s3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-hp-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-hp-r1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-hp-r2.png)|
+
+|Attack | 2 | 2 | 4 | 3 | 3 |
+|---|---|---|---|---|---|
+| **far st. kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-lk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-lk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-lk-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-lk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-lk-s1.png)|
+
+|Attack | 2 | 2 | 2 | 3 | 5|4 | 3|2 |2 |2 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **far st. kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-hp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mk-s3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mk-s4.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mk-a.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mk-r1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mk-r2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mk-r3.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mk-r4.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-mk-r5.png)|
+
+|Attack | 4 | 4 | 5 | 6 | 8| 9 | 1 |
+|---|---|---|---|---|---|---|---|
+| **far st. kick hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-hk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-hk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-hk-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-hk-r1.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/SSf2ww-guile-hk-r2.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-hk-r3.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-hk-r4.png)|
+
+|Attack | 3 | 4 | 2 | 3 | 
+|---|---|---|---|---|
+| **close st. punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-cllp-r1.png) |  ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-cllp-a1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-cllp-r2.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-cllp-r1.png) |
+
+|Attack | 3 | 3 | 3 | 3 | 3 | 3 |
+|---|---|---|---|---|---|---|
+| **close st. punch medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clmp-s.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clmp-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clmp-r1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clmp-r2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-cllp-r3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clmp-r4.png)| 
+
+|Attack | 3 | 3 | 8 | 10 | 6 | 5 |
+|---|---|---|---|---|---|---|
+| **close st. punch hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clhp-s.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clhp-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clhp-r1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clhp-r2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-cllh-r3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clhp-s.png)|
+
+|Attack | 3 | 3 | 4 | 3 | 3 |
+|---|---|---|---|---|---|
+| **close st. kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clmk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clmk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clmk-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clmk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clmk-s1.png)| 
+
+Attack | 3 | 4 | 4 | 9 | 
+|---|---|---|---|---|
+| **close st. kick hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clhk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clhk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clhk-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-clhk-s2.png)|
+
+|Attack | 3+1 | 4 | 5 |
+|---|---|---|---|
+| **cr. punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crlp-s1.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crlp-a.png) | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crlp-r1.png)|
+
+Attack | 3 | 4 | 4 | 4 |
+|---|---|---|---|---|
+| **cr. punch mid** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crmp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crmp-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crmp-r1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crmp-s1.png)|
+
+Attack | 2 | 3 | 4 | 12 | 9 | 1 |
+|---|---|---|---|---|---|---|
+| **cr. punch hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crhp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crhp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crhp-a1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crhp-a2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crhp-r1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crhp-r2.png)|
+
+|Attack | 3 | 3 | 4 | 3 | 3 |
+|---|---|---|---|---|---|
+| **cr. kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crlk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crlk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crlk-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crlk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crlk-s1.png)|
+
+Attack | 1 | 2 | 6 | 4 | 4 | 
+|---|---|---|---|---|---|
+| **cr. kick mid** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crmk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crmk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crmk-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crmk-r1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crmk-r2.png)| 
+
+|Attack | 3 | 4 | 5 | 4 | 6 |8 |6 |4 |5 |4 | 6 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **cr. high kick** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crlk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crlk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crhk-a1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crhk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crhk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crhk-s3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crmk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crmk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crhk-a2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crmk-r1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-crmk-r2.png)| 
+
+|Attack | 3 | 4 | ∞ |
+|---|---|---|---|
+| **jump punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njlp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njlp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njlp-a.png)|
+
+|Attack | 3 | 4 | ∞ |
+|---|---|---|---|
+| **diagonal punch low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djlp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djlp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djlp-a.png)|
+
+|Attack | 3 | 4 | 20 | 4 | ∞ |
+|---|---|---|---|---|---|
+| **neutral jump punch mid** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njlp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njlp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njmp-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njlp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njmp-r1.png)| 
+
+|Attack | 3 | 4 | 20 | 4 | ∞ |
+|---|---|---|---|---|---|
+| **Diagonal jump punch mid** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djlp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djlp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djmp-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djlp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njmp-r1.png)| 
+
+|Attack | 3 | 4 | 8 | 4 | ∞ |
+|---|---|---|---|---|---|
+| **neutral jump punch hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njlp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njlp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njmp-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njlp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njmp-r1.png)| 
+
+|Attack | 3 | 4 | 8 | 4 | ∞ |
+|---|---|---|---|---|---|
+| **Diagonal jump punch hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djlp-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djlp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djmp-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djlp-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njmp-r1.png)| 
+
+|Attack | 3 | 4 | ∞ |
+|---|---|---|---|
+| **neutral jump kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-jk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-jk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njlk-a.png)|
+
+|Attack | 3 | 4 | ∞ |
+|---|---|---|---|
+| **diagonal jump kick low** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djlk-a.png)|
+
+|Attack | 3 | 4 | ∞ |
+|---|---|---|---|
+| **neutral jump kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-jk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-jk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njlk-a.png)|
+
+|Attack | 3 | 4 | 20 | 4 | ∞|
+|---|---|---|---|---|---|
+| **diagonal jump kick medium** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djmk-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njmp-r1.png)| 
+
+|Attack | 2 | 4 | 5 | 4 | 4 | ∞|
+|---|---|---|---|---|---|---|
+| **neutral/diagonal jump kick hard** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njhk-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njhk-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-djhk-a.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njhk-r1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njhk-r2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-njmp-r1.png)|
+
+|Attack | 2 | 2 | 2 | 2 |
+|---|---|---|---|---|
+| **Sonic boom startup** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-sb-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-sb-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-sb-s3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-sb-s4.png)| 
+
+|Attack | 1 |  1 |  1 |  1 | 1 |
+|---|---|---|---|---|---|
+| **Sonic boom active** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-sb-a1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-sblp-a2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-sblp-a3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-sblp-a4.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-sblp-a5.png)| 
+
+|Attack | 1 | 2 | 2 |
+|---|---|---|---|
+| **Flash kick startup** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-skick-s1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-skick-s2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-skick-s3.png)|
+
+|Attack | 4 | 2 | 2 | 4 |
+|---|---|---|---|---|
+| **Flash kick active** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-skick-a1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-skick-a2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-skick-a3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-skick-a4.png)|
+
+|Attack | 2 | 2 | 22 | 3 |
+|---|---|---|---|---|
+| **Flash kick recovery** | ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-skick-r1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-skick-r2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-skick-r3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-skick-r4.png)|
+
+|Walk back | Neutral | Walk Forward | Crouch |
+|---|---|---|---|
+| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-bwd.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-cllp-n.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-fwd.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-cr-n.png)| 
+
+| Standing reel | | | | |
+|---|---|---|---|---|
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-reel1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-reel2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-reel3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-reel4.png)|
+
+| Standing out reel | | | | |
+|---|---|---|---|---|
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-gutreel1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-gutreel2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-gutreel3.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-gutreel4.png)|
+
+| crouching reel | | |
+|---|---|---|
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-creel1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-creel2.png)| 
+
+| dizzy | | | | | |
+|---|---|---|---|---|---|
+| ----| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-dizzy1.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-dizzy2.png)| ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-dizzy3.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-dizzy4.png)|![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Hitboxes/Guile/Sf2ww-guile-dizzy5.png)|
+
 
 
 

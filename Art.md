@@ -91,4 +91,9 @@ Some concept art:
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Stages.png)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Stages2.png)
 
+
+**SFX Sprite Sheet**
+
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SFX/SFX.png)
+
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/External-links) page

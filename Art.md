@@ -24,6 +24,10 @@ Some concept art:
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/Ken_y_Ryu.png)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/SpritesheetRyu.png)
 
+**SFX Sprite Sheet**
+
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SFX/SFX.png)
+
 # Game Stages
 
 **Balrog** 
@@ -92,8 +96,5 @@ Some concept art:
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Stages_images/Stages2.png)
 
 
-**SFX Sprite Sheet**
-
-![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SFX/SFX.png)
 
 [Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/External-links) page

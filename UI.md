@@ -16,7 +16,7 @@ It is then when, in order to play the game, the player has to press the “Start
 
 ![Character Stats](https://github.com/xatrilu/Imagenes-UI-Street-Fighter/blob/master/Character%20Stats.jpg?raw=true)
 
-![Gameplay Demo](https://github.com/xatrilu/Imagenes-UI-Street-Fighter/blob/master/Character%20Stats.jpg?raw=true)
+![Gameplay Demo](https://raw.githubusercontent.com/xatrilu/Imagenes-UI-Street-Fighter/master/Gameplay%20Demo.jpg)
 
 After that, and before returning to the title screen, an initial ranking will appear showing the high scores set by the developers. 
 
@@ -134,7 +134,7 @@ If the “Option Mode” is chosen in the title screen, a new screen will emerge
 
 -Yellow Color: Number of draws. This is the amount of times a character or a player has tied with the other character or player in a match
 
--Orange Color: Number of K.O. by Special Attack. This is the amount of time a character or a player has won a round by using a special attack (Ryu’s or Ken’s Hadouken, Chun-Li’s Spinning Bird Kick…)
+-Orange Color: Number of K.O. by Special Attack. This is the amount of times a character or a player has won a round using a special attack (Ryu’s or Ken’s Hadouken, Chun-Li’s Spinning Bird Kick…)
 
 
 

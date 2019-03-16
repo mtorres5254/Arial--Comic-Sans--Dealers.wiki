@@ -120,7 +120,7 @@ If the “Option Mode” is chosen in the title screen, a new screen will emerge
 
 -Pink Color: Player Points.  
 
--Violet Color: Highscore points. This is the amount of points of whoever is in the first place in the ranking. If the player surpasses this number, the amount of points will be constantly updated in order to match the player points and the letters will be 
+-Violet Color: Highscore points. This is the amount of points of whoever is in the first place in the ranking. If the player surpasses this number, the amount of points will be constantly updated in order to match the player points.
 
 -Yellow Color: Time points. This is the amount of points that will be converted depending on the time left at the end of the round. 
 

@@ -68,7 +68,11 @@ Finally, before sending the player to the title screen, the game will show the r
 
 ## Vs Mode Option Menu
 
-If the option “Vs Battle” is chosen in the title screen, a character selection screen will appear, slightly different than the one in the arcade mode, where instead of the world map there are the Vs records, which track various statistics of the Vs mode for both in-game characters and for both players.
+If the option “Vs Battle” is chosen in the title screen, a character selection screen will appear, slightly different than the one in the arcade mode, where instead of the world map there are the Vs records, which track the followings statistics of the Vs mode for both in-game characters and for both players:
+- Wins
+- Losses
+- Draws 
+- Knockout by Special atacks (Ryu's and Ken's Hadouken, Chun-Li's Spinning Bird Kick...)
 
 ![Character Selection Vs Mode](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/UI%20Imatges/Character%20Select%20(Vs%20Mode).jpg?raw=true)
 
@@ -88,12 +92,12 @@ If, in this screen, either player presses the “Start” button, both of them w
 
 If the “Option Mode” is chosen in the title screen, a new screen will emerge which lets the players do the following actions:
 
--	Set The Difficulty Level of the AI
--	Activate or deactivate the time limit in the battles
--	Change the button configuration
--	Change the sound of the game 
--	Listen to the music of the game
--	Listen to the specials effects of the game
+- Set The Difficulty Level of the AI
+- Activate or deactivate the time limit in the battles
+- Change the button configuration
+- Change the sound of the game 
+- Listen to the music of the game
+- Listen to the specials effects of the game
 
 ![Option Menu](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/UI%20Imatges/Option%20Mode.jpg?raw=true)
 
@@ -123,20 +127,3 @@ If the “Option Mode” is chosen in the title screen, a new screen will emerge
 -Green Color: Health points. This is the amount of points that will be converted depending on the remaining health of the character at the end of the round. 
 
 -Cyan Color: Total points. This amount of points is the result of the combination between the time point and the health points.
-
-## HUD in the VS Mode
-
-![Character Select UI](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/UI%20Imatges/Character%20Select%20Screen%20UI%20(Vs%20Mode).jpg?raw=true)
-
--Green Color: Number of wins. This is the amount of times a character or a player has won a match.
-
--Red Color: Number of losses. This is the amount of times a character or a player has lost a match.
-
--Yellow Color: Number of draws. This is the amount of times a character or a player has tied with the other character or player in a match
-
--Orange Color: Number of K.O. by Special Attack. This is the amount of times a character or a player has won a round using a special attack (Ryu’s or Ken’s Hadouken, Chun-Li’s Spinning Bird Kick…)
-
-
-
-[Previous](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Design) page / [Next](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/wiki/Audio) page
-

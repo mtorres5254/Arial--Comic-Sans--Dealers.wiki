@@ -2,6 +2,13 @@
 
 # General analysis
 
+* https://en.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior
+* [streetfighter.fandom.com](https://streetfighter.fandom.com/wiki/Street_Fighter_II:_The_World_Warrior)
+* https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game) Mortal Kombat
+* [www.hardcoregaming101.net](http://www.hardcoregaming101.net/killer-instinct/) Killer instinct 
+* [tekken.fandom.com](https://tekken.fandom.com/wiki/Tekken) Tekken
+* [gametrog.com ](http://gametrog.com/super-nintendo-snes-information-specs/) SNES info
+
 # Design
 
 * [en.wikipedia.org](https://en.wikipedia.org/wiki/Street_Fighter_II:_The_World_Warrior) 

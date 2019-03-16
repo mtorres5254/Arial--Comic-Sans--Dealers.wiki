@@ -127,3 +127,8 @@ If the “Option Mode” is chosen in the title screen, a new screen will emerge
 -Green Color: Health points. This is the amount of points that will be converted depending on the remaining health of the character at the end of the round. 
 
 -Cyan Color: Total points. This amount of points is the result of the combination between the time point and the health points.
+
+
+# Spritesheets
+
+[Clicking Here](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/tree/master/Wiki/Imatges/Spritesheets%20UI) will redirect you to the folder that contains the sprites of all the UI elements: the title selection, the character selection, the option menu, the portraits, the victory speches, and the HUD elements of the battles.  

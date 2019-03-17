@@ -48,11 +48,12 @@ Some concept art:
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpritesheetsUI/Portraits2.png)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpritesheetsUI/Portraits3.png)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpritesheetsUI/Portraits4.png)
-![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpritesheetsUI/Ryu,E.Honda_and_Blanka_Victory_Quotes.png)
+![](https://github.com/mtorres5254/Arial--Comic-Sans--
+Dealers/blob/master/Wiki/Imatges/SpritesheetsUI/Ryu,E.Honda_and_Blanka_Victory_Quotes.png)
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpritesheetsUI/Zangief,Dhalsim_and_Balrog_Victory_Quotes.png)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpritesheetsUI/TitleScreen.png)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpritesheetsUI/VSMode_and_GameOverUI.png)
-![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Vega,Sagat_and_M.Bison_Victory_Quotes.png)
-![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpritesheetsUI/Zangief,Dhalsim_and_Balrog_Victory_Quotes.png)
+![](https://github.com/mtorres5254/Arial--Comic-Sans--
 
 **Characters Hitboxes:**
 

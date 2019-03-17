@@ -52,7 +52,8 @@ Some concept art:
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/Vega,Sagat_and_M.Bison_Victory_Quotes.png)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpritesheetsUI/Zangief,Dhalsim_and_Balrog_Victory_Quotes.png)
 
-**Characters Hitboxes**
+**Characters Hitboxes:**
+
 https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/tree/master/Wiki/Imatges/Hitboxes
 
 # Game Stages

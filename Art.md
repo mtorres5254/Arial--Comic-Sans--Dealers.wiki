@@ -25,6 +25,7 @@ Some concept art:
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/Guile_2.png)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/Ken_y_Ryu.png)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/SpritesheetRyu.png)
+![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/Dictator_y_Dalshim.png)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/Dhalshim.png)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/Dalshim2.png)
 ![](https://github.com/mtorres5254/Arial--Comic-Sans--Dealers/blob/master/Wiki/Imatges/SpriteSheets/zangief.png)
